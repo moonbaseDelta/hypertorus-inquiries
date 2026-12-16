@@ -1,0 +1,78 @@
+import CollatzRemake.Core.Defs
+import CollatzRemake.Graph1_Binary.Defs
+import CollatzRemake.Graph1_Binary.Theorems
+
+import CollatzRemake.Graph2_Towers.Defs
+import CollatzRemake.Graph2_Towers.Theorems
+
+import CollatzRemake.Graph3_Ternary.Defs
+import CollatzRemake.Graph3_Ternary.Theorems
+
+import CollatzRemake.Graph3_Mosaic.Defs
+import CollatzRemake.Graph3_Mosaic.Theorems
+
+import CollatzRemake.Graph4_Unrestricted.Defs
+import CollatzRemake.Graph4_Unrestricted.Theorems
+
+import CollatzRemake.Graph5_NormalWords.Defs
+import CollatzRemake.Graph5_NormalWords.Theorems
+
+import CollatzRemake.Graph5_FactorSurface.Defs
+import CollatzRemake.Graph5_FactorSurface.Theorems
+
+import CollatzRemake.Graph6_Permutohedron.Defs
+import CollatzRemake.Graph6_Permutohedron.Theorems
+
+import CollatzRemake.Graph7_ResonanceGroup.Defs
+import CollatzRemake.Graph7_ResonanceGroup.Theorems
+
+import CollatzRemake.Graph8_MacroTree.Defs
+import CollatzRemake.Graph8_MacroTree.Theorems
+import CollatzRemake.Graph8_MacroTree.DipoleLattice
+import CollatzRemake.Graph8_MacroTree.ExactMemoryMatrix
+import CollatzRemake.Graph8_MacroTree.InverseDescent
+
+import CollatzRemake.Graph9_twoAdicConjugacy.Defs
+import CollatzRemake.Graph9_twoAdicConjugacy.Bijection
+import CollatzRemake.Graph9_twoAdicConjugacy.WordConjugacy
+import CollatzRemake.Graph9_twoAdicConjugacy.CycleDuality
+
+import CollatzRemake.Graph10_MergeUltrametric.Defs
+import CollatzRemake.Graph10_MergeUltrametric.Bridges
+import CollatzRemake.Graph10_MergeUltrametric.DualUltrametrics
+import CollatzRemake.Graph10_MergeUltrametric.AdelicTransduction
+import CollatzRemake.Graph10_MergeUltrametric.AdelicCascade
+import CollatzRemake.Graph10_MergeUltrametric.BasinConnectivity
+import CollatzRemake.Graph10_MergeUltrametric.AdelicReducer
+import CollatzRemake.Graph10_MergeUltrametric.Certifier
+
+import CollatzRemake.Graph11_ErgodicDrift.Defs
+import CollatzRemake.Graph11_ErgodicDrift.BinomialLaw
+
+import CollatzRemake.Graph12_PermutohedronOrder.CommutatorLattice
+import CollatzRemake.Graph12_PermutohedronOrder.RootGate
+import CollatzRemake.Graph12_PermutohedronOrder.BlueFreePermutohedron
+import CollatzRemake.Graph12_PermutohedronOrder.PermutohedronExtremal
+import CollatzRemake.Graph12_PermutohedronOrder.WindingCeiling
+import CollatzRemake.Graph12_PermutohedronOrder.ScaleLowerBound
+--import CollatzRemake.Graph12_PermutohedronOrder.OperatorCascades ОТБРОСИЛИ ЗАБЫЛИ НУ И ЛАДНО
+
+import CollatzRemake.Graph13_TileMorphisms.Defs
+import CollatzRemake.Graph13_TileMorphisms.BridgeMorphism
+import CollatzRemake.Graph13_TileMorphisms.ContractionInduction
+
+import CollatzRemake.Graph14_Crystallography.IsoscaleLattice
+import CollatzRemake.Graph14_Crystallography.SyngonyClassification
+
+import CollatzRemake.Graph15_SimplicialRenormalization.Defs
+
+import CollatzRemake.HyperCollatz.EnergyGraph
+import CollatzRemake.HyperCollatz.BinomialLaw
+import CollatzRemake.HyperCollatz.EquivalenceBridge
+
+
+import CollatzRemake.CantorShift.SymbolicSpace
+
+import CollatzRemake.Bridges.NatToBinary
+import CollatzRemake.Bridges.MosaicResolver
+import CollatzRemake.Bridges.LSystemToNat

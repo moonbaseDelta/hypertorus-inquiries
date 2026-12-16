@@ -1,0 +1,7 @@
+/.lake
+/CollatzRemake/MembraneClaim/viz/*/
+/build/
+*.olean
+*.ilean
+*.trace
+docbuild/
