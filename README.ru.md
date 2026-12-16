@@ -1,5 +1,6 @@
 # Hypertorus Inquiries
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25280820.svg)](https://doi.org/10.5281/zenodo.25280820)
+![License: GPL v3](https://img.shields.io/badge/license-GNU/GPLv3-blue) 
 
 
 ## Status
