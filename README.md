@@ -2,7 +2,7 @@
 
 [Русская версия](README.ru.md)
 
-## Status
+
 ## Status
 
 This project is actively evolving and being refactored into a cleaner, reader-friendly form. The code inside `lean4-raw-workbench/` is a raw, "as-is" snapshot of mathematical explorations (written in standalone Lean 4 using only `Init`, with zero external dependencies and zero `sorry`s).
