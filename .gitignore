@@ -1,0 +1,16 @@
+**/.lake/
+**/build/
+*.olean
+*.ilean
+*.trace
+docbuild/
+**/target/
+**/__pycache__/
+*.py[cod]
+.venv/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+.DS_Store 

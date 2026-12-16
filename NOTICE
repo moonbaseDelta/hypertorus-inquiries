@@ -1,0 +1,14 @@
+Hypertorus Inquiries: Profinite Projection Geometry & Constructive p-Adic Combinatorics
+Copyright (C) 2026 Vadim třetí (alias: hogweed1 / GitHub: moonbaseDelta)
+Contact: [simple.not1759@gmail.com], [un359@mail.ru]
+
+1. LICENSE & COPYRIGHT PRESERVATION
+The formal Lean 4 codebase in this repository (including `raw_lean4_material/`, `working_on_lean4_material/`, and `lean4_verified_computation_framework/`) is licensed under the GNU General Public License v3.0 (GPL-3.0-only). See the `LICENSE` file in the root directory for the full license text.
+In accordance with Section 7 of GPL-3.0, all copyright notices, authorship attributions, and this `NOTICE` file must be preserved intact in all copies, forks, and substantial portions of the Software.
+
+2. ACADEMIC CITATION & ATTRIBUTION REQUIREMENT
+If you use, adapt, or build upon any formal proofs, definitions, structural classifications, or theoretical constructions from this repository in an academic paper, preprint, lecture, video, or derivative formalization, you must provide clear attribution and cite this work as specified in `CITATION.cff`.
+
+3. SCOPE OF RIGHTS & APPLIED IMPLEMENTATIONS
+Any subdirectory containing its own `LICENSE` or `NOTICE` file is governed by those local terms (including dual commercial/copyleft or non-commercial licenses for future applied packages).
+No patent rights, trademark rights, or permissive commercial licenses are granted for companion applied algorithms—specifically mixed-radix spectral analyzers and signal-processing pipelines developed separately by the author.

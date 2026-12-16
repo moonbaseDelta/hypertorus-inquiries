@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "Hypertorus Inquiries: Profinite Projection Geometry & Constructive p-Adic Combinatorics"
+message: "If you use any formal proofs, definitions, visualizations, or theoretical constructions from this repository, please cite this work using the metadata below."
+type: software
+authors:
+  - given-names: "Vadim"
+    family-names: "třetí"
+    alias: "hogweed1"
+    email: "simple.not1759@gmail.com"
+contact:
+  - given-names: "Vadim"
+    family-names: "třetí"
+    alias: "hogweed1"
+    email: "simple.not1759@gmail.com"
+  - given-names: "Vadim"
+    family-names: "třetí"
+    alias: "hogweed1"
+    email: "un359@mail.ru"
+repository-code: "https://github.com/moonbaseDelta/hypertorus-inquiries"
+url: "https://github.com/moonbaseDelta/hypertorus-inquiries"
+abstract: >-
+  A standalone Lean 4 formalization (built purely on Init without Mathlib, 0 sorrys)
+  and multi-language research workspace exploring projection geometry on the
+  universal profinite hypertorus, mixed-radix representations, 2-adic Cantor
+  subshifts, bipartite prime lattices, and cross-torus ray annihilators.
+keywords:
+  - lean4
+  - formal-verification
+  - number-theory
+  - p-adic-analysis
+  - profinite-groups
+  - experimental-mathematics
+license: GPL-3.0-only
+version: 0.1.0-raw
+date-released: "2026-12-16"
