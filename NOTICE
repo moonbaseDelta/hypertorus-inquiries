@@ -3,7 +3,7 @@ Copyright (C) 2026 Vadim třetí (alias: hogweed1 / GitHub: moonbaseDelta)
 Contact: [simple.not1759@gmail.com], [un359@mail.ru]
 
 1. LICENSE & COPYRIGHT PRESERVATION
-The formal Lean 4 codebase in this repository (including `raw_lean4_material/`, `working_on_lean4_material/`, and `lean4_verified_computation_framework/`) is licensed under the GNU General Public License v3.0 (GPL-3.0-only). See the `LICENSE` file in the root directory for the full license text.
+Unless stated otherwise in a specific subdirectory, the codebase in this repository (including `lean4-raw-workbench/`) is licensed under the GNU General Public License v3.0 (GPL-3.0-only). See the `LICENSE` file in the root directory for the full license text.
 In accordance with Section 7 of GPL-3.0, all copyright notices, authorship attributions, and this `NOTICE` file must be preserved intact in all copies, forks, and substantial portions of the Software.
 
 2. ACADEMIC CITATION & ATTRIBUTION REQUIREMENT

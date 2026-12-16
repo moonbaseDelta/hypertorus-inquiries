@@ -14,3 +14,8 @@ docbuild/
 *.gif
 *.pdf
 .DS_Store 
+
+!assets/
+!assets/*.png
+!assets/*.jpg
+!assets/*.webp
