@@ -33,15 +33,8 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Собрать
-        uses: leanprover/lean-action@v1
-        with:
-          lake-package-directory: ${{ env.LEAN_PROJECT_DIR }}
-
-      - name: Поднять Lean-пакет в корень раннера
-        run: |
-          cp -a "${{ env.LEAN_PROJECT_DIR }}/." .
-          rm -rf "${{ env.LEAN_PROJECT_DIR }}"
+      - name: Продублировать Lean-пакет в корень раннера
+        run: cp -a "${{ env.LEAN_PROJECT_DIR }}/." .
 
       - name: Сгенерировать и опубликовать
         uses: leanprover-community/docgen-action@main
