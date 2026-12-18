@@ -1,6 +1,6 @@
 name = "CollatzRemake"
 version = "0.1.0"
-defaultTargets = ["Main", "collatzremake"]
+defaultTargets = ["Docs"] # ["Main", "collatzremake"]
 
 [[lean_lib]]
 name = "Docs"
@@ -12,7 +12,7 @@ name = "CollatzRemake"
 #globs = ["CollatzRemake", "CollatzRemake.*", "CollatzRemake.+"]
 
 [[lean_exe]]
-name = "collatzremake"
+name = "collatzremake" 
 root = "Main"
 
 # [[require]]
