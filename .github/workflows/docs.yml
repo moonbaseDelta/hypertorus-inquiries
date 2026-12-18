@@ -36,6 +36,11 @@ jobs:
       - name: Продублировать Lean-пакет в корень раннера
         run: cp -a "${{ env.LEAN_PROJECT_DIR }}/." .
 
+      - name: Установить Lean и elan
+        uses: leanprover/lean-action@v1
+        with:
+          build: false
+
       - name: Сгенерировать и опубликовать
         uses: leanprover-community/docgen-action@main
         with:
