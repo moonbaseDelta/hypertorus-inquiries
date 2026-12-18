@@ -41,7 +41,7 @@ jobs:
         with:
           build: false 
 
-      - name: Подготовить фильтр левого меню для doc-gen4
+      - name: Подготовить фильтр меню и починку source-ссылок для doc-gen4
         run: |
           for bin in /home/runner/.elan/toolchains/*/bin/lake; do
             mv "$bin" "${bin}.real"
@@ -51,11 +51,12 @@ jobs:
           STATUS=\$?
           if [ \$STATUS -eq 0 ] && [[ "\$*" == *":docs"* ]]; then
             python3 - <<'PY'
-          import re
+          import os, re
           from html.parser import HTMLParser
           from pathlib import Path
 
           HIDE = {"Init", "Lake", "Lean", "Std", "allimported_for_docs"}
+          PROJ_DIR = os.environ.get("LEAN_PROJECT_DIR", "").strip("/")
 
           class FilterNav(HTMLParser):
               def __init__(self):
@@ -109,12 +110,25 @@ jobs:
               parser = FilterNav()
               parser.feed(p.read_text(encoding="utf-8"))
               p.write_text("".join(parser.out), encoding="utf-8")
+
+          if PROJ_DIR:
+              src_re = re.compile(
+                  rf'(class="gh_link">\s*<a href="https://github\.com/[^/]+/[^/]+/blob/[0-9a-f]+/)(?!{re.escape(PROJ_DIR)}/)'
+              )
+              for doc_dir in Path(".").rglob("doc"):
+                  if (doc_dir / "navbar.html").exists():
+                      for html_file in doc_dir.rglob("*.html"):
+                          text = html_file.read_text(encoding="utf-8")
+                          new_text, count = src_re.subn(rf'\1{PROJ_DIR}/', text)
+                          if count:
+                              html_file.write_text(new_text, encoding="utf-8")
           PY
           fi
           exit \$STATUS
           EOF
             chmod +x "$bin"
           done
+
 
 
       - name: Создать редирект с главной страницы в /docs/
