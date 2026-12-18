@@ -38,9 +38,10 @@ jobs:
         with:
           lake-package-directory: ${{ env.LEAN_PROJECT_DIR }}
 
-      - name: Скопировать lean-toolchain в корень для docgen-action
-        run: cp "${{ env.LEAN_PROJECT_DIR }}/lean-toolchain" ./lean-toolchain
-        
+      - name: Поднять Lean-пакет в корень раннера
+        run: mv "${{ env.LEAN_PROJECT_DIR }}"/* "${{ env.LEAN_PROJECT_DIR }}"/.[!.]* . 2>/dev/null || true
+
+
       - name: Сгенерировать и опубликовать
         uses: leanprover-community/docgen-action@main
         with:
