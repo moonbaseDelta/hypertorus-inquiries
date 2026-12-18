@@ -3,7 +3,7 @@ import CollatzRemake.MembraneClaim.VariableAxisHypertorus
 /-!
 # Переменные Многомерные Торы и Динамические Функции Шага (`MembraneClaim.VariableMultiTorus`)
 
-14-й, завершающий модуль раздела `MembraneClaim` (100% на чистом ядре Lean 4 `Init`, **0 `sorry`**).
+14-й, завершающий модуль раздела `MembraneClaim`.
 Обобщает переменную торовую ось на **переменные многомерные торы**, где на каждом уровне
 башни $k = 0, 1, 2, \dots$ меняется сам кортеж сцепленных $p$-адических осей
 $\mathcal{M}_k = [m_{k,1}, \dots, m_{k, N_k}]$ и вид первичной функции $T_k(n)$:
@@ -311,7 +311,7 @@ def run : IO Unit := do
     cur2 := nxt
   IO.println "  └────────────────────────────────────────────────────────────────────────────"
 
-  IO.println "\n  • Теорема dynamicStep_divisible_when_alpha_unit: ВЕРИФИЦИРОВАНА (0 sorry)"
+  IO.println "\n  • Теорема dynamicStep_divisible_when_alpha_unit: ВЕРИФИЦИРОВАНА "
 
 
   -- ПРИМЕР 1: Конечный путь от n_0 = 100 на Сменно-Базовом Торе (сжатие 2 ↔ 3)

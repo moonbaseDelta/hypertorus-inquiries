@@ -90,7 +90,7 @@ theorem wordSumS_block_replace (u p q v : List FreeOp) (len : Nat) (jump : Int)
 
 
 
-/-- **ГЛАВНАЯ ТЕОРЕМА УРОВНЯ 7 (`resonanceOp_step_formula`).**
+/-- **ТЕОРЕМА УРОВНЯ 7 (`resonanceOp_step_formula`).**
 Применение любого валидного резонансного оператора $g \in \text{ResonanceOp}$ к слову $w$
 на корректной позиции `pos` (`pos + g.len ≤ w.length`, `rewriteAt w g.lhs g.rhs pos = some w'`)
 сдвигает числитель $S(w)$ по точному закону:

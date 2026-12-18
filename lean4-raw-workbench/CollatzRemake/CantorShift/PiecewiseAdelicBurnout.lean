@@ -4,8 +4,7 @@ import CollatzRemake.CantorShift.GlobalAdelicRunout
 # Кусочно-Цилиндрический Адельный Баланс с Мостами (`CantorShift.PiecewiseAdelicBurnout`)
 
 Обобщает адельный баланс на составные траектории, перепрыгивающие по гетероклиническим
-мостам между несколькими рациональными циклами $\omega_1 \to \omega_2 \to \dots \to \omega_m$
-(100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+мостам между несколькими рациональными циклами $\omega_1 \to \omega_2 \to \dots \to \omega_m$:
 * `SegmentSpec`: описание одного цилиндрического сегмента маршрута `(tSteps, xStart, yRef)`.
 * `totalSegmentSteps`: суммарное число макро-прыжков $\sum t_i$ вдоль всей цепочки сегментов.
 * `piecewise_adelic_total_capacity`: **Теорема суммарного адельного бюджета** —

@@ -4,8 +4,7 @@ import CollatzRemake.MembraneClaim.UniversalHypertorus
 # Универсальный Многоадический Движок Гипертора (`MembraneClaim.MultiAdicEngine`)
 
 Обобщает теорию $(2, 3)$-мембраны на **произвольное число $N$ сцепленных $p$-адических координат**
-(3, 4, 12 и более осей) внутри универсального гипертора $\widehat{\mathbb{Z}}$
-(100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+(3, 4, 12 и более осей) внутри универсального гипертора $\widehat{\mathbb{Z}}$:
 * `buildMultiAdicMultiplier`: по списку простых оснований $[p_1, p_2, \dots, p_N]$
   синтезирует многоадический коллатц-подобный множитель $\alpha = \prod_{i=2}^N p_i$
   (например, для $(2, 3, 5)$ даёт $15n + \beta$, для $(2, 3, 5, 7)$ даёт $105n + \beta$).
@@ -201,7 +200,7 @@ def printMultiAdicCase (title : String) (p1 : Nat) (tailPrimes : List Nat) (beta
 /-- Контрольный прогон 3-, 4- и 12-мерных подторов универсального гипертора $\widehat{\mathbb{Z}}$ -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM MULTI-ADIC ENGINE: 3, 4 И 12 ОСЕЙ В ГИПЕРТОРЕ Ẑ (0 sorry)"
+  IO.println " MEMBRANE CLAIM MULTI-ADIC ENGINE: 3, 4 И 12 ОСЕЙ В ГИПЕРТОРЕ Ẑ "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   let prec := 32
 
@@ -237,7 +236,7 @@ def run : IO Unit := do
   IO.println s!"      • Размерность кольца Z/{modAll12}Z (12 ортогональных координат)"
   IO.println s!"      • Первые 4 пары (X_i, A_i): {dec12.take 4} ..."
   IO.println s!"      • Проверка 12-осевой аннигиляции (X + Σ A_i) mod M_all = {(x3D + sumAllA12) % modAll12}"
-  IO.println "  • Теорема multiAdic_axis_orthogonality: ВЕРИФИЦИРОВАНА (0 sorry)"
+  IO.println "  • Теорема multiAdic_axis_orthogonality: ВЕРИФИЦИРОВАНА "
 
 
   IO.println "════════════════════════════════════════════════════════════════════════════"
@@ -262,7 +261,7 @@ def run : IO Unit := do
   printMultiAdicCase "6. Двенадцатимерный 12D тор (2..37)" 2 [3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37] 1
     [4, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37] false
 
-  IO.println "\n  • Теорема multiAdic_phantom_criterion_sound: ВЕРИФИЦИРОВАНА (0 sorry)"
+  IO.println "\n  • Теорема multiAdic_phantom_criterion_sound: ВЕРИФИЦИРОВАНА "
 
 
 end CollatzRemake.MembraneClaim.MultiAdicEngine

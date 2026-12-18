@@ -9,7 +9,7 @@ $$\mathcal{V}_t = \frac{|S|^t \cdot 3^{S_t}}{2^{2tK}}.$$
 * `adelic_tube_contraction_law`: если $|S| \cdot 3^{s_{\max}} \le 2^{2K - c}$ ($c \ge 1$),
   то числитель адельного объёма сжимается относительно $2^{2tK}$ не медленнее, чем $(2^{-c})^t$:
   $$2^{t \cdot c} \cdot \big(|S|^t \cdot 3^{S_t}\big) \le 2^{2 t K}.$$
-* `k8_adelic_tube_strict_contraction`: строгое доказательство (0 `sorry`) того, что в окне $K = 8$
+* `k8_adelic_tube_strict_contraction`: строгое доказательство того, что в окне $K = 8$
   ($|S| = 11$, $s_{\max} = 7$) адельная плотность выживания падает минимум в 2 раза на каждом шаге.
 * `inspectAdelicDensitySpectrum`: вычисляет точный коэффициент сжатия адельной плотности
   по всем непиковым уровням $E_s$ для окон $K = 6 \dots 10$.

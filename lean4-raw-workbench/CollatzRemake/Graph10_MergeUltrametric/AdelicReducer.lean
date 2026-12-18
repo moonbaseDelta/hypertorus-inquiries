@@ -75,7 +75,7 @@ def runAdelicReducer : Nat → Nat → Nat → Nat
   | 0, _, N => N
   | steps + 1, K, N => runAdelicReducer steps K (adaptiveReducerStep K N)
 
-/-- **Главная теорема корректности итеративного редуктора (`runAdelicReducer_sound`):**
+/-- **теорема корректности итеративного редуктора (`runAdelicReducer_sound`):**
     Если для любого $N \ge 1$ редуктор за `steps` шагов привёл $N$ к единице
     (`runAdelicReducer steps K N = 1`), то $N$ формально принадлежит водосборному
     бассейну корня (`InOneBasin N`). -/

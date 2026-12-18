@@ -4,8 +4,7 @@ import CollatzRemake.CantorShift.TransferOperator
 # Дефект Переноса на Границе Ленты (`CantorShift.CarryBoundaryDefect`)
 
 Формально исследует стык между последним пакетом входной ленты $m_{\text{top}} \in \{1 \dots 2^K - 1\}$
-и 3-адическим переносом $C_P = H_{P \cdot K}(M_P)$, накопленным за время подъёма
-(100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+и 3-адическим переносом $C_P = H_{P \cdot K}(M_P)$, накопленным за время подъёма:
 * `boundary_tape_decomposition`: точное представление состояния на границе $P$-пакетной ленты
   для числа $N = M_P + 2^{PK} \cdot m_{\text{top}}$ ($M_P < 2^{PK}$):
   $$H_{PK}(N) = C_P + 3^{S_P} \cdot m_{\text{top}}.$$

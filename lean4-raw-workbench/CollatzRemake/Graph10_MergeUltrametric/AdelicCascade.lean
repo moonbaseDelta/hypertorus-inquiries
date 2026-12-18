@@ -11,7 +11,7 @@ import CollatzRemake.Graph10_MergeUltrametric.AdelicTransduction
 * `glueAdelicLayers`: строит по двум слоям $(y_1, K_1)$ и $(y_2, K_2)$ склеенное стартовое
   число $y_{12} = y_1 + 2^{K_1} m < 2^{K_1 + K_2}$, чья траектория проходит через первый
   цилиндр и приземляется точно во входной цилиндр второго слоя ($T^{K_1}(y_{12}) \equiv y_2 \pmod{2^{K_2}}$).
-* `adelic_cascade_composition`: **Главная теорема каскадной композиции** —
+* `adelic_cascade_composition`: **теорема каскадной композиции** —
   для любого склеенного цилиндра $y_{12} + 2^{K_1 + K_2} r$ выполняется
   $$T^{K_1 + K_2}(y_{12} + 2^{K_1 + K_2} r) = T^{K_2}(y_2) + 3^{S_1 + S_2} \cdot (q + r).$$
 -/
@@ -79,7 +79,7 @@ def glueAdelicChain : List (Nat × Nat) → Nat × Nat
       glueAdelicLayers y1 k1 yRest kRest
 
 
-/-- **Главная теорема каскадной композиции (`adelic_cascade_composition`):**
+/-- **теорема каскадной композиции (`adelic_cascade_composition`):**
     Если `y12 = y1 + 2^K1 * m` согласован со входом второго слоя `(y2, K2)`,
     то есть `terrasIter K1 y12 = y2 + 2^K2 * q` для некоторого частного `q : Nat`,
     то для ЛЮБОГО `r : Nat` композитный цилиндр `y12 + 2^(K1 + K2) * r` отображается

@@ -13,7 +13,7 @@ import CollatzRemake.Graph8_MacroTree.Theorems
 * `blueFree_step_preserves_margin`: **Точное сохранение задела $+3^b$** —
   инвариант $x \cdot 3^b \ge 2^a + 3^b$ сохраняется с точным равенством при шаге `.red`
   ($4(2^a + 3^b) - 3^b = 2^{a+2} + 3^{b+1}$) и со строгим усилением при шагах `.black0` и `.black1`.
-* `blueFree_exact_lower_bound`: **Главная теорема точной нижней границы** —
+* `blueFree_exact_lower_bound`: **теорема точной нижней границы** —
   для любого примитивного беспрепятственного слова $W$ с `resolveWordToNat W = some N` ($N > 1$)
   выполняется
   $$N \cdot 3^{\text{pow3Exp } W} \ge 2^{\text{pow2Exp } W} + 3^{\text{pow3Exp } W}.$$

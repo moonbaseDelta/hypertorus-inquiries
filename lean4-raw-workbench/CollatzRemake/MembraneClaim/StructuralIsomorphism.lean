@@ -3,7 +3,7 @@ import CollatzRemake.MembraneClaim.AnnihilatingConstants
 /-!
 # Структурный Изоморфизм и Параметрические Генераторы (`MembraneClaim.StructuralIsomorphism`)
 
-Завершающий модуль плацдарма `MembraneClaim` (100% на чистом ядре Lean 4 `Init`, **0 `sorry`**).
+Завершающий модуль плацдарма `MembraneClaim`.
 Усиливает клейм о структурной универсальности левосторонних мембранных констант:
 * `mirror_carry_shift_invariance`: **Теорема изоморфизма при сдвиге переносов** —
   замена пары соседних узлов $(u + b,\; v)$ на $(u,\; v + 1)$ на шагах $(k,\; k+1)$

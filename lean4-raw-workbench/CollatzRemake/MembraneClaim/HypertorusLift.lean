@@ -4,7 +4,7 @@ import CollatzRemake.MembraneClaim.CrossTorusProjection
 /-!
 # Подъём Бесконечно-Больших Объектов в Гипертор и Генераторы Ухода Вправо (`MembraneClaim.HypertorusLift`)
 
-Завершает теорию двусторонних бесконечностей на чистом ядре Lean 4 `Init` (**0 `sorry`**):
+Завершает теорию двусторонних бесконечностей:
 * `leftPartialSumStream`: частичная сумма левостороннего потока $\sum_{k=0}^{N} d_L(k) \cdot b^k$.
 * `liftLeftToHypertorus` и `liftRightToHypertorus`: канонический подъём обоих типов
   бесконечно-больших объектов (влево и вправо) в универсальный гипертор $\widehat{\mathbb{Z}}$

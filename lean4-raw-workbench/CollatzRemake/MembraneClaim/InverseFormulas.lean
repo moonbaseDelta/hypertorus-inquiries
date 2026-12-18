@@ -5,7 +5,7 @@ import CollatzRemake.MembraneClaim.Core
 
 Исследует внутреннюю алгебру перевёрнутой цепной дроби и решает **обратную задачу**
 восстановления порождающего оператора $\alpha n + \beta$ и вектора подъёмов $A = [a_1, \dots, a_k]$
-из левостороннего объекта (100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+из левостороннего объекта:
 * `invertedFraction_explicit_sum`: замкнутая формула числителя перевёрнутой дроби через
   частичные суммы показателей подъёма:
   $$P([a_1 \dots a_k]) = \beta \sum_{i=0}^{k-1} \alpha^{k - 1 - i} \cdot 2^{a_1 + \dots + a_i}.$$
@@ -137,6 +137,6 @@ def run : IO Unit := do
   IO.println s!"  • Декодирование генератора из узлов [1, 5, 13] (a=[4,3]): {decCollatz} (ожидалось some (3, 1))"
   IO.println s!"  • Декодирование генератора из узлов [1, 3, 19] (a=[4,5]): {decFive} (ожидалось some (5, 1))"
   IO.println s!"  • Усечённая перевёрнутая дробь A=[4, 3, 4]: -({numP} / {3 ^ 3})"
-  IO.println "  • Теоремы decode_exponent_unique и recover_generator_params_exact: ВЕРИФИЦИРОВАНЫ (0 sorry)"
+  IO.println "  • Теоремы decode_exponent_unique и recover_generator_params_exact: ВЕРИФИЦИРОВАНЫ "
 
 end CollatzRemake.MembraneClaim.InverseFormulas

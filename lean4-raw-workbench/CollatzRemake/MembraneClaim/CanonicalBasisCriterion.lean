@@ -4,7 +4,7 @@ import CollatzRemake.MembraneClaim.VariableMultiTorus
 # Критерий Эталонной Разрядной Системы для Переменных Торов (`MembraneClaim.CanonicalBasisCriterion`)
 
 Формально устанавливает однозначное соответствие между **переменными многомерными торами**
-и **эталонно-удобными переменными разрядными системами** на чистом ядре Lean 4 `Init` (**0 `sorry`**):
+и **эталонно-удобными переменными разрядными системами**:
 * `IsTorusSynchronizedAxis`: критерий синхронизации разрядной оси $B = (b_k)$
   с объёмами слоёв переменного тора $V_k = \prod_{m \in \mathcal{M}_k} m$.
 * `torus_synchronized_axis_unique`: **Теорема единственности канонической оси** —
@@ -149,7 +149,7 @@ def printConstantBasisComparison (label : String) (ray : List Nat) : IO Unit := 
 /-- Контрольный прогон критерия эталонной разрядной системы и конечного коллапса констант -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM BASIS CRITERION: КАНОНИЧЕСКАЯ ОСЬ И КОНЕЧНЫЙ КОЛЛАПС (0 sorry)"
+  IO.println " MEMBRANE CLAIM BASIS CRITERION: КАНОНИЧЕСКАЯ ОСЬ И КОНЕЧНЫЙ КОЛЛАПС "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   let ray0 := generateLiveOddRay 45 0
   let k0Slice := leftInfinitePartialSum 10 (ray0.take 12) -- 12-шаговый срез константы κ_0

@@ -164,7 +164,7 @@ theorem stripLeadingReds_root_toQNum (w : List FreeOp) :
       | blue | black0 | black1 =>
           rfl
 
-/-- **ГЛАВНАЯ ТЕОРЕМА ВЕТКИ 1 (`normalizeRootWord_preserves_qnum`).**
+/-- **ТЕОРЕМА ВЕТКИ 1 (`normalizeRootWord_preserves_qnum`).**
 Полная каноническая нормализация любого L-слова от корня `1` (`normalizeRootWord w`)
 попадает в **то же самое рациональное число** $\mathbb{Q}$, что и исходное слово `w`. -/
 theorem normalizeRootWord_preserves_qnum (w : List FreeOp) :

@@ -3,7 +3,7 @@ import CollatzRemake.MembraneClaim.MultiAdicEngine
 /-!
 # Каноническая Запись Функций и Кросс-Проекция Константы $\kappa_0$ (`MembraneClaim.CrossTorusProjection`)
 
-Завершающий 10-й модуль раздела `MembraneClaim` (100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+Завершающий 10-й модуль раздела `MembraneClaim`:
 * `formatCanonicalFunctionRules`: выводит в явном виде кусочно-заданную формулу
   коллатц-подобной функции $T(n)$ со всеми ветками сжатия по $p_1$ и ветками подъёма
   $\alpha n + \beta_r$, маскирующими спуск в тор.
@@ -91,7 +91,7 @@ def printCrossProjection (title : String) (p1 : Nat) (tailPrimes : List Nat) (be
 /-- Контрольный прогон канонических формул и кросс-проекций $\kappa_0$ на чужие торы -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM CROSS-TORUS: КАНОНИЧЕСКИЕ ФОРМУЛЫ И ПРОЕКЦИЯ κ_0 (0 sorry)"
+  IO.println " MEMBRANE CLAIM CROSS-TORUS: КАНОНИЧЕСКИЕ ФОРМУЛЫ И ПРОЕКЦИЯ κ_0 "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   let prec := 38
   let ray0 := generateLiveOddRay 50 0
@@ -112,6 +112,6 @@ def run : IO Unit := do
   printCrossProjection "4. Двенадцатимерный 12D тор (2..37)" 2 [3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37] 1
     [4, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37] k0Left
 
-  IO.println "\n  • Теорема cross_projection_annihilation_invariant: ВЕРИФИЦИРОВАНА (0 sorry)"
+  IO.println "\n  • Теорема cross_projection_annihilation_invariant: ВЕРИФИЦИРОВАНА "
 
 end CollatzRemake.MembraneClaim.CrossTorusProjection

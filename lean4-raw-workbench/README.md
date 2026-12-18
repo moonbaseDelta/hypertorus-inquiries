@@ -1,6 +1,6 @@
 # CollatzRemake — Иерархическая кристаллографическая и автомато-теоретическая модель гипотезы Коллатца (Lean 4)
 
-Формализованный и верифицированный на чистом **Lean 4** (без внешних зависимостей и без единого `sorry`) исследовательский проект, строящий 8-уровневую башню эквивалентных редукций процесса Коллатца — от классического бинарного графа до кристаллографических резонансных групп на пермутоэдрах и детерминированного макро-автомата кристаллических фрагментов.
+Формализованный и верифицированный на чистом **Lean 4** (без внешних зависимостей и без единого) исследовательский проект, строящий 8-уровневую башню эквивалентных редукций процесса Коллатца — от классического бинарного графа до кристаллографических резонансных групп на пермутоэдрах и детерминированного макро-автомата кристаллических фрагментов.
 
 ---
 
@@ -30,7 +30,7 @@
 
 ---
 
-## 2. Структура репозитория и ключевые верифицированные теоремы (75+ теорем, 0 `sorry`)
+## 2. Структура репозитория и ключевые верифицированные теоремы (75+ теорем)
 
 ### Базовые уровни и мосты (`Graph1` — `Graph5`)
 * **`CollatzRemake/Graph1_Binary/`**: базовый шаг `cltz`, цикл `1 → 4 → 2 → 1` (`cycle_1_4_2_1`).
@@ -53,7 +53,7 @@
 * **`CollatzRemake/Graph8_MacroTree/`**:
   * `Defs.lean`: детерминированный автомат `macroChildren` живых нечётных чисел, где каждое ребро — кристаллический фрагмент длины 1 или 2 (`[X]` или `[X, K1]`), автоматически проглатывающий вынужденные трубки $3 \mid n'$.
   * `Theorems.lean`:
-    * `macroStep_preserves_valid`: **Главная теорема корректности уровня 8** — каждый узел макро-дерева строго нечётен, имеет каноническое слово $w \in \mathcal{L}_{\text{norm}}$ и точно реализует L-систему (`resolveWordToNat u.word = some u.val`).
+    * `macroStep_preserves_valid`: **теорема корректности уровня 8** — каждый узел макро-дерева строго нечётен, имеет каноническое слово $w \in \mathcal{L}_{\text{norm}}$ и точно реализует L-систему (`resolveWordToNat u.word = some u.val`).
     * `scaledMatrix_1_exact`: точная целочисленная матрица переходов $3 M_1$ на горизонте $h = 1$.
     * `charPoly_scaledMatrix_1` и `charPoly_scaledMatrix_2_exact`: точные характеристические многочлены $\det(\mu I - 3 M_1) = \mu(\mu^3 - 4\mu^2 - 17\mu + 6)$ и $\det(\mu I - 3 M_2) = \mu^5(\mu^4 + 9\mu^2 + 81)(\mu^3 - 4\mu^2 - 17\mu + 6)$ по алгоритму Фаддеева — Леверье.
     * `lambda1_root_bracket`: строгая рациональная локализация собственного значения роста макро-дерева $9\lambda_1^3 - 12\lambda_1^2 - 17\lambda_1 + 2 = 0$ в интервале $(2.160138, 2.160139)$.
@@ -62,7 +62,7 @@
     * `winding_classes_poly_bound` & `wordWinding4_in_poly_classes`: **Теорема о полиномиальной упаковке** — число кристаллографических слоёв намотки на глубине $d$ строго равно кубическому многочлену $\binom{d+3}{3} = \frac{(d+1)(d+2)(d+3)}{6}$.
       * **`DipoleLattice.lean`** *(3-адическая решётка резонансных диполей)*:
     * `dipole_mod9_4_plus_28`, `dipole_mod9_5_plus_24`, `dipole_mod9_8_plus_14`: точные 4-буквенные генераторы диполей на остатках $4, 5, 8 \pmod 9$.
-    * `full_mod9_resonance_lattice_coverage`: **Главная теорема 100%-го 3-адического покрытия** — любой не-тупиковый узел дерева (по всем 9 остаткам $\bmod 9$, включая расщепление $2 \pmod 9$ по модулю $27$) гарантированно порождает резонансный диполь с фиксированным шагом $\Delta N \in \{2, 4, 14, 24, 28\}$.
+    * `full_mod9_resonance_lattice_coverage`: **теорема 100%-го 3-адического покрытия** — любой не-тупиковый узел дерева (по всем 9 остаткам $\bmod 9$, включая расщепление $2 \pmod 9$ по модулю $27$) гарантированно порождает резонансный диполь с фиксированным шагом $\Delta N \in \{2, 4, 14, 24, 28\}$.
   * **`ExactMemoryMatrix.lean`** *(Точная многошаговая матрица памяти без марковского усреднения)*:
     * `buildBlockMemoryMatrix`: построение точных целочисленных матриц $3^h T_h$ по модулю $3^{h+1}$ ($h = 1, 2, 3, 4$) без усреднения старших разрядов.
     * `reduceTo3x3_trace_eq` & `reduceTo3x3_commutes_embed` & `blockMemory_3x3_reduction`: **Теоремы о проективной редукции $4 \times 4 \to 3 \times 3$** на инвариантном подпространстве голубого канала $V_3 = \{v_{(1,B)} = v_{(2,B)}\}$ с сохранением следа и неприводимого кубического многочлена ($\mu^3 - 50\mu^2 + 337\mu - 36$ для $h=2$, $\mu^3 - 250\mu^2 - 6029\mu + 216$ для $h=3$).
@@ -190,7 +190,7 @@ lake build
 # Запуск всех визуализаций, паспортов макро-тайлов и синтеза L-слов (включая n = 25, 27, 12345)
 lake env lean --run Main.lean
 ```
-### Автономный над-уровень: `CollatzRemake/HyperCollatz/` (18 верифицированных модулей, 0 `sorry`)
+### Автономный над-уровень: `CollatzRemake/HyperCollatz/` (18 верифицированных модулей)
 * **Навигатор:** `HYPERCOLLATZ.md` в корне репозитория.
 * **Индуцированный граф и мост эквивалентности:**
   * `EnergyGraph.lean`, `BinomialLaw.lean` (`energyLevel_tileCount_eq_binom`), `EquivalenceBridge.lean` (`hyperStep_eq_terrasIter`, `sink_hyperStep_strict_lt`, `hyperCollatz_reaches_base_implies_collatz`).
@@ -203,11 +203,11 @@ lake env lean --run Main.lean
   * `ThreeAdicSkeleton.lean` (`hyperStep_mod_three_invariant`, заморозка в $2 \pmod 3$, паспорт сопряжённости в $(\mathbb{Z}/256\mathbb{Z})^\times$), `ResonantAutomaton.lean` ($\mathfrak{R}_K$).
 * **Модель побитового ключа, замыкание ленты и канторов аттрактор:**
   * `KeySpectrum.lean` (`key_exhaustion_autonomous_step`, `key_branching_exact_count`, нулевой бонусный пробег после ключа), `AutonomousTail.lean` (`autonomous_tail_escape_bound`), `TapeClosure.lean` (`two_phase_tape_closure`, `key_measure_exponential_decay`), `FractalCantorAttractor.lean` (`cantor_approx_exact_card`, мера Хаара `3 ppm` на 32 битах).
-* **`CollatzRemake/HyperCollatz/`** — независимый плацдарм ренормализации из 18 верифицированных модулей (`0 sorry`): индуцированный граф в медленном времени (`EnergyGraph`, `BinomialLaw`, `EquivalenceBridge`), симплексное сито и башня возгонки (`SimplexSieve`, `RenormalizationTower`), матричная полугруппа `ScaleAffMat` и теоремы 2-адического выгорания (`TopLevelBurnout`, `MatrixSemigroup`, `CycleBurnout`, `SupercriticalCycles`), алгебра магм и отсечение радикалов (`MagmaIdeals`, `RadicalPruning`, `LeftAnnihilators`, `CoreAnatomy`, `ThreeAdicSkeleton`, `ResonantAutomaton`), а также модель побитового ключа, замыкание ленты и канторов аттрактор в $\mathbb{Z}_2$ (`KeySpectrum`, `AutonomousTail`, `TapeClosure`, `FractalCantorAttractor`).
+* **`CollatzRemake/HyperCollatz/`** — независимый плацдарм ренормализации из 18 верифицированных модулей: индуцированный граф в медленном времени (`EnergyGraph`, `BinomialLaw`, `EquivalenceBridge`), симплексное сито и башня возгонки (`SimplexSieve`, `RenormalizationTower`), матричная полугруппа `ScaleAffMat` и теоремы 2-адического выгорания (`TopLevelBurnout`, `MatrixSemigroup`, `CycleBurnout`, `SupercriticalCycles`), алгебра магм и отсечение радикалов (`MagmaIdeals`, `RadicalPruning`, `LeftAnnihilators`, `CoreAnatomy`, `ThreeAdicSkeleton`, `ResonantAutomaton`), а также модель побитового ключа, замыкание ленты и канторов аттрактор в $\mathbb{Z}_2$ (`KeySpectrum`, `AutonomousTail`, `TapeClosure`, `FractalCantorAttractor`).
 * **`CollatzRemake/Graph1` .. `Graph10`:** базовые графовые, 2-адические, спектральные и адельные конструкции.
-* **`CollatzRemake/HyperCollatz/` (18 модулей, `0 sorry`):**
+* **`CollatzRemake/HyperCollatz/` (18 модулей):**
   Индуцированный граф в медленном времени $H_K$, биномиальный спектр, симплексное сито, матричный моноид `ScaleAffMat`, законы 2-адического выгорания, редукция конечных магм, левые аннуляторы, 3-адический фильтр, резонансный автомат $\mathfrak{R}_K$, модель побитового ключа, обрыв автономного хвоста и канторов аттрактор $\mathcal{K}_\infty \subset \mathbb{Z}_2$.
-* **`CollatzRemake/CantorShift/` (16 модулей, `0 sorry`):**
+* **`CollatzRemake/CantorShift/` (16 модулей):**
   2-адический софический подшифт $(\mathcal{K}_\infty, \sigma_K)$, отрицательные рациональные лучи $\mathbb{Q}_{\text{odd}} \cap \mathcal{K}_\infty$, закон ультраметрического растяжения, закон адельного баланса разности, сжатие адельного объёма трубки, матрица 2-адических цен переключения на гетероклинических мостах, запрет бесшумного скольжения, субмультипликативный оператор переноса Рюэля — Перрона — Фробениуса $W_K$, анализ дефекта переноса на границе ленты и финальный синтез `AdelicFinale`.
 
 

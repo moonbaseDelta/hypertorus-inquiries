@@ -10,7 +10,7 @@ import CollatzRemake.HyperCollatz.EnergyGraph
   $(S_{\text{odd}}(K + 1, 2i + 1)) = 1 + S_{\text{odd}}(K, 3i + 2)$.
 * `window_oddSteps_is_shifted_popcount`: на любом горизонте $K$ множество значений $S_{\text{odd}}(K, x)$
   при $x$ пробегающем полную систему вычетов $\bmod 2^K$ является перестановкой функции `popcount` на $\{0 \dots 2^K - 1\}$.
-* `energyLevel_tileCount_eq_choose`: **Главная теорема** — для любого $K \ge 1$ и $s \ge 1$
+* `energyLevel_tileCount_eq_choose`: **теорема** — для любого $K \ge 1$ и $s \ge 1$
   число нечётных плиток $y \in \{1, 3, \dots, 2^K - 1\}$ с $S_{\text{odd}}(K, y) = s$ равно $\binom{K - 1}{s - 1}$.
 -/
 
@@ -246,7 +246,7 @@ theorem window_spectrum_eq_binom : ∀ (K w : Nat),
           affine_shift_filter_length K 2 (fun x => (evalWindow K x).2 == w),
           ih1]
 
-/-- **Главная Теорема о Биномиальном Спектре Энергетических Уровней (`energyLevel_tileCount_eq_binom`):**
+/-- **Теорема о Биномиальном Спектре Энергетических Уровней (`energyLevel_tileCount_eq_binom`):**
     Для любого окна $K \ge 1$ и любого числа нечётных шагов $s \ge 1$ количество нечётных плиток
     $y \in \{1, 3, \dots, 2^K - 1\}$, попадающих на энергетический уровень $s$, равно
     $$\binom{K - 1}{s - 1}.$$ -/

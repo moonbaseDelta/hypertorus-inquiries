@@ -133,7 +133,7 @@ theorem windingMonomial_step (wv : WindingVector) (op : FreeOp) :
     push_cast; rfl
 
 
-/-- **Теорема 3 (Главная теорема гомологической факторизации коэффициента $A_w$).** -/
+/-- **Теорема 3 (теорема гомологической факторизации коэффициента $A_w$).** -/
 theorem compileLWord_coeffA_eq_windingMonomial (w : List FreeOp) :
     (compileLWord w).coeffA = windingMonomial (computeWinding w) := by
   unfold compileLWord computeWinding

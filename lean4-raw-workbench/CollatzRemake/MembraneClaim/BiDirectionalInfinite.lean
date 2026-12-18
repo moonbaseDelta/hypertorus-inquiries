@@ -4,7 +4,7 @@ import CollatzRemake.MembraneClaim.CrossTorusProjection
 # Бесконечно-Большие-Влево, Вправо и Обоюдно-Бесконечные Объекты (`MembraneClaim.BiDirectionalInfinite`)
 
 Формально объединяет три класса бесконечно-разрядных объектов (строго через рост разрядов,
-без бесконечно-малых) на чистом ядре Lean 4 `Init` (**0 `sorry`**):
+без бесконечно-малых):
 * `LeftInfiniteStream`: бесконечно-большой-влево объект $\dots d_2 d_1 d_0$, заданный функцией
   $d_L : \mathbb{N} \to \mathbb{N}$ ($d_L(k) < b$), где $k$ отсчитывается от правого края влево.
 * `RightInfiniteStream`: бесконечно-большой-вправо объект $d_0 d_1 d_2 \dots$, растущий вправо
@@ -143,7 +143,7 @@ theorem biInfinite_shift_and_reflect_laws {b : Nat} (t : BiInfiniteTape b) :
 /-- Контрольный прогон бесконечно-больших-влево, вправо и обоюдно-бесконечных объектов -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM BI-DIRECTIONAL: ВЛЕВО, ВПРАВО И ОБОЮДНО-БЕСКОНЕЧНЫЕ (0 sorry)"
+  IO.println " MEMBRANE CLAIM BI-DIRECTIONAL: ВЛЕВО, ВПРАВО И ОБОЮДНО-БЕСКОНЕЧНЫЕ "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   let prec := 24
   let ray0 := generateLiveOddRay 40 0

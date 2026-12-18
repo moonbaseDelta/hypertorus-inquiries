@@ -6,7 +6,7 @@ import CollatzRemake.CantorShift.MetricDescentBridge
 
 Формально классифицирует аффинные динамические системы $\alpha n + \beta$ на три фазовых режима
 по спектральной норме квадрата оператора переноса $\|W_2\|_\infty$ и положению рациональных
-полюсов (100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+полюсов:
 * `pointAttractor` (**Точечный аттрактор**): существование реального натурального цикла $x > 1$
   (например, $3n - 1$ с циклами $5$ и $17$, или $3n + 5$).
 * `supercriticalMembrane` (**Достижимая мембрана**): сверхкритический дрейф $\|W_2\|_\infty > 2^{4K}$
@@ -87,7 +87,7 @@ def driftRatioPercent (alpha K : Nat) : Nat :=
 /-- Контрольный прогон W-критерия на эталонном семействе систем -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM PHASE CRITERION: W-КРИТЕРИЙ ТРЁХ РЕЖИМОВ (0 sorry)"
+  IO.println " MEMBRANE CLAIM PHASE CRITERION: W-КРИТЕРИЙ ТРЁХ РЕЖИМОВ "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   -- 1) Классический Коллатц (3n + 1, K = 8): нет положительных циклов, ||W_8^2||_∞ / 2^32 ≈ 16% < 100%
   let rCollatz := classifyPhaseRegime 8 (2 ^ 29) false
@@ -98,6 +98,6 @@ def run : IO Unit := do
   IO.println s!"  • [3n + 1] (дрейф ~{driftRatioPercent 3 8}%/такт): режим = {repr rCollatz}"
   IO.println s!"  • [3n - 1] (циклы x=5, x=17)      : режим = {repr rMinus1}"
   IO.println s!"  • [5n + 1] (дрейф ~{driftRatioPercent 5 8}%/такт): режим = {repr rFive}"
-  IO.println "  • Теорема phase_criterion_phantom_characterization: ВЕРИФИЦИРОВАНА (0 sorry)"
+  IO.println "  • Теорема phase_criterion_phantom_characterization: ВЕРИФИЦИРОВАНА"
 
 end CollatzRemake.MembraneClaim.PhaseCriterion

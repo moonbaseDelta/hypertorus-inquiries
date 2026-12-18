@@ -3,7 +3,7 @@ import CollatzRemake.MembraneClaim.AdelicTorus
 /-!
 # Универсальный Адельный Гипертор Как Конечное Место Обитания Семейств (`MembraneClaim.UniversalHypertorus`)
 
-Завершающий 8-й модуль раздела `MembraneClaim` (100% на чистом ядре Lean 4 `Init`, **0 `sorry`**).
+Завершающий 8-й модуль раздела `MembraneClaim`.
 Формально определяет **универсальный проконечный гипертор**
 $$\widehat{\mathbb{Z}} = \varprojlim_{m \ge 1} (\mathbb{Z}/m\mathbb{Z})$$
 как единое, каноническое и предельно замкнутое пространство обитания для *всех*
@@ -131,7 +131,7 @@ def isPassiveInvertibleMod (alpha p : Nat) : Bool :=
 /-- Контрольный прогон модуля `MembraneClaim.UniversalHypertorus` -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM UNIVERSAL HYPERTORUS: УНИВЕРСАЛЬНЫЙ ГИПЕРТОР Ẑ (0 sorry)"
+  IO.println " MEMBRANE CLAIM UNIVERSAL HYPERTORUS: УНИВЕРСАЛЬНЫЙ ГИПЕРТОР Ẑ "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   let ray0 := generateLiveOddRay 15 0
   let x10 := ray0.getD 10 1

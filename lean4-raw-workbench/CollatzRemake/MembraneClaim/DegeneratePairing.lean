@@ -3,7 +3,7 @@ import CollatzRemake.MembraneClaim.ProjectionMorphismLaw
 /-!
 # Вырожденное Спаривание и Отсутствие Арифметики на Мембране (`MembraneClaim.DegeneratePairing`)
 
-17-й модуль раздела `MembraneClaim` (**53-й модуль проекта**, 100% на чистом ядре Lean 4 `Init`, **0 `sorry`**).
+17-й модуль раздела `MembraneClaim` (**53-й модуль проекта**).
 Строго обосновывает алгебраическую природу спаривания последовательностей в гиперторе $\widehat{\mathbb{Z}}$:
 * `odd_coprime3_not_closed_under_add`: **Теорема разрушения траекторного носителя при сложении** —
   множество живых узлов Коллатца ($n \equiv 1 \pmod 2 \wedge 3 \nmid n$) **не замкнуто**
@@ -108,7 +108,7 @@ def orthogonalAxisCouple (X Y : Nat) (modsX modsY : List Nat) : Nat :=
     единственности аннигилятора и вырожденного ортогонального сцепления (κ_0 ⊗ κ_1) -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM DEGENERATE PAIRING: ВЫРОЖДЕННОЕ СПАРИВАНИЕ В ГИПЕРТОРЕ (0 sorry)"
+  IO.println " MEMBRANE CLAIM DEGENERATE PAIRING: ВЫРОЖДЕННОЕ СПАРИВАНИЕ В ГИПЕРТОРЕ "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   let ray0 := generateLiveOddRay 40 0
   let ray1 := generateLiveOddRay 40 1
@@ -129,6 +129,6 @@ def run : IO Unit := do
   let coupled := orthogonalAxisCouple k0 k1 [2 ^ 8, 3 ^ 5] [5 ^ 4, 7 ^ 3]
   IO.println s!"       - Сцепленный элемент гипертора Z = {coupled} (в кольце Z/{(2^8)*(3^5)*(5^4)*(7^3)}Z)"
   IO.println s!"       - Проверка независимости проекций: Z mod (2^8·3^5) = {coupled % (2^8 * 3^5)} (= κ_0 mod M_1),  Z mod (5^4·7^3) = {coupled % (5^4 * 7^3)} (= κ_1 mod M_2)"
-  IO.println "  • Теоремы live_carrier_not_closed_add и annihilator_unique: ВЕРИФИЦИРОВАНЫ (0 sorry)"
+  IO.println "  • Теоремы live_carrier_not_closed_add и annihilator_unique: ВЕРИФИЦИРОВАНЫ "
 
 end CollatzRemake.MembraneClaim.DegeneratePairing

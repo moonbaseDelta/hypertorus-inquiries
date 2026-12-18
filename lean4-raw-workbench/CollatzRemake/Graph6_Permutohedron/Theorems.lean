@@ -73,7 +73,7 @@ theorem stepWordForm_swap_two (acc : LWordForm) (x y : FreeOp) :
     rw [hpow] <;>
     refine ⟨by omega, by omega, by omega⟩
 
-/-- **ГЛАВНАЯ ТЕОРЕМА О КОММУТАТОРЕ ПЕРЕСТАНОВКИ (`wordSumS_swap_adj`).**
+/-- **ТЕОРЕМА О КОММУТАТОРЕ ПЕРЕСТАНОВКИ (`wordSumS_swap_adj`).**
 При обмене двух соседних букв `x` и `y` в произвольном слове `u ++ [x, y] ++ v`:
 $$S(u \mathbin{++} [y, x] \mathbin{++} v) - S(u \mathbin{++} [x, y] \mathbin{++} v) = C(x, y) \cdot 3^{u.\text{length}} \cdot A_v$$ -/
 theorem wordSumS_swap_adj (u : List FreeOp) (x y : FreeOp) (v : List FreeOp) :
@@ -135,7 +135,7 @@ theorem stepWordForm_resonance_K0_tripleK1 (acc : LWordForm) :
   refine ⟨by omega, by omega, by omega⟩
 
 
-/-- **ГЛАВНАЯ ТЕОРЕМА О 3-АДИЧЕСКОМ РЕЗОНАНСНОМ ПРЫЖКЕ (`wordSumS_resonance_jump`).**
+/-- **ТЕОРЕМА О 3-АДИЧЕСКОМ РЕЗОНАНСНОМ ПРЫЖКЕ (`wordSumS_resonance_jump`).**
 Если в произвольном слове заменить подслово `[K0, K1, K1, K1]` на `[K1, K1, K1, K0]`
 на глубине `k = u.length`, то числитель $S(w)$ сдвигается на величину,
 кратную $3^{k + 4} \cdot A_v$:
@@ -185,7 +185,7 @@ theorem stepWordForm_atom_RK1K0 (acc : LWordForm) :
   rw [hp3, hp2, hp1]
   refine ⟨by omega, by omega, by omega⟩
 
-/-- **ГЛАВНАЯ ТЕОРЕМА ОБ АТОМЕ СИММЕТРИИ ДЛИНЫ 3 (`wordSumS_atom_RK1K0`).**
+/-- **ТЕОРЕМА ОБ АТОМЕ СИММЕТРИИ ДЛИНЫ 3 (`wordSumS_atom_RK1K0`).**
 Минимальная кристаллографическая симметрия решётки (перенос `R` через пару `[K1, K0]`)
 в произвольном месте слова сдвигает числитель $S(w)$ на величину, кратную $3^{u.\text{length} + 3} \cdot A_v$:
 $$S(u \mathbin{++} [K_1, K_0, R] \mathbin{++} v) - S(u \mathbin{++} [R, K_1, K_0] \mathbin{++} v) = 4 \cdot 3^{u.\text{length} + 3} \cdot A_v$$ -/

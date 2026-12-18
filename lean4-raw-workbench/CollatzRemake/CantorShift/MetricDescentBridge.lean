@@ -5,7 +5,7 @@ import CollatzRemake.CantorShift.AdelicFinale
 
 Связывает субмультипликативное сжатие квадрата оператора переноса $W_K^2$ (`TransferOperator`)
 со строгой комбинаторной теоремой об **экспоненциальном убывании доли неубывающих цилиндров**
-в пространстве $\mathbb{Z}/2^{2mK}\mathbb{Z}$ (100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+в пространстве $\mathbb{Z}/2^{2mK}\mathbb{Z}$:
 * `markov_count_bound`: конечное целочисленное неравенство Маркова для списков весов:
   $$T \cdot |\{ w \in \text{weights} \mid w \ge T \}| \le \sum_{w \in \text{weights}} w.$$
 * `matrix_total_sum_le`: полная сумма всех элементов матрицы переноса $M$ ограничена сверху

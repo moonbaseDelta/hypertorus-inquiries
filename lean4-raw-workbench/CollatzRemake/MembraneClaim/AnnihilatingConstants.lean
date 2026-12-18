@@ -5,8 +5,7 @@ import CollatzRemake.MembraneClaim.AdelicMembrane
 # Константы-Противоходы и Двухадическая Аннигиляция (`MembraneClaim.AnnihilatingConstants`)
 
 Исследует симметричные противоходы левосторонних мембранных констант и их вырождение
-при сложении по обеим ветвям числовой прямой и в $b$-адических разрядах
-(100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+при сложении по обеим ветвям числовой прямой и в $b$-адических разрядах:
 * `digitComplementStream`: поразрядный противоход потока цифр $[d_0, d_1, \dots] \mapsto [(b-1)-d_0, (b-1)-d_1, \dots]$.
 * `digit_complement_annihilates_without_carry`: **Теорема беспeреносной аннигиляции** —
   поразрядная сумма потока и его противохода в базе $b$ равна константе $(b-1)$ в каждом разряде
@@ -365,7 +364,7 @@ def printBiAdicAnatomy (label : String) (x D M : Nat) : IO Unit := do
 /-- Контрольный прогон модуля `MembraneClaim.AnnihilatingConstants` -/
 def run : IO Unit := do
   -- IO.println "════════════════════════════════════════════════════════════════════════════"
-  -- IO.println " MEMBRANE CLAIM ANNIHILATION: КОНСТАНТЫ-ПРОТИВОХОДЫ И ВЫРОЖДЕНИЕ (0 sorry)"
+  -- IO.println " MEMBRANE CLAIM ANNIHILATION: КОНСТАНТЫ-ПРОТИВОХОДЫ И ВЫРОЖДЕНИЕ "
   -- IO.println "════════════════════════════════════════════════════════════════════════════"
   -- let prec := 36
   -- let ray0 := generateLiveOddRay 50 0

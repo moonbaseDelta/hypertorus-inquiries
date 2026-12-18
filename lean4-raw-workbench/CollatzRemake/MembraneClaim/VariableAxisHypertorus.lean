@@ -3,7 +3,7 @@ import CollatzRemake.MembraneClaim.HypertorusLift
 /-!
 # Переменная Торовая Ось Кантора и Смешанные Радикса (`MembraneClaim.VariableAxisHypertorus`)
 
-13-й модуль раздела `MembraneClaim` (100% на чистом ядре Lean 4 `Init`, **0 `sorry`**).
+13-й модуль раздела `MembraneClaim`.
 Формально определяет **переменную торовую ось (Cantor Mixed-Radix Axis)** с производящей
 функцией оснований $b : \mathbb{N} \to \mathbb{N}$ ($b(k) \ge 2$) и её динамическую
 намотку внутри универсального гипертора $\widehat{\mathbb{Z}}$:

@@ -1,7 +1,7 @@
 /-!
 # Ядро Мембранной Теории (`MembraneClaim.Core`)
 
-Базовый, полностью самодостаточный модуль (100% на чистом ядре Lean 4 `Init`, **0 `sorry`**),
+Базовый, полностью самодостаточный модуль,
 определяющий:
 1. **Перевёрнутую цепную дробь** `invertedFractionNum` по вектору показателей подъёма $A = [a_1, \dots, a_k]$
    и параметрам $(\alpha, \beta)$ аффинного семейства $\alpha n + \beta$.
@@ -217,7 +217,7 @@ theorem canonical_digits_duality_involutive (digits : List Nat) :
 /-- Контрольный запуск базового ядра `MembraneClaim.Core` -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM CORE: ЭТАЛОННЫЕ ГЕНЕРАТОРЫ И СТАБИЛИЗАЦИЯ КОНСТАНТ (0 sorry)"
+  IO.println " MEMBRANE CLAIM CORE: ЭТАЛОННЫЕ ГЕНЕРАТОРЫ И СТАБИЛИЗАЦИЯ КОНСТАНТ "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   -- let prec := 56
   -- let ray0 := generateLiveOddRay 50 0
@@ -232,7 +232,7 @@ def run : IO Unit := do
   -- IO.println s!"  • Первые 6 узлов луча branch_idx=1 : {ray1.take 6}"
   -- IO.println s!"  • Эталонная-влево     κ_1 (36 знаков): {ray11}"
   -- IO.println s!"  • Эталонная константа κ_1 (36 знаков): {formatDecimalScaled prec k1}..."
-  -- IO.println "  • Теоремы invertedFraction_shift_law и membrane_prefix_stabilizes: ВЕРИФИЦИРОВАНЫ (0 sorry)"
+  -- IO.println "  • Теоремы invertedFraction_shift_law и membrane_prefix_stabilizes: ВЕРИФИЦИРОВАНЫ "
   let prec := 42
   let ray0 := generateLiveOddRay 55 0
   let ray1 := generateLiveOddRay 55 1

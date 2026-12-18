@@ -187,7 +187,7 @@ theorem bridge_RK1_mod9_7 (P : List FreeOp) (x : Nat)
   have hxR_eq : 3 * xR = 4 * x - 1 := by dsimp only [xR]; omega
   omega
 
-/-- **Главная теорема 100%-го покрытия опорными мостами (`all_active_mod9_bridges`):**
+/-- **теорема 100%-го покрытия опорными мостами (`all_active_mod9_bridges`):**
     Для ЛЮБОГО активного узла $x$ дерева ($x \% 3 \neq 0$, по всем 6 активным остаткам
     $x \bmod 9 \in \{1, 2, 4, 5, 7, 8\}$) существует конструктивный 1- или 2-буквенный мост
     `bridge : List FreeOp` ($1 \le |\text{bridge}| \le 2$), который гарантированно разрешается

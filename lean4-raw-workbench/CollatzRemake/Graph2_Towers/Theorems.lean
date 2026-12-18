@@ -91,7 +91,7 @@ theorem leftStepN_reachesBy (idx : OrdIdx) (k : Nat) (hu : idx.doubled ≥ 2) :
       rw [List.replicate_succ']
       exact reachesBy_append ih hlast
 
-/-- **Теорема 3 (Главная теорема симуляции / вложения ребра).**
+/-- **Теорема 3 (теорема симуляции / вложения ребра).**
 Если в `Graph2_Towers` существует прыжок из основания `N` в основание `M`
 с подъёмом на высоту `k` (`towerStepDown k N = some M`), то в `Graph1_Binary`
 существует точный маршрут из `[N]` в `[M]`, состоящий из `k` левых шагов

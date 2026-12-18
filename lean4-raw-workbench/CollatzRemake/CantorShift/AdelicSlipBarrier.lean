@@ -4,8 +4,7 @@ import CollatzRemake.CantorShift.HeteroclinicCost
 # Адельный Запрет Бесшумного Скольжения (`CantorShift.AdelicSlipBarrier`)
 
 Формально доказывает невозможность «бесшумного скольжения» натурального числа $x \in \mathbb{N}$
-вдоль любого отрицательного рационального луча $\omega = -p/q \in \mathbb{Q}_{\text{odd}} \cap \mathcal{K}_\infty$
-(100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+вдоль любого отрицательного рационального луча $\omega = -p/q \in \mathbb{Q}_{\text{odd}} \cap \mathcal{K}_\infty$:
 * `rational_defect_pos`: для любых $p \ge 1, q \ge 1$ и любого $x \in \mathbb{N}$ адельный дефект
   $D(x) = q \cdot x + p$ строго положителен ($D(x) \ge 1$), а его нечётная часть $\text{odd}(D(x)) \ge 1$.
 * `adelic_slip_capacity_bound`: если $x \in \mathbb{N}$ приближает луч $\omega = -p/q$

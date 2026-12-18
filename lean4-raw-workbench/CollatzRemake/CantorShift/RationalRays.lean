@@ -7,7 +7,7 @@ import CollatzRemake.HyperCollatz.SupercriticalCycles
 Исследует периодические 2-адические лучи внутри канторова компакта $\mathcal{K}_\infty \subset \mathbb{Z}_2$:
 * В кольце $\mathbb{Z}_2$ периодический путь периода $A = p \cdot K$ с матрицей $(A, B, C)$
   сходится к рациональному числу $\omega = \frac{C}{2^A - 3^B} \in \mathbb{Z}_{(2)}$.
-* `rational_ray_denominator_negative`: доказывает в Lean 4 (0 `sorry`), что для любого
+* `rational_ray_denominator_negative`: доказывает, что для любого
   надкритического периодического пути в непиковом скелете ($3^B > 2^A$) знаменатель $2^A - 3^B$
   **строго отрицателен** ($2^A < 3^B$), а значит $\omega = -\frac{C}{3^B - 2^A} < 0$
   (все рациональные точки аттрактора лежат в отрицательной полуплоскости $\mathbb{Q}_{< 0}$!).

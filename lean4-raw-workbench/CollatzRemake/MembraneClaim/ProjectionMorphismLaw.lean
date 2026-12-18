@@ -4,7 +4,7 @@ import CollatzRemake.MembraneClaim.TorusNeighborhoodDecoder
 # Закон Морфизма Проекций и Сохранения Сложности в Гиперторе (`MembraneClaim.ProjectionMorphismLaw`)
 
 16-й, философски и математически завершающий модуль раздела `MembraneClaim`
-(**52-й модуль проекта**, 100% на чистом ядре Lean 4 `Init`, **0 `sorry`**).
+(**52-й модуль проекта**).
 Формально закрепляет **Закон сопряжения редукторов и проекций гипертора $\widehat{\mathbb{Z}}$**:
 * Любой редуктор, гиперграф или переменный тор является обратимым морфизмом координатной сетки
   внутри универсального гипертора $\widehat{\mathbb{Z}}$, сохраняющим всю информационную структуру
@@ -93,7 +93,7 @@ theorem morphism_preserves_information (X M : Nat) (encode : Nat → Nat) (decod
 /-- Контрольный прогон: сравнение бюджета сложности κ_0 в 4 разных проекциях гипертора $\widehat{\mathbb{Z}}$ -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM MORPHISM LAW: ЗАКОН СОХРАНЕНИЯ СЛОЖНОСТИ В ГИПЕРТОРЕ (0 sorry)"
+  IO.println " MEMBRANE CLAIM MORPHISM LAW: ЗАКОН СОХРАНЕНИЯ СЛОЖНОСТИ В ГИПЕРТОРЕ "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   let ray0 := generateLiveOddRay 45 0
   let k0Slice := leftInfinitePartialSum 10 (ray0.take 12)
@@ -121,6 +121,6 @@ def run : IO Unit := do
   IO.println s!"      4) Расширяющийся тор (2D → 5D)         : длина={bExp.coordLength}, осей={bExp.activeDimensions}, веток={bExp.branchCount} │ вес={totalRepresentationVolume bExp}"
   IO.println "\n  • Вывод: каждый редуктор и гиперграф перекачивает сложность из длины числа в размерность оператора,"
   IO.println "    оставляя сам объект в универсальном гиперторе Ẑ строго инвариантным!"
-  IO.println "  • Теоремы single_axis_glue_id и morphism_preserves_information: ВЕРИФИЦИРОВАНЫ (0 sorry)"
+  IO.println "  • Теоремы single_axis_glue_id и morphism_preserves_information: ВЕРИФИЦИРОВАНЫ "
 
 end CollatzRemake.MembraneClaim.ProjectionMorphismLaw

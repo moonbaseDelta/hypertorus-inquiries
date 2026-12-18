@@ -10,7 +10,7 @@ import CollatzRemake.HyperCollatz.TapeClosure
   всякий префикс на ярусе $r + 1$ является 2-адическим расширением префикса с яруса $r$
   ($\text{pref}_{r+1} \equiv \text{pref}_r \pmod{2^{rK}}$), образуя вложенную башню канторовых шаров.
 * `backward_induction_exact_cardinality`: точная мощность $r$-го канторова приближения
-  $|\mathcal{K}_r| = |S|^r$ (на чистом ядре Lean 4, 0 `sorry`).
+  $|\mathcal{K}_r| = |S|^r$.
 * `inspectCantorAttractorSpectrum`: вычисляет пошаговую сходимость 2-адической меры Хаара,
   фрактальную размерность Хаусдорфа $\dim_H(\mathcal{K}_\infty) = \log_2 |S| / K$ и побитовую
   структуру канонического луча проективного предела $\omega \in \mathcal{K}_\infty \subset \mathbb{Z}_2$.

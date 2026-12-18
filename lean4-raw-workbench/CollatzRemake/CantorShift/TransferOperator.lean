@@ -4,7 +4,7 @@ import CollatzRemake.CantorShift.PiecewiseAdelicBurnout
 # Взвешенный Оператор Переноса Рюэля — Перрона — Фробениуса (`CantorShift.TransferOperator`)
 
 Формально задаёт и исследует матрицу адельного переноса $W_K$ на непиковом скелете
-$S = \mathcal{C}_2 \setminus \{\bar{1}\}$ (100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+$S = \mathcal{C}_2 \setminus \{\bar{1}\}$:
 * `TransferMatrix`: квадратная целочисленная матрица весов $W_K[i, j]$ размера $N \times N$,
   где вес ребра $u \to v$ равен $3^{s(u)}$ (в масштабе $2^{2K}$).
 * `matMul`: стандартное умножение матриц весов $A \cdot B$.

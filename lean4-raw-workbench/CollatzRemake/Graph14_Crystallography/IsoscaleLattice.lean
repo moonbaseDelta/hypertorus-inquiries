@@ -61,7 +61,7 @@ theorem axisE2_in_kernel :
     scaleA4 axisE2 = 0 ∧ scaleB4 axisE2 = 0 ∧ wordLenDelta4 axisE2 = 1 := by
   decide
 
-/-- **Главная теорема о базисе двумерной решётки изомасштабных деформаций (`isoscale_kernel_exact_decomposition`):**
+/-- **теорема о базисе двумерной решётки изомасштабных деформаций (`isoscale_kernel_exact_decomposition`):**
     Вектор $\Delta \vec{c} \in \mathbb{Z}^4$ лежит в ядре $\ker(a, b)$ (то есть $a(\Delta\vec{c}) = 0 \land b(\Delta\vec{c}) = 0$)
     тогда и только тогда, когда он однозначно разлагается по базису $(\vec{e}_1, \vec{e}_2)$:
     $$\Delta \vec{c} = (-\Delta c_{K_0}) \cdot \vec{e}_1 + (\Delta c_{K_1}) \cdot \vec{e}_2.$$ -/

@@ -5,7 +5,7 @@ import CollatzRemake.MembraneClaim.PhaseCriterion
 /-!
 # Декодер Соседних Объектов в Расширяющемся Торе (`MembraneClaim.TorusNeighborhoodDecoder`)
 
-15-й модуль раздела `MembraneClaim` (**51-й модуль проекта**, 100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+15-й модуль раздела `MembraneClaim` (**51-й модуль проекта**):
 * `decodeVariableTorusToNat`: обратный декодер из миниатюрного списка многоосевых кортежей
   слоёв переменного тора $\langle [r_{k,1}, \dots, r_{k,N_k}] \rangle_{V_k}$ обратно в целое число $X$
   (через послойную схему Горнера по объёмам $V_k$ и Китайскую склейку внутри каждого слоя).
@@ -157,6 +157,6 @@ def run : IO Unit := do
   let enc1_n2 := perturbEncodedLayer expandingPrimeTorus enc1 8 3 2 -- сдвиг 7-адической оси в слое k=8 на +2
   inspectNeighbor "Сосед κ_1 №2 (сдвиг 7-адической координаты в слое k=8 на +2)" expandingPrimeTorus enc1_n2
 
-  IO.println "\n  • Теорема layer_term_lt_next_weight и обратный декодер decodeVariableTorus: ВЕРИФИЦИРОВАНЫ (0 sorry)"
+  IO.println "\n  • Теорема layer_term_lt_next_weight и обратный декодер decodeVariableTorus: ВЕРИФИЦИРОВАНЫ "
 
 end CollatzRemake.MembraneClaim.TorusNeighborhoodDecoder

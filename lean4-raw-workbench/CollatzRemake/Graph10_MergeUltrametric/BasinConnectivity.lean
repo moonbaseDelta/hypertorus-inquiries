@@ -88,7 +88,7 @@ theorem adelic_even_shift_mod9_one (a K k : Nat) (ha : terrasIter K a = 1)
   · rw [hq9, Nat.mul_assoc]
     omega
 
-/-- **Главная теорема склейки водосборных бассейнов (`basin_transfer_by_adelic_shift`):**
+/-- **теорема склейки водосборных бассейнов (`basin_transfer_by_adelic_shift`):**
     Если число $a$ сходится к единице за $K$ тактов ($T^K(a) = 1$), то для любого $m \in \mathbb{N}$
     сходимость числа $a + 2^K \cdot m$ сводится к сходимости меньшего редуцированного числа
     $1 + 3^{\text{oddStepsCount } K\ a} \cdot m$:

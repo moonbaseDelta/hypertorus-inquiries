@@ -13,7 +13,7 @@ $$W_{\max} = K_1^{c_{K_1}} \cdot K_0^{c_{K_0}} \cdot R^{c_R} \cdot B^{c_B}:$$
   соседней пары `X :: Y` с `opRank X < opRank Y` в `Y :: X`).
 * `bubbleSortDesc`: полная сортировка произвольного слова $W$ в $W_{\max}$ с сохранением
   мультимножества букв и неубыванием значения $\pi_{\mathbb{Q}}$.
-* `permutohedron_global_max`: **Главная вариационная теорема** — для любого слова $W$
+* `permutohedron_global_max`: **вариационная теорема** — для любого слова $W$
   выполняется $\text{num}(\pi_{\mathbb{Q}}(W)) \le \text{num}(\pi_{\mathbb{Q}}(\text{bubbleSortDesc } W))$
   при равных знаменателях!
 -/
@@ -143,7 +143,7 @@ theorem evalRat_insertDesc_ge (op : FreeOp) : ∀ (W : List FreeOp) (num : Int) 
         rw [← hcons1, ← hcons2] at ih
         exact ⟨Int.le_trans hstep1.1 ih.1, hstep1.2.trans ih.2⟩
 
-/-- **Главная вариационная теорема пермутоэдра (`permutohedron_global_max`):**
+/-- **вариационная теорема пермутоэдра (`permutohedron_global_max`):**
     Для любого слова $W$ и любого начального состояния `(num, den)` с `den > 0`
     значение на $W$ ограничено сверху значением на каноническом $Q$-максимуме `sortDesc W`
     того же пермутоэдра намотки (при одинаковом знаменателе $3^{S_{\text{odd}}}$). -/

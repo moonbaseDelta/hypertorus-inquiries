@@ -1,0 +1,45 @@
+name: Build and Deploy Docs
+
+# Единственное место, которое нужно поменять при переезде в новую папку:
+env:
+  LEAN_PROJECT_DIR: lean4-raw-workbench
+
+on:
+  # Автозапуск при обновлении основной ветки (только если менялся код в папке проекта или сам воркфлоу)
+  push:
+    branches: [ main ]
+    paths:
+      - 'lean4-raw-workbench/**'
+      - '.github/workflows/docs.yml'
+  # Кнопка ручного запуска во вкладке Actions на GitHub
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+  pages: write
+
+# Если запустятся две сборки подряд, старая отменится, а новая дойдёт до конца
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Скачать
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Собрать
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: ${{ env.LEAN_PROJECT_DIR }}
+
+      - name: Сгенерировать и опубликовать
+        uses: leanprover-community/docgen-action@main
+        with:
+          lake-package-directory: ${{ env.LEAN_PROJECT_DIR }}
+          build-page: false

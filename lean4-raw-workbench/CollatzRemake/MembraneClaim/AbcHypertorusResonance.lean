@@ -3,7 +3,7 @@ import CollatzRemake.MembraneClaim.DiscretePadicResplice
   CollatzRemake / MembraneClaim / AbcHypertorusResonance.lean
   Бисистемная оптика гипертора ℤ̂ для abc-троек (a + b = c, gcd(a, b) = 1):
   радикал как спектр активных моно-торов, глубина погружения в степени
-  и закон сохранения сжатия (Теоремы 1–8 без Mathlib и без sorry).
+  и закон сохранения сжатия.
 -/
 
 namespace AbcHypertorusResonance

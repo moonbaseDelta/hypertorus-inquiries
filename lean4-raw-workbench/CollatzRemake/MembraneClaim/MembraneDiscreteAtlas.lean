@@ -3,8 +3,7 @@ import CollatzRemake.MembraneClaim.RayAlgebra
 /-!
 # Дискретный Атлас Точек на Мембране Гипертора (`MembraneClaim.MembraneDiscreteAtlas`)
 
-19-й, итоговый модуль раздела `MembraneClaim` (**55-й верифицированный модуль проекта**,
-100% на чистом ядре Lean 4 `Init`, **0 `sorry`**).
+19-й, итоговый модуль раздела `MembraneClaim` (**55-й верифицированный модуль проекта**).
 Сводит воедино весь конструктивный результат работы:
 * Любой коллатц-подобный объект при фиксации карты проекций гипертора $\widehat{\mathbb{Z}}$
   и переменной системы радиксов однозначно представляется как **дискретная конечная точка
@@ -94,7 +93,7 @@ theorem membraneDiscreteDistance_self : ∀ (c : List Nat), membraneDiscreteDist
 /-- Контрольный прогон: сводный дискретный атлас 4 эталонных точек на мембранах гипертора $\widehat{\mathbb{Z}}$ -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM DISCRETE ATLAS: ДИСКРЕТНЫЙ АТЛАС ТОЧЕК НА МЕМБРАНЕ (0 sorry)"
+  IO.println " MEMBRANE CLAIM DISCRETE ATLAS: ДИСКРЕТНЫЙ АТЛАС ТОЧЕК НА МЕМБРАНЕ "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   let ray0 := generateLiveOddRay 45 0
   let ray1 := generateLiveOddRay 45 1
@@ -126,7 +125,7 @@ def run : IO Unit := do
   let q0 := (certs.getD 0 default).torusLayers.map (·.1)
   let q1 := (certs.getD 1 default).torusLayers.map (·.1)
   IO.println s!"\n  • Дискретное расстояние на мембране между κ₀ и κ₁: {membraneDiscreteDistance q0 q1} слоёв (строго дискретно!)"
-  IO.println "  • Теоремы discrete_membrane_separation и membraneDiscreteDistance_self: ВЕРИФИЦИРОВАНЫ (0 sorry)"
+  IO.println "  • Теоремы discrete_membrane_separation и membraneDiscreteDistance_self: ВЕРИФИЦИРОВАНЫ "
 where
   default : MembranePointCert := {
     name := "", decimalSlice := 0, torusLayers := [], cellularRay := [], annihilatorRay := [],

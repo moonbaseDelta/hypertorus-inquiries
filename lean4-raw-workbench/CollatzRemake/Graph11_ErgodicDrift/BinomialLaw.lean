@@ -108,7 +108,7 @@ def binom : Nat → Nat → Nat
   | 0, _ + 1     => 0
   | n + 1, k + 1 => binom n (k + 1) + binom n k
 
-/-- **Главная теорема биномиального распределения весов (`countCylindersWithWeight_eq_choose`):**
+/-- **теорема биномиального распределения весов (`countCylindersWithWeight_eq_choose`):**
     Для ЛЮБОГО размера окна $K \in \mathbb{N}$ и любого числа нечётных шагов $s \in \mathbb{N}$
     число 2-адических цилиндров $a \in \{0, \dots, 2^K - 1\}$ с $\text{oddStepsCount } K\ a = s$
     строго равно биномиальному коэффициенту $\binom{K}{s}$ (`binom K s`). -/

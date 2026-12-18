@@ -239,7 +239,7 @@ theorem resolveWordToNat_append_replicate_K1 (m : Nat) (W : List FreeOp) (x : Na
         resolveWordToNat_append_K1 W x hres
       exact ih W1 (4 * x + 1) hK1
 
-/-- **Главная теорема обратимости сиракузского декодера (`decodeSingleSyracuseStep_correct`):**
+/-- **теорема обратимости сиракузского декодера (`decodeSingleSyracuseStep_correct`):**
     Для любого нечётного числа `n` (`n % 2 = 1`), если `(nNext, frag) = decodeSingleSyracuseStep n`
     и `nNext` уже достижимо словом `W` (`resolveWordToNat W = some nNext`),
     то приписывание декодированного фрагмента `W ++ frag` гарантированно восстанавливает `n`:

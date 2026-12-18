@@ -6,8 +6,7 @@ import CollatzRemake.CantorShift.MetricDescentBridge
 
 Связывает перевёрнутую цепную дробь (`MembraneClaim.Core` / `InverseFormulas`) с адельной
 теорией оператора переноса $W_K^2$ (`TransferOperator` / `MetricDescentBridge`) и задаёт
-верифицированные 2D/3D координаты `(r, θ, φ)` для визуализации в Python
-(100% на чистом ядре Lean 4 `Init`, **0 `sorry`**):
+верифицированные 2D/3D координаты `(r, θ, φ)` для визуализации в Python:
 * `AdelicMembraneRay`: структура, объединяющая 2-адический числитель $P(A)$,
   3-адический знаменатель $\alpha^{|A|}$ и архимедову мембранную константу $\kappa_b$.
 * `membrane_adelic_contraction_bridge`: **Теорема моста к $W$-оценкам** —
@@ -121,7 +120,7 @@ def traceSphereCoords (steps branchIdx prec : Nat) : List SpherePointSpec :=
 /-- Контрольный прогон модуля `MembraneClaim.AdelicMembrane` -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM ADELIC MEMBRANE: АДЕЛЬНЫЙ МОСТ И 2D/3D КООРДИНАТЫ (0 sorry)"
+  IO.println " MEMBRANE CLAIM ADELIC MEMBRANE: АДЕЛЬНЫЙ МОСТ И 2D/3D КООРДИНАТЫ "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   let pts0 := traceSphereCoords 12 0 18
   let pts1 := traceSphereCoords 12 1 18

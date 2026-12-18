@@ -4,7 +4,7 @@ import CollatzRemake.CantorShift.AdelicSlipBarrier
 # Символическая Сложность Подшифта $p_{\mathcal{K}}(L)$ (`CantorShift.SubwordComplexity`)
 
 Исследует комбинаторную сложность (Subword Complexity) языка допустимых траекторий
-в 2-адическом софическом подшифте $(\mathcal{K}_\infty, \sigma_K)$ (100% на `Init`, **0 `sorry`**):
+в 2-адическом софическом подшифте $(\mathcal{K}_\infty, \sigma_K)$:
 * `extractWord`: извлекает конечное подслово длины $L$ из символического кода орбиты $\Phi_K(x)$:
   $$w = [H_K^0(x) \bmod 2^K,\; H_K^1(x) \bmod 2^K,\; \dots,\; H_K^{L-1}(x) \bmod 2^K].$$
 * `extractWord_drop_one`: **Теорема факториальной замкнутости языка** —

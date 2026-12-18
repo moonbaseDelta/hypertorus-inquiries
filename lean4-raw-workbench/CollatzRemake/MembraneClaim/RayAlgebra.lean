@@ -3,7 +3,7 @@ import CollatzRemake.MembraneClaim.DegeneratePairing
 /-!
 # Ячеистая Лучевая Алгебра и Частичное Вырождение (`MembraneClaim.RayAlgebra`)
 
-18-й модуль раздела `MembraneClaim` (**54-й модуль проекта**, 100% на чистом ядре Lean 4 `Init`, **0 `sorry`**).
+18-й модуль раздела `MembraneClaim` (**54-й модуль проекта**).
 Формально определяет **ячеистую лучевую алгебру** над проекциями гипертора $\widehat{\mathbb{Z}}$
 с обязательным нулевым элементом ($0^\circ \equiv 360^\circ$):
 * `RayCell` и `CellularRay`: минимальное конечное представление объекта в виде кортежа ячеек
@@ -166,7 +166,7 @@ def curvaturePerMille (r : CellularRay) : List Nat :=
 /-- Контрольный прогон ячеистой лучевой алгебры, выделения из аннигиляции и частичного вырождения -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " MEMBRANE CLAIM RAY ALGEBRA: ЯЧЕИСТАЯ ЛУЧЕВАЯ АЛГЕБРА И ВЫРОЖДЕНИЕ (0 sorry)"
+  IO.println " MEMBRANE CLAIM RAY ALGEBRA: ЯЧЕИСТАЯ ЛУЧЕВАЯ АЛГЕБРА И ВЫРОЖДЕНИЕ "
   IO.println "════════════════════════════════════════════════════════════════════════════"
   let ray0 := generateLiveOddRay 40 0
   let ray1 := generateLiveOddRay 40 1

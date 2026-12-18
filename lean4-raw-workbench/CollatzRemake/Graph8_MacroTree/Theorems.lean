@@ -350,7 +350,7 @@ theorem valid_step_K0 (u : MacroNode) (hu : ValidMacroNode u)
                   (fun _ => by decide) (fun h => by contradiction)
   resolves   := resolveWordToNat_append_K0 u.word u.val hu.resolves hmod
 
-/-- **ГЛАВНАЯ ТЕОРЕМА УРОВНЯ 8 (`macroStep_preserves_valid`).**
+/-- **ТЕОРЕМА УРОВНЯ 8 (`macroStep_preserves_valid`).**
 Любой макро-шаг `s ∈ macroChildren u` из математически корректного узла `ValidMacroNode u`
 порождает математически корректного потомка `ValidMacroNode s.target`. -/
 theorem macroStep_preserves_valid (u : MacroNode) (hu : ValidMacroNode u)
