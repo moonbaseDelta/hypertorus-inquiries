@@ -39,8 +39,9 @@ jobs:
           lake-package-directory: ${{ env.LEAN_PROJECT_DIR }}
 
       - name: Поднять Lean-пакет в корень раннера
-        run: mv "${{ env.LEAN_PROJECT_DIR }}"/* "${{ env.LEAN_PROJECT_DIR }}"/.[!.]* . 2>/dev/null || true
-
+        run: |
+          cp -a "${{ env.LEAN_PROJECT_DIR }}/." .
+          rm -rf "${{ env.LEAN_PROJECT_DIR }}"
 
       - name: Сгенерировать и опубликовать
         uses: leanprover-community/docgen-action@main
