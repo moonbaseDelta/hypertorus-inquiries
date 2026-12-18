@@ -41,7 +41,6 @@ jobs:
         with:
           build: false 
 
-
       - name: Подготовить фильтр левого меню для doc-gen4
         run: |
           for bin in /home/runner/.elan/toolchains/*/bin/lake; do
@@ -50,26 +49,73 @@ jobs:
           #!/usr/bin/env bash
           "${bin}.real" "\$@"
           STATUS=\$?
-          if [ \$STATUS -eq 0 ] && [[ "\$*" == *":docs"* ]] && [ -f ".lake/build/doc/navbar.html" ]; then
+          if [ \$STATUS -eq 0 ] && [[ "\$*" == *":docs"* ]]; then
             python3 - <<'PY'
           import re
+          from html.parser import HTMLParser
           from pathlib import Path
 
-          p = Path(".lake/build/doc/navbar.html")
-          html = p.read_text(encoding="utf-8")
-          html = re.sub(
-              r'<details[^>]*>\s*<summary>\s*(?:<[^>]+>\s*)*(?:Init|Lake|Lean|Std|allimported_for_docs)\b.*?</details>',
-              '',
-              html,
-              flags=re.DOTALL,
-          )
-          p.write_text(html, encoding="utf-8")
+          HIDE = {"Init", "Lake", "Lean", "Std", "allimported_for_docs"}
+
+          class FilterNav(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=False)
+                  self.out = []
+                  self.buf = None
+                  self.depth = 0
+
+              def handle_starttag(self, tag, attrs):
+                  raw = self.get_starttag_text()
+                  if tag == "details":
+                      if self.depth == 0:
+                          self.buf = [raw]
+                      else:
+                          self.buf.append(raw)
+                      self.depth += 1
+                  elif self.depth > 0:
+                      self.buf.append(raw)
+                  else:
+                      self.out.append(raw)
+
+              def handle_endtag(self, tag):
+                  raw = f"</{tag}>"
+                  if self.depth > 0:
+                      self.buf.append(raw)
+                      if tag == "details":
+                          self.depth -= 1
+                          if self.depth == 0:
+                              block = "".join(self.buf)
+                              m = re.search(r'<summary[^>]*>(.*?)</summary>', block, re.DOTALL)
+                              title = re.sub(r'<[^>]+>', '', m.group(1)).strip().split()[0] if m else ""
+                              if title not in HIDE:
+                                  self.out.append(block)
+                              self.buf = None
+                  else:
+                      self.out.append(raw)
+
+              def handle_data(self, data):
+                  (self.buf if self.depth > 0 else self.out).append(data)
+
+              def handle_entityref(self, name):
+                  (self.buf if self.depth > 0 else self.out).append(f"&{name};")
+
+              def handle_charref(self, name):
+                  (self.buf if self.depth > 0 else self.out).append(f"&#{name};")
+
+              def handle_comment(self, data):
+                  (self.buf if self.depth > 0 else self.out).append(f"<!--{data}-->")
+
+          for p in Path(".").rglob("navbar.html"):
+              parser = FilterNav()
+              parser.feed(p.read_text(encoding="utf-8"))
+              p.write_text("".join(parser.out), encoding="utf-8")
           PY
           fi
           exit \$STATUS
           EOF
             chmod +x "$bin"
           done
+
 
       - name: Создать редирект с главной страницы в /docs/
         run: |
