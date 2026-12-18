@@ -41,6 +41,27 @@ jobs:
         with:
           build: false
 
+
+
+      - name: Создать редирект с главной страницы в /docs/
+        run: |
+          mkdir -p docs
+          cat <<'EOF' > docs/index.html
+          <!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <meta http-equiv="refresh" content="0; url=./docs/">
+            <link rel="canonical" href="./docs/">
+            <title>Hypertorus Inquiries — Documentation</title>
+            <script>window.location.replace("./docs/");</script>
+          </head>
+          <body>
+            <p>Redirecting to <a href="./docs/">documentation</a>…</p>
+          </body>
+          </html>
+          EOF
+
       - name: Сгенерировать и опубликовать
         uses: leanprover-community/docgen-action@main
         with:
