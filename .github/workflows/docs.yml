@@ -39,8 +39,37 @@ jobs:
       - name: Установить Lean и elan
         uses: leanprover/lean-action@v1
         with:
-          build: false
+          build: false 
 
+
+      - name: Подготовить фильтр левого меню для doc-gen4
+        run: |
+          mkdir -p .ci-bin
+          REAL_LAKE=$(which lake)
+          cat <<EOF > .ci-bin/lake
+          #!/usr/bin/env bash
+          "$REAL_LAKE" "\$@"
+          STATUS=\$?
+          if [ \$STATUS -eq 0 ] && [[ "\$*" == *":docs"* ]] && [ -f ".lake/build/doc/navbar.html" ]; then
+            python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          p = Path(".lake/build/doc/navbar.html")
+          html = p.read_text(encoding="utf-8")
+          html = re.sub(
+              r'<details[^>]*>\s*<summary>\s*(?:Init|Lake|Lean|Std|allimported_for_docs)\b.*?</details>',
+              '',
+              html,
+              flags=re.DOTALL,
+          )
+          p.write_text(html, encoding="utf-8")
+          PY
+          fi
+          exit \$STATUS
+          EOF
+          chmod +x .ci-bin/lake
+          echo "$GITHUB_WORKSPACE/.ci-bin" >> $GITHUB_PATH
 
 
       - name: Создать редирект с главной страницы в /docs/
