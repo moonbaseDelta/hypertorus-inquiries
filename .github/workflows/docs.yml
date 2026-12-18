@@ -44,12 +44,13 @@ jobs:
 
       - name: Подготовить фильтр левого меню для doc-gen4
         run: |
-          mv /home/runner/.elan/bin/lake /home/runner/.elan/bin/lake.real
-          cat <<'EOF' > /home/runner/.elan/bin/lake
+          for bin in /home/runner/.elan/toolchains/*/bin/lake; do
+            mv "$bin" "${bin}.real"
+            cat <<EOF > "$bin"
           #!/usr/bin/env bash
-          /home/runner/.elan/bin/lake.real "$@"
-          STATUS=$?
-          if [ $STATUS -eq 0 ] && [[ "$*" == *":docs"* ]] && [ -f ".lake/build/doc/navbar.html" ]; then
+          "${bin}.real" "\$@"
+          STATUS=\$?
+          if [ \$STATUS -eq 0 ] && [[ "\$*" == *":docs"* ]] && [ -f ".lake/build/doc/navbar.html" ]; then
             python3 - <<'PY'
           import re
           from pathlib import Path
@@ -65,9 +66,10 @@ jobs:
           p.write_text(html, encoding="utf-8")
           PY
           fi
-          exit $STATUS
+          exit \$STATUS
           EOF
-          chmod +x /home/runner/.elan/bin/lake
+            chmod +x "$bin"
+          done
 
       - name: Создать редирект с главной страницы в /docs/
         run: |
