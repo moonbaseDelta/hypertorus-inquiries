@@ -13,6 +13,10 @@ This project is actively evolving and being refactored into a cleaner, reader-fr
 
 It started as a hands-on exercise to test Lean 4's capabilities for formalizing some of my older notes, which corresponds to the code and examples in `p01__Graph1_Binary`, `Graph2_Towers`, and `p04__Graph3_Ternary`. From there, the project took a fairly spontaneous yet productive turn. In its current state, the codebase can be read chronologically by following the `import` order and the example outputs in `Main.lean`, with the core results consolidated in the `s00__MembraneClaim` directory.
 
+#### doc-gen4 can be found here: https://moonbasedelta.github.io/hypertorus-inquiries
+
+
+
 Going forward, the codebase and results will be cleaned up into a clear structure, extracted into isolated data-type definitions, and packaged as Rust and Python libraries accompanied by a lightweight frontend for visually exploring these systems and objects.
 
 > **Note:** This repository does not claim proofs of open number-theoretic conjectures in discrete natural numbers ($\mathbb{N}$); it focuses on structural properties and projection geometry within the projective (or modular) framework.
