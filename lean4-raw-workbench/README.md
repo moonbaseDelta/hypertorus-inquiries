@@ -7,24 +7,24 @@
 ## 1. Архитектура 8 уровней редукции
 
 ```text
-[Уровень 1] Graph1_Binary         ──▶ Классический шаг cltz(n): чётные n/2 и нечётные 3n+1
+[Уровень 1] p01__Graph1_Binary         ──▶ Классический шаг cltz(n): чётные n/2 и нечётные 3n+1
                  │ (сжатие всех делителей 2 за 1 шаг)
 [Уровень 2] Graph2_OddTree        ──▶ Бинарное дерево на нечётных числах N_odd (ветви V и W)
                  │ (обращение шага к корню 1 и стяжение башен (4n+1))
-[Уровень 3] Graph3_Ternary        ──▶ Тернарное дерево L-системы (B, R, K) с 4-м узлом стяжения
-            Graph3_Mosaic         ──▶ Конечный мозаичный автомат по модулю 8 · 3^(h+1) (отсутствие памяти масштаба)
+[Уровень 3] p04__Graph3_Ternary        ──▶ Тернарное дерево L-системы (B, R, K) с 4-м узлом стяжения
+            p05__Graph3_Mosaic         ──▶ Конечный мозаичный автомат по модулю 8 · 3^(h+1) (отсутствие памяти масштаба)
                  │ (снятие запретов: переход в рациональную 4-арную L-систему с 4 узлами стяжения)
-[Уровень 4] Graph4_Unrestricted   ──▶ Свободная рациональная L-система на Q_odd (B, R, K0, K1)
+[Уровень 4] p06__Graph4_Unrestricted   ──▶ Свободная рациональная L-система на Q_odd (B, R, K0, K1)
                  │ (факторизация коллизий и выбор канонических слов)
-[Уровень 5] Graph5_NormalWords    ──▶ Бесклизионное универсальное накрытие L_norm (ветвление (2 + √3)^d)
-            Graph5_FactorSurface  ──▶ Компактные фактор-поверхности S_h (структура A_w = 2^a · 3^c)
+[Уровень 5] p08__Graph5_NormalWords    ──▶ Бесклизионное универсальное накрытие L_norm (ветвление (2 + √3)^d)
+            p07__Graph5_FactorSurface  ──▶ Компактные фактор-поверхности S_h (структура A_w = 2^a · 3^c)
                  │ (расслоение слов по вектору намотки (c_B, c_R, c_K0, c_K1))
-[Уровень 6] Graph6_Permutohedron  ──▶ Многомерные пермутоэдры и закрытая формула числителя S(w) = A_w + B_w
+[Уровень 6] p09__Graph6_Permutohedron  ──▶ Многомерные пермутоэдры и закрытая формула числителя S(w) = A_w + B_w
                  │ (действие группы перестановок на слоях постоянного состава)
-[Уровень 7] Graph7_ResonanceGroup ──▶ Кристаллографические резонансные операторы, стерильность фасет,
+[Уровень 7] p10__Graph7_ResonanceGroup ──▶ Кристаллографические резонансные операторы, стерильность фасет,
                  │                    дихотомия стволов [K1, K0] / [K1, K1] и закон тупиков (3 ∣ n ∧ last = B)
                  │ (отсечение мёртвых дробных веток и сворачивание вынужденных K1-трубок)
-[Уровень 8] Graph8_MacroTree      ──▶ Чистый детерминированный макро-автомат кристаллических фрагментов
+[Уровень 8] p11__Graph8_MacroTree      ──▶ Чистый детерминированный макро-автомат кристаллических фрагментов
                                       и конструктивная матрица переходов M_h с многочленом 9λ³ - 12λ² - 17λ + 2 = 0
 ```
 
@@ -33,24 +33,24 @@
 ## 2. Структура репозитория и ключевые верифицированные теоремы (75+ теорем)
 
 ### Базовые уровни и мосты (`Graph1` — `Graph5`)
-* **`CollatzRemake/Graph1_Binary/`**: базовый шаг `cltz`, цикл `1 → 4 → 2 → 1` (`cycle_1_4_2_1`).
-* **`CollatzRemake/Graph2_OddTree/`** & **`Bridges/BinaryToOdd.lean`**: редукция к нечётным числам, эквивалентность сходимости (`convergesToOne_iff_oddTree`).
-* **`CollatzRemake/Graph3_Ternary/`** & **`Graph3_Mosaic/`**: тернарная L-система, теорема об отсутствии памяти масштаба и детерминированный мозаичный фильтр вычетов в кольце $\mathbb{Z} / (8 \cdot 3^{h+1})\mathbb{Z}$.
-* **`CollatzRemake/Graph4_Unrestricted/`** & **`Bridges/LSystemToNat.lean`**: 4-арная рациональная L-система (`blue`, `red`, `black0`, `black1`), инвариантность нечётности числителя/знаменателя (`evalFreeWord_odd_inv`), аффинная компиляция слов `compileLWord` и мост корректности `resolveWordToNat_sound` (любое слово с $3^d \mid S(w)$ задаёт сходящееся к `1` нечётное число).
-* **`CollatzRemake/Graph5_NormalWords/`** & **`Graph5_FactorSurface/`**: канонический язык $\mathcal{L}_{\text{norm}}$ (запрет `R` в начале и запрет пары `[B, K1]`), явная формула коэффициента $A_w = 2^{c_B + 2c_R + 3c_{K_0} + 2c_{K_1}} \cdot 3^{c_{K_1}}$ (`coeffA_closed_form`).
+* **`CollatzRemake/p01__Graph1_Binary/`**: базовый шаг `cltz`, цикл `1 → 4 → 2 → 1` (`cycle_1_4_2_1`).
+* **`CollatzRemake/Graph2_OddTree/`** & **`p02__Bridges/BinaryToOdd.lean`**: редукция к нечётным числам, эквивалентность сходимости (`convergesToOne_iff_oddTree`).
+* **`CollatzRemake/p04__Graph3_Ternary/`** & **`p05__Graph3_Mosaic/`**: тернарная L-система, теорема об отсутствии памяти масштаба и детерминированный мозаичный фильтр вычетов в кольце $\mathbb{Z} / (8 \cdot 3^{h+1})\mathbb{Z}$.
+* **`CollatzRemake/p06__Graph4_Unrestricted/`** & **`p02__Bridges/LSystemToNat.lean`**: 4-арная рациональная L-система (`blue`, `red`, `black0`, `black1`), инвариантность нечётности числителя/знаменателя (`evalFreeWord_odd_inv`), аффинная компиляция слов `compileLWord` и мост корректности `resolveWordToNat_sound` (любое слово с $3^d \mid S(w)$ задаёт сходящееся к `1` нечётное число).
+* **`CollatzRemake/p08__Graph5_NormalWords/`** & **`p07__Graph5_FactorSurface/`**: канонический язык $\mathcal{L}_{\text{norm}}$ (запрет `R` в начале и запрет пары `[B, K1]`), явная формула коэффициента $A_w = 2^{c_B + 2c_R + 3c_{K_0} + 2c_{K_1}} \cdot 3^{c_{K_1}}$ (`coeffA_closed_form`).
 
 ### Геометрия пермутоэдров и резонансные группы (`Graph6` — `Graph7`)
-* **`CollatzRemake/Graph6_Permutohedron/`**:
+* **`CollatzRemake/p09__Graph6_Permutohedron/`**:
   * `wordSumS_closed_form`: закрытая формула числителя $S(w) = A_w + B_w$ при перестановке букв в слое постоянного состава.
   * `adjacent_swap_commutator`: точный закон дифференциального коммутатора при обмене соседних букв.
-* **`CollatzRemake/Graph7_ResonanceGroup/`**:
+* **`CollatzRemake/p10__Graph7_ResonanceGroup/`**:
   * `resonanceOp_step_formula` и `resonanceOp_preserves_integer_divisibility`: резонансные операторы (перестановки на одном векторе намотки с шагом $3^L \mid \Delta B$) переводят целые нечётные числа строго в целые нечётные числа ($3^d \mid S(w) \implies 3^{d'} \mid S(w')$).
   * `non_K1_start_never_integer`: **Теорема о стерильности входных фасет** — входные фасеты `B`, `R`, `K0` полностью пусты; 100% нечётных натуральных чисел лежат на одной входной фасете `K1`.
   * `k1_edge_dichotomy`: **Теорема о дихотомии магистральных хребтов** — для любой глубины $d \ge 3$ все живые натуральные числа вырастают строго из двух стволов: `[K1, K0, ...]` (ветка числа `13`) и `[K1, K1, ...]` (ветка числа `21`).
   * `blue_leaf_mod3_dead_end`: **Теорема об абсолютном тупике** — любое слово, оканчивающееся на `B` и дающее число $n$ с $3 \mid n$, имеет ровно ноль целочисленных потомков на всех больших глубинах.
 
 ### Детерминированный макро-автомат и матричный спектр (`Graph8`)
-* **`CollatzRemake/Graph8_MacroTree/`**:
+* **`CollatzRemake/p11__Graph8_MacroTree/`**:
   * `Defs.lean`: детерминированный автомат `macroChildren` живых нечётных чисел, где каждое ребро — кристаллический фрагмент длины 1 или 2 (`[X]` или `[X, K1]`), автоматически проглатывающий вынужденные трубки $3 \mid n'$.
   * `Theorems.lean`:
     * `macroStep_preserves_valid`: **теорема корректности уровня 8** — каждый узел макро-дерева строго нечётен, имеет каноническое слово $w \in \mathcal{L}_{\text{norm}}$ и точно реализует L-систему (`resolveWordToNat u.word = some u.val`).
@@ -69,7 +69,7 @@
     * `exactMacroStepPair_eq_macroChildren`: **Теорема о точном соответствии** числового оператора памяти и конструктора макро-дерева `macroChildren`.
 
 
-### 9. 2-адическое сопряжение и двойственность циклов (`CollatzRemake/Graph9_twoAdicConjugacy/`)
+### 9. 2-адическое сопряжение и двойственность циклов (`CollatzRemake/p12__Graph9_twoAdicConjugacy/`)
 * **`Defs.lean` & `Bijection.lean`**:
   * `terrasStep_mod_pow2` & `parityAddress_congr`: теоремы 2-адической непрерывности шага Терраса и локальности $m$-битного адреса чётностей $Q_m(n)$ по модулю $2^m$.
   * `terrasIter_shift_parity` & `parityAddress_injective_mod_pow2`: **Фундаментальная теорема инъективности 2-адической адресации** — отображение $Q_m : \mathbb{Z}/2^m\mathbb{Z} \to \{0, \dots, 2^m - 1\}$ является строгой биекцией.
@@ -77,8 +77,8 @@
   * `invertParityAddress`: быстрый $O(m^2)$ побитовый 2-адический инвертор, восстанавливающий числа (`27`, `871`, `6171`) напрямую из битового потока спуска нормального слова $W \in \mathcal{L}_{\text{norm}}$.
   * `wordAffineParams` & `no_nontrivial_normal_cycles_up_to_len_8`: совместная 3-адическая и 2-адическая характеризация циклов $(3^{S_{\text{odd}}} - 2^K) n_0 = B(W)$ и формальное доказательство отсутствия нетривиальных циклов ($n_0 > 1$) по всему нормальному языку $\mathcal{L}_{\text{norm}}$ длины $1 \le |W| \le 8$.
 
-### 10. Ультраметрика слияния, опорные мосты и Аделическая трансдукция (`CollatzRemake/Graph10_MergeUltrametric/`)
-* **`Defs.lean` & `Bridges.lean`**:
+### 10. Ультраметрика слияния, опорные мосты и Аделическая трансдукция (`CollatzRemake/p13__Graph10_MergeUltrametric/`)
+* **`Defs.lean` & `p02__Bridges.lean`**:
   * `lcaDepth_symm` & `lcaDepth_ultrametric_triangle`: строгие аксиомы древесной ультраметрики слияния $d_{\text{merge}}(w_1, w_2) = 2^{-\text{lcaDepth}(w_1, w_2)}$ на $\mathbb{N}_{\text{odd}}$.
   * `bridge_BR_mod9_2`, `bridge_RB_mod9_4`, `bridge_BB_mod9_8`, `bridge_K1_mod9_1`, `bridge_BK1_mod9_5`, `bridge_RK1_mod9_7`, `all_active_mod9_bridges`: **Теорема 100%-го покрытия опорными мостами** по всем 6 активным остаткам $x \bmod 9 \in \{1, 2, 4, 5, 7, 8\}$ (включая сжимающие 2-шаговые мосты, покрывающие $\approx 66\%$ букв рекордных траекторий).
 * **`DualUltrametrics.lean` & `AdelicTransduction.lean`**:
@@ -91,14 +91,14 @@
   * `adelicWindowStep_eq_terrasIter` & `runAdelicReducer_sound`: формально верифицированный оконный редуктор сходимости.
   * `certifyInOneBasin`: тактический сертификат-доказатель `InOneBasin N`, протоколирующий сходимость 100–200-битных чисел (`cert_2_pow_100_sub_1`, `cert_2_pow_128_add_27`, `cert_3_pow_80_add_2_pow_120`, `cert_2_pow_200_sub_3_pow_50`).
 
-### 11. Эргодический дрейф и спектральные балансы траекторий (`CollatzRemake/Graph11_ErgodicDrift/`)
+### 11. Эргодический дрейф и спектральные балансы траекторий (`CollatzRemake/p14__Graph11_ErgodicDrift/`)
 * **`Defs.lean` & `Theorems.lean`**:
   * Формализованы показатели 2-адического расширения и 3-адического сжатия вдоль слов нормального языка $\mathcal{L}_{\text{norm}}$, а также аффинные и логарифмические балансы дрейфа.
   * Доказаны законы накопления дрейфа при конкатенации префиксов и суффиксов и детерминированные пороги роста/сжатия вдоль ветвей обратного дерева.
 * **`Examples.lean`**:
   * Вычислительная верификация профилей дрейфа на начальных отрезках $\mathbb{N}_{\text{odd}}$ и сверка с критическими порогами.
 
-### 12. Порядок пермутоэдра и вариационная геометрия намотки (`CollatzRemake/Graph12_PermutohedronOrder/`)
+### 12. Порядок пермутоэдра и вариационная геометрия намотки (`CollatzRemake/p15__Graph12_PermutohedronOrder/`)
 * **`CommutatorLattice.lean` — Решётка коммутаторов пермутоэдра**:
   * `opRank` & `permutohedron_edge_strict_pos`: строгий линейный порядок алфавита $B < R < K_0 < K_1$ и полная $4 \times 4$ матрица константных рациональных сдвигов $\Delta(X, Y) = \pi_{\mathbb{Q}}(Y \cdot X) - \pi_{\mathbb{Q}}(X \cdot Y)$ по всем 6 рёбрам 4-арного пермутоэдра ($\Delta(B, R) = +\frac{2}{9}$, $\Delta(R, K_0) = +\frac{4}{9}$, $\Delta(B, K_0) = +\frac{2}{3}$, $\Delta(B, K_1) = +\frac{2}{3}$, $\Delta(R, K_1) = +\frac{4}{3}$, $\Delta(K_0, K_1) = +\frac{8}{3}$).
   * `blue_head_resolve_none`: **Теорема стерильности $Q$-минимума** — любое слово, начинающееся с `.blue` (включая глобальный $Q$-минимум $B^{c_B} R^{c_R} K_0^{c_{K_0}} K_1^{c_{K_1}}$ при $c_B \ge 1$), никогда не разрешается в $\mathbb{N}$.
@@ -124,14 +124,14 @@
 * **Пермутоэдр намотки \(\mathcal{P}(c_B, c_R, c_{K_0}, c_{K_1})\):** расслоение траекторий по вектору частот операторов, решётка инверсий относительно потолка \(W_{\max}\), **Закон Потолка** (\(Q_{\max} \ge 1\)) и точная нижняя граница для беспрепятственного кристалла (\(c_B = 0 \implies N \ge 2^a / 3^b + 1\)).
 
 ### 2. Морфизмы плиток и кристаллографическая классификация (Уровни 13–14)
-* **Двумерные аделические плитки и морфизм склейки \(\Phi_U\) (`Graph13_TileMorphisms`):** точное 6-дольное разбиение плиток \(\tau = (r_2 \bmod 2^m, r_3 \bmod 3^h)\), теорема замкнутости шага K₁ на образе \(\mathcal{L}_{\text{norm}}\) (`inNormalImage_four_mul_add_one`) и единое индуктивное ядро вычетов `inductive_step_of_coveredMod32`.
-* **Изомасштабная решётка и 16 кристаллографических сингоний (`Graph14_Crystallography`):**
+* **Двумерные аделические плитки и морфизм склейки \(\Phi_U\) (`p16__Graph13_TileMorphisms`):** точное 6-дольное разбиение плиток \(\tau = (r_2 \bmod 2^m, r_3 \bmod 3^h)\), теорема замкнутости шага K₁ на образе \(\mathcal{L}_{\text{norm}}\) (`inNormalImage_four_mul_add_one`) и единое индуктивное ядро вычетов `inductive_step_of_coveredMod32`.
+* **Изомасштабная решётка и 16 кристаллографических сингоний (`p17__Graph14_Crystallography`):**
   * Доказан точный базис двумерного ядра \(\ker(a, b) \subset \mathbb{Z}^4\), сохраняющего мультипликативный масштаб \(M = 2^a / 3^b\): \(\vec{e}_1 = (-1, +2, -1, 0)\) (Δ L = 0) и \(\vec{e}_2 = (+2, -2, 0, +1)\) (Δ L = +1).
   * Построена полная классификация всех 2⁴ = 16 сингоний пермутоэдра (спектр размерностей `(5, 6, 4, 1)` для `0D..3D`) и доказано, что ровно **8 сингоний** без K₁ стерильны в \(\mathbb{N}_{>1}\), а 100% нечётных чисел N > 1 живут в **8 открытых сингониях**.
 
-### 3. Постредукторные графы и Автономный Гиперколлатц \(\mathcal{H}_K\) (Уровень 15 + `HyperCollatz`)
-* **Фактор-графы ренормализации \(\mathcal{G}_K\) (`Graph15_SimplicialRenormalization`):** сжатие K-битных окон Терраса в постредукторный граф с перенумерацией вершин, трекингом исходных классов вычетов и отсечением сжимающих над-плиток (\(2^K > 3^s\)).
-* **Автономное ядро Гиперколлатца \(\mathcal{H}_K\) (`CollatzRemake/HyperCollatz/`):**
+### 3. Постредукторные графы и Автономный Гиперколлатц \(\mathcal{H}_K\) (Уровень 15 + `q00__HyperCollatz`)
+* **Фактор-графы ренормализации \(\mathcal{G}_K\) (`p18__Graph15_SimplicialRenormalization`):** сжатие K-битных окон Терраса в постредукторный граф с перенумерацией вершин, трекингом исходных классов вычетов и отсечением сжимающих над-плиток (\(2^K > 3^s\)).
+* **Автономное ядро Гиперколлатца \(\mathcal{H}_K\) (`CollatzRemake/q00__HyperCollatz/`):**
   * `EnergyGraph.lean`: агрегация постредукторного графа в **Энергетический фактор-граф \(\mathcal{E}_K\)** из одного **Стока (\(\mathcal{S}\))** и 3–4 возбуждённых энергетических уровней \(E_s\) (\(3^s > 2^K\)).
   * `BinomialLaw.lean`: строгое доказательство **биномиального закона треугольника Паскаля** (\(\vert{}E_s\vert{} = \binom{K-1}{s-1}\)).
   * `EquivalenceBridge.lean`: **Мост Эквивалентности** — доказательство побитовой тождественности гипершага K-кратной итерации Терраса (\(H_K(N) = T^K(N)\)), строгого сжатия на Стоке (\(H_K(N) < N\)) и редукции сходимости классической гипотезы Коллатца к падению орбит \(\mathcal{H}_K\) в базовое окно.
@@ -159,23 +159,23 @@
 ```text
 CollatzRemake/
 ├── Core/Defs.lean                  -- базовые типы OrdIdx и контейнер графов
-├── Graph1_Binary/                  -- бинарный граф на [N] и [N.5]
+├── p01__Graph1_Binary/                  -- бинарный граф на [N] и [N.5]
 ├── Graph2_Towers/                  -- граф со склеенными башнями и веерами
-├── Graph3_Ternary/                 -- тернарный граф исключительно нечётных чисел
-├── Graph3_Mosaic/                  -- символьная мозаика и фактор-алгебра ℤ / (8 · 3^(h+1)) ℤ
-├── Graph4_Unrestricted/            -- свободный 4-арный рациональный граф / L-система
-├── Graph5_NormalWords/             -- бесклизионное дерево нормальных L-слов (универсальное накрытие)
-├── Graph5_FactorSurface/           -- компактный клеточный фактор-комплекс S_h и гомологии намоток
-├── Graph6_Permutohedron/           -- пермутоэдры намотки, коммутатор перестановок и 3-адические резонансы
-├── Graph1_Basic/ .. Graph10_MergeUltrametric/   # Базовая динамика, L-язык, аффинные мосты и трансдукция T^K
+├── p04__Graph3_Ternary/                 -- тернарный граф исключительно нечётных чисел
+├── p05__Graph3_Mosaic/                  -- символьная мозаика и фактор-алгебра ℤ / (8 · 3^(h+1)) ℤ
+├── p06__Graph4_Unrestricted/            -- свободный 4-арный рациональный граф / L-система
+├── p08__Graph5_NormalWords/             -- бесклизионное дерево нормальных L-слов (универсальное накрытие)
+├── p07__Graph5_FactorSurface/           -- компактный клеточный фактор-комплекс S_h и гомологии намоток
+├── p09__Graph6_Permutohedron/           -- пермутоэдры намотки, коммутатор перестановок и 3-адические резонансы
+├── Graph1_Basic/ .. p13__Graph10_MergeUltrametric/   # Базовая динамика, L-язык, аффинные мосты и трансдукция T^K
 ├── Graph11_WordPermutohedron/                   # Комбинаторика перестановок и решётка инверсий
-├── Graph12_PermutohedronOrder/                  # Врата корня K1, Закон Потолка и границы беспрепятственного кристалла
-├── Graph13_TileMorphisms/                       # Аделические плитки, морфизмы Φ_U и индуктивное ядро вычетов
-├── Graph14_Crystallography/                     # Базис изомасштабной решётки ker(a,b) и 16 сингоний
-├── Graph15_SimplicialRenormalization/           # Постредукторные графы G_K и отсечение над-плиток
-├── HyperCollatz/                                # Автономное ядро Гиперколлатца H_K, граф E_K и Мост Эквивалентности
-├── Bridges/
-│   ├── NatToBinary.lean            -- мост между cltz(n) на ℕ⁺ и Graph1_Binary
+├── p15__Graph12_PermutohedronOrder/                  # Врата корня K1, Закон Потолка и границы беспрепятственного кристалла
+├── p16__Graph13_TileMorphisms/                       # Аделические плитки, морфизмы Φ_U и индуктивное ядро вычетов
+├── p17__Graph14_Crystallography/                     # Базис изомасштабной решётки ker(a,b) и 16 сингоний
+├── p18__Graph15_SimplicialRenormalization/           # Постредукторные графы G_K и отсечение над-плиток
+├── q00__HyperCollatz/                                # Автономное ядро Гиперколлатца H_K, граф E_K и Мост Эквивалентности
+├── p02__Bridges/
+│   ├── NatToBinary.lean            -- мост между cltz(n) на ℕ⁺ и p01__Graph1_Binary
 │   ├── MosaicResolver.lean         -- резолвер паспорта числа, родственников и корня макро-тайла
 │   └── LSystemToNat.lean           -- аффинная форма L-слов и разложение коэффициентов A_w, B_w
 └── AllExamples.lean                -- сводный прогон всех уровней и проверка аксиом
@@ -190,10 +190,10 @@ lake build
 # Запуск всех визуализаций, паспортов макро-тайлов и синтеза L-слов (включая n = 25, 27, 12345)
 lake env lean --run Main.lean
 ```
-### Автономный над-уровень: `CollatzRemake/HyperCollatz/` (18 верифицированных модулей)
-* **Навигатор:** `HYPERCOLLATZ.md` в корне репозитория.
+### Автономный над-уровень: `CollatzRemake/q00__HyperCollatz/` (18 верифицированных модулей)
+* **Навигатор:** `q00__HyperCollatz.md` в корне репозитория.
 * **Индуцированный граф и мост эквивалентности:**
-  * `EnergyGraph.lean`, `BinomialLaw.lean` (`energyLevel_tileCount_eq_binom`), `EquivalenceBridge.lean` (`hyperStep_eq_terrasIter`, `sink_hyperStep_strict_lt`, `hyperCollatz_reaches_base_implies_collatz`).
+  * `EnergyGraph.lean`, `BinomialLaw.lean` (`energyLevel_tileCount_eq_binom`), `EquivalenceBridge.lean` (`hyperStep_eq_terrasIter`, `sink_hyperStep_strict_lt`, `q00__HyperCollatz_reaches_base_implies_collatz`).
 * **Геометрический пресс (ультраметрические симплексы и возгонка):**
   * `SimplexSieve.lean` (`simplex_exact_bisection`, зеркальная разметка с чертой сверху, таблица Кэли $A_K \times A_K \to A_K$, `94.78%` покрытия $\mathbb{N}_{\text{odd}}$ на 20 битах).
   * `RenormalizationTower.lean` (`tower_residue_lower_bound`, `tower_contraction_threshold`, этажи возгонки `50.00% → 6.83%`).
@@ -203,11 +203,11 @@ lake env lean --run Main.lean
   * `ThreeAdicSkeleton.lean` (`hyperStep_mod_three_invariant`, заморозка в $2 \pmod 3$, паспорт сопряжённости в $(\mathbb{Z}/256\mathbb{Z})^\times$), `ResonantAutomaton.lean` ($\mathfrak{R}_K$).
 * **Модель побитового ключа, замыкание ленты и канторов аттрактор:**
   * `KeySpectrum.lean` (`key_exhaustion_autonomous_step`, `key_branching_exact_count`, нулевой бонусный пробег после ключа), `AutonomousTail.lean` (`autonomous_tail_escape_bound`), `TapeClosure.lean` (`two_phase_tape_closure`, `key_measure_exponential_decay`), `FractalCantorAttractor.lean` (`cantor_approx_exact_card`, мера Хаара `3 ppm` на 32 битах).
-* **`CollatzRemake/HyperCollatz/`** — независимый плацдарм ренормализации из 18 верифицированных модулей: индуцированный граф в медленном времени (`EnergyGraph`, `BinomialLaw`, `EquivalenceBridge`), симплексное сито и башня возгонки (`SimplexSieve`, `RenormalizationTower`), матричная полугруппа `ScaleAffMat` и теоремы 2-адического выгорания (`TopLevelBurnout`, `MatrixSemigroup`, `CycleBurnout`, `SupercriticalCycles`), алгебра магм и отсечение радикалов (`MagmaIdeals`, `RadicalPruning`, `LeftAnnihilators`, `CoreAnatomy`, `ThreeAdicSkeleton`, `ResonantAutomaton`), а также модель побитового ключа, замыкание ленты и канторов аттрактор в $\mathbb{Z}_2$ (`KeySpectrum`, `AutonomousTail`, `TapeClosure`, `FractalCantorAttractor`).
+* **`CollatzRemake/q00__HyperCollatz/`** — независимый плацдарм ренормализации из 18 верифицированных модулей: индуцированный граф в медленном времени (`EnergyGraph`, `BinomialLaw`, `EquivalenceBridge`), симплексное сито и башня возгонки (`SimplexSieve`, `RenormalizationTower`), матричная полугруппа `ScaleAffMat` и теоремы 2-адического выгорания (`TopLevelBurnout`, `MatrixSemigroup`, `CycleBurnout`, `SupercriticalCycles`), алгебра магм и отсечение радикалов (`MagmaIdeals`, `RadicalPruning`, `LeftAnnihilators`, `CoreAnatomy`, `ThreeAdicSkeleton`, `ResonantAutomaton`), а также модель побитового ключа, замыкание ленты и канторов аттрактор в $\mathbb{Z}_2$ (`KeySpectrum`, `AutonomousTail`, `TapeClosure`, `FractalCantorAttractor`).
 * **`CollatzRemake/Graph1` .. `Graph10`:** базовые графовые, 2-адические, спектральные и адельные конструкции.
-* **`CollatzRemake/HyperCollatz/` (18 модулей):**
+* **`CollatzRemake/q00__HyperCollatz/` (18 модулей):**
   Индуцированный граф в медленном времени $H_K$, биномиальный спектр, симплексное сито, матричный моноид `ScaleAffMat`, законы 2-адического выгорания, редукция конечных магм, левые аннуляторы, 3-адический фильтр, резонансный автомат $\mathfrak{R}_K$, модель побитового ключа, обрыв автономного хвоста и канторов аттрактор $\mathcal{K}_\infty \subset \mathbb{Z}_2$.
-* **`CollatzRemake/CantorShift/` (16 модулей):**
+* **`CollatzRemake/q01__CantorShift/` (16 модулей):**
   2-адический софический подшифт $(\mathcal{K}_\infty, \sigma_K)$, отрицательные рациональные лучи $\mathbb{Q}_{\text{odd}} \cap \mathcal{K}_\infty$, закон ультраметрического растяжения, закон адельного баланса разности, сжатие адельного объёма трубки, матрица 2-адических цен переключения на гетероклинических мостах, запрет бесшумного скольжения, субмультипликативный оператор переноса Рюэля — Перрона — Фробениуса $W_K$, анализ дефекта переноса на границе ленты и финальный синтез `AdelicFinale`.
 
 
@@ -220,6 +220,6 @@ Acknowledgments & Collaborative Methodology
 
 This research and software suite were developed through an intensive human–AI collaborative workflow between [Твоё Имя / Никнейм] (conceptual direction, mathematical intuition, architectural framing, and problem formulation) and Google Gemini (LLM) acting as an AI research co-pilot and computational architect.
 Specifically, the AI assistant contributed significantly to:
-• Formalizing the heuristic structures, algebraic operators, and projection frameworks (MembraneClaim, \(p\)-adic hyper-torus models, and ray algebras);
+• Formalizing the heuristic structures, algebraic operators, and projection frameworks (s00__MembraneClaim, \(p\)-adic hyper-torus models, and ray algebras);
 • Designing and implementing the automated visualization pipelines, multi-dimensional commutative diagram generators, and parameter-space explorers;
 • Iterative debugging, mathematical structuring, and synthesis of the visual atlases.

@@ -11,7 +11,7 @@
 
 This project is actively evolving and being refactored into a cleaner, reader-friendly form. The code inside `lean4-raw-workbench/` is a raw, "as-is" snapshot of mathematical explorations (written in standalone Lean 4 using only `Init`, with zero external dependencies and zero `sorry`s).
 
-It started as a hands-on exercise to test Lean 4's capabilities for formalizing some of my older notes, which corresponds to the code and examples in `Graph1_Binary`, `Graph2_Towers`, and `Graph3_Ternary`. From there, the project took a fairly spontaneous yet productive turn. In its current state, the codebase can be read chronologically by following the `import` order and the example outputs in `Main.lean`, with the core results consolidated in the `MembraneClaim` directory.
+It started as a hands-on exercise to test Lean 4's capabilities for formalizing some of my older notes, which corresponds to the code and examples in `p01__Graph1_Binary`, `Graph2_Towers`, and `p04__Graph3_Ternary`. From there, the project took a fairly spontaneous yet productive turn. In its current state, the codebase can be read chronologically by following the `import` order and the example outputs in `Main.lean`, with the core results consolidated in the `s00__MembraneClaim` directory.
 
 Going forward, the codebase and results will be cleaned up into a clear structure, extracted into isolated data-type definitions, and packaged as Rust and Python libraries accompanied by a lightweight frontend for visually exploring these systems and objects.
 

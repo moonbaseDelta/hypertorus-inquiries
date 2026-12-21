@@ -1,184 +1,184 @@
 import CollatzRemake
 
-import CollatzRemake.Graph1_Binary.Examples
-import CollatzRemake.Graph2_Towers.Examples
-import CollatzRemake.Graph3_Ternary.Examples
-import CollatzRemake.Graph3_Mosaic.Examples
-import CollatzRemake.Graph4_Unrestricted.Examples
-import CollatzRemake.Graph5_NormalWords.Examples
-import CollatzRemake.Graph5_FactorSurface.Examples
-import CollatzRemake.Graph6_Permutohedron.Examples
-import CollatzRemake.Graph7_ResonanceGroup.Examples
-import CollatzRemake.Graph8_MacroTree.Examples
-import CollatzRemake.Graph9_twoAdicConjugacy.Examples
-import CollatzRemake.Graph10_MergeUltrametric.Examples
-import CollatzRemake.Graph12_PermutohedronOrder.Examples
-import CollatzRemake.Graph14_Crystallography.Examples
-import CollatzRemake.Graph15_SimplicialRenormalization.Examples
-import CollatzRemake.Bridges.Examples
+import CollatzRemake.p01__Graph1_Binary.Examples
+import CollatzRemake.p03__Graph2_Towers.Examples
+import CollatzRemake.p04__Graph3_Ternary.Examples
+import CollatzRemake.p05__Graph3_Mosaic.Examples
+import CollatzRemake.p06__Graph4_Unrestricted.Examples
+import CollatzRemake.p08__Graph5_NormalWords.Examples
+import CollatzRemake.p07__Graph5_FactorSurface.Examples
+import CollatzRemake.p09__Graph6_Permutohedron.Examples
+import CollatzRemake.p10__Graph7_ResonanceGroup.Examples
+import CollatzRemake.p11__Graph8_MacroTree.Examples
+import CollatzRemake.p12__Graph9_twoAdicConjugacy.Examples
+import CollatzRemake.p13__Graph10_MergeUltrametric.Examples
+import CollatzRemake.p15__Graph12_PermutohedronOrder.Examples
+import CollatzRemake.p17__Graph14_Crystallography.Examples
+import CollatzRemake.p18__Graph15_SimplicialRenormalization.Examples
+import CollatzRemake.p02__Bridges.Examples
 
 import CollatzRemake.AllExamples
 
-import CollatzRemake.HyperCollatz.EnergyGraph
-import CollatzRemake.HyperCollatz.Examples
-import CollatzRemake.HyperCollatz.SimplexSieve
-import CollatzRemake.HyperCollatz.RenormalizationTower
-import CollatzRemake.HyperCollatz.TopLevelBurnout
-import CollatzRemake.HyperCollatz.MatrixSemigroup
-import CollatzRemake.HyperCollatz.CycleBurnout
-import CollatzRemake.HyperCollatz.MagmaIdeals
-import CollatzRemake.HyperCollatz.RadicalPruning
-import CollatzRemake.HyperCollatz.LeftAnnihilators
-import CollatzRemake.HyperCollatz.CoreAnatomy
-import CollatzRemake.HyperCollatz.SupercriticalCycles
-import CollatzRemake.HyperCollatz.ThreeAdicSkeleton
-import CollatzRemake.HyperCollatz.ResonantAutomaton
-import CollatzRemake.HyperCollatz.KeySpectrum
-import CollatzRemake.HyperCollatz.AutonomousTail
-import CollatzRemake.HyperCollatz.TapeClosure
-import CollatzRemake.HyperCollatz.FractalCantorAttractor
-import CollatzRemake.HyperCollatz.CantorSubshift
+import CollatzRemake.q00__HyperCollatz.EnergyGraph
+import CollatzRemake.q00__HyperCollatz.Examples
+import CollatzRemake.q00__HyperCollatz.SimplexSieve
+import CollatzRemake.q00__HyperCollatz.RenormalizationTower
+import CollatzRemake.q00__HyperCollatz.TopLevelBurnout
+import CollatzRemake.q00__HyperCollatz.MatrixSemigroup
+import CollatzRemake.q00__HyperCollatz.CycleBurnout
+import CollatzRemake.q00__HyperCollatz.MagmaIdeals
+import CollatzRemake.q00__HyperCollatz.RadicalPruning
+import CollatzRemake.q00__HyperCollatz.LeftAnnihilators
+import CollatzRemake.q00__HyperCollatz.CoreAnatomy
+import CollatzRemake.q00__HyperCollatz.SupercriticalCycles
+import CollatzRemake.q00__HyperCollatz.ThreeAdicSkeleton
+import CollatzRemake.q00__HyperCollatz.ResonantAutomaton
+import CollatzRemake.q00__HyperCollatz.KeySpectrum
+import CollatzRemake.q00__HyperCollatz.AutonomousTail
+import CollatzRemake.q00__HyperCollatz.TapeClosure
+import CollatzRemake.q00__HyperCollatz.FractalCantorAttractor
+import CollatzRemake.q00__HyperCollatz.CantorSubshift
 
-import CollatzRemake.CantorShift.RationalRays
-import CollatzRemake.CantorShift.HardProbes
-import CollatzRemake.CantorShift.UltrametricDynamics
-import CollatzRemake.CantorShift.AdelicBalance
-import CollatzRemake.CantorShift.AdelicTubeVolume
-import CollatzRemake.CantorShift.HeteroclinicCost
-import CollatzRemake.CantorShift.AdelicSlipBarrier
-import CollatzRemake.CantorShift.SubwordComplexity
-import CollatzRemake.CantorShift.PrePeakEscape
-import CollatzRemake.CantorShift.GlobalAdelicRunout
-import CollatzRemake.CantorShift.PiecewiseAdelicBurnout
-import CollatzRemake.CantorShift.TransferOperator
-import CollatzRemake.CantorShift.CarryBoundaryDefect
-import CollatzRemake.CantorShift.AutonomousExtinction
-import CollatzRemake.CantorShift.AdelicFinale
-import CollatzRemake.CantorShift.MetricDescentBridge
+import CollatzRemake.q01__CantorShift.RationalRays
+import CollatzRemake.q01__CantorShift.HardProbes
+import CollatzRemake.q01__CantorShift.UltrametricDynamics
+import CollatzRemake.q01__CantorShift.AdelicBalance
+import CollatzRemake.q01__CantorShift.AdelicTubeVolume
+import CollatzRemake.q01__CantorShift.HeteroclinicCost
+import CollatzRemake.q01__CantorShift.AdelicSlipBarrier
+import CollatzRemake.q01__CantorShift.SubwordComplexity
+import CollatzRemake.q01__CantorShift.PrePeakEscape
+import CollatzRemake.q01__CantorShift.GlobalAdelicRunout
+import CollatzRemake.q01__CantorShift.PiecewiseAdelicBurnout
+import CollatzRemake.q01__CantorShift.TransferOperator
+import CollatzRemake.q01__CantorShift.CarryBoundaryDefect
+import CollatzRemake.q01__CantorShift.AutonomousExtinction
+import CollatzRemake.q01__CantorShift.AdelicFinale
+import CollatzRemake.q01__CantorShift.MetricDescentBridge
 
 import CollatzRemake.Atlas
 
-import CollatzRemake.MembraneClaim.Core
-import CollatzRemake.MembraneClaim.InverseFormulas
-import CollatzRemake.MembraneClaim.AdelicMembrane
-import CollatzRemake.MembraneClaim.AnnihilatingConstants
-import CollatzRemake.MembraneClaim.StructuralIsomorphism
-import CollatzRemake.MembraneClaim.PhaseCriterion
-import CollatzRemake.MembraneClaim.AdelicTorus
-import CollatzRemake.MembraneClaim.UniversalHypertorus
-import CollatzRemake.MembraneClaim.MultiAdicEngine
-import CollatzRemake.MembraneClaim.CrossTorusProjection
-import CollatzRemake.MembraneClaim.BiDirectionalInfinite
-import CollatzRemake.MembraneClaim.HypertorusLift
-import CollatzRemake.MembraneClaim.VariableAxisHypertorus
-import CollatzRemake.MembraneClaim.VariableMultiTorus
-import CollatzRemake.MembraneClaim.CanonicalBasisCriterion
-import CollatzRemake.MembraneClaim.TorusNeighborhoodDecoder
-import CollatzRemake.MembraneClaim.ProjectionMorphismLaw
-import CollatzRemake.MembraneClaim.DegeneratePairing
-import CollatzRemake.MembraneClaim.RayAlgebra
-import CollatzRemake.MembraneClaim.MembraneDiscreteAtlas
-import CollatzRemake.MembraneClaim.BiSystemVerdict
+import CollatzRemake.s00__MembraneClaim.Core
+import CollatzRemake.s00__MembraneClaim.InverseFormulas
+import CollatzRemake.s00__MembraneClaim.AdelicMembrane
+import CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
+import CollatzRemake.s00__MembraneClaim.StructuralIsomorphism
+import CollatzRemake.s00__MembraneClaim.PhaseCriterion
+import CollatzRemake.s00__MembraneClaim.AdelicTorus
+import CollatzRemake.s00__MembraneClaim.UniversalHypertorus
+import CollatzRemake.s00__MembraneClaim.MultiAdicEngine
+import CollatzRemake.s00__MembraneClaim.CrossTorusProjection
+import CollatzRemake.s00__MembraneClaim.BiDirectionalInfinite
+import CollatzRemake.s00__MembraneClaim.HypertorusLift
+import CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
+import CollatzRemake.s00__MembraneClaim.VariableMultiTorus
+import CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion
+import CollatzRemake.s00__MembraneClaim.TorusNeighborhoodDecoder
+import CollatzRemake.s00__MembraneClaim.ProjectionMorphismLaw
+import CollatzRemake.s00__MembraneClaim.DegeneratePairing
+import CollatzRemake.s00__MembraneClaim.RayAlgebra
+import CollatzRemake.s00__MembraneClaim.MembraneDiscreteAtlas
+import CollatzRemake.s00__MembraneClaim.BiSystemVerdict
 
 
 --- easter-eggs
 -- I
-import CollatzRemake.MembraneClaim.TransmembraneBridgeGate
+import CollatzRemake.s00__MembraneClaim.TransmembraneBridgeGate
 -- II
-import CollatzRemake.MembraneClaim.DiscretePadicResplice
+import CollatzRemake.s00__MembraneClaim.DiscretePadicResplice
 -- III
-import CollatzRemake.MembraneClaim.AbcHypertorusResonance
+import CollatzRemake.s00__MembraneClaim.AbcHypertorusResonance
 
 
 import CollatzRemake.HypertorusCoreSpec
 
 
 def main : IO Unit := do
-  --CollatzRemake.Graph1_Binary.Examples.run
-  --CollatzRemake.Graph2_Towers.Examples.run
-  --CollatzRemake.Graph3_Ternary.Examples.run
-  --CollatzRemake.Graph3_Mosaic.Examples.run
-  --CollatzRemake.Graph4_Unrestricted.Examples.run
-  --CollatzRemake.Graph5_NormalWords.Examples.run
-  --CollatzRemake.Graph5_FactorSurface.Examples.run
-  --CollatzRemake.Graph6_Permutohedron.Examples.run
-  --CollatzRemake.Graph7_ResonanceGroup.Examples.run
-  --CollatzRemake.Graph8_MacroTree.Examples.run
-  --CollatzRemake.Graph9_twoAdicConjugacy.Examples.run
-  --CollatzRemake.Graph10_MergeUltrametric.Examples.run
-  --CollatzRemake.Graph12_PermutohedronOrder.Examples.run
-  --CollatzRemake.Graph15_SimplicialRenormalization.Examples.run
+  --CollatzRemake.p01__Graph1_Binary.Examples.run
+  --CollatzRemake.p03__Graph2_Towers.Examples.run
+  --CollatzRemake.p04__Graph3_Ternary.Examples.run
+  --CollatzRemake.p05__Graph3_Mosaic.Examples.run
+  --CollatzRemake.p06__Graph4_Unrestricted.Examples.run
+  --CollatzRemake.p08__Graph5_NormalWords.Examples.run
+  --CollatzRemake.p07__Graph5_FactorSurface.Examples.run
+  --CollatzRemake.p09__Graph6_Permutohedron.Examples.run
+  --CollatzRemake.p10__Graph7_ResonanceGroup.Examples.run
+  --CollatzRemake.p11__Graph8_MacroTree.Examples.run
+  --CollatzRemake.p12__Graph9_twoAdicConjugacy.Examples.run
+  --CollatzRemake.p13__Graph10_MergeUltrametric.Examples.run
+  --CollatzRemake.p15__Graph12_PermutohedronOrder.Examples.run
+  --CollatzRemake.p18__Graph15_SimplicialRenormalization.Examples.run
 
-  --CollatzRemake.Graph14_Crystallography.Examples.run
+  --CollatzRemake.p17__Graph14_Crystallography.Examples.run
 
   --CollatzRemake.AllExamples.runAll
-  --CollatzRemake.Bridges.MosaicResolver.run
-  --CollatzRemake.Bridges.LSystemToNat.run
+  --CollatzRemake.p02__Bridges.MosaicResolver.run
+  --CollatzRemake.p02__Bridges.LSystemToNat.run
   --CollatzRemake.Atlas.run
 
-  --CollatzRemake.HyperCollatz.EnergyGraph.run
-  --CollatzRemake.HyperCollatz.Examples.run
-  --CollatzRemake.HyperCollatz.SimplexSieve.run
-  --CollatzRemake.HyperCollatz.RenormalizationTower.run
-  --CollatzRemake.HyperCollatz.TopLevelBurnout.run
-  --CollatzRemake.HyperCollatz.MatrixSemigroup.run
-  --CollatzRemake.HyperCollatz.CycleBurnout.run
-  --CollatzRemake.HyperCollatz.MagmaIdeals.run
-  --CollatzRemake.HyperCollatz.RadicalPruning.run
-  --CollatzRemake.HyperCollatz.LeftAnnihilators.run
-  --CollatzRemake.HyperCollatz.CoreAnatomy.run
-  --CollatzRemake.HyperCollatz.SupercriticalCycles.run
-  --CollatzRemake.HyperCollatz.ThreeAdicSkeleton.run
-  --CollatzRemake.HyperCollatz.ResonantAutomaton.run
-  --CollatzRemake.HyperCollatz.KeySpectrum.run
-  --CollatzRemake.HyperCollatz.AutonomousTail.run
-  --CollatzRemake.HyperCollatz.TapeClosure.run
-  --CollatzRemake.HyperCollatz.FractalCantorAttractor.run
-  --CollatzRemake.HyperCollatz.CantorSubshift.run
+  --CollatzRemake.q00__HyperCollatz.EnergyGraph.run
+  --CollatzRemake.q00__HyperCollatz.Examples.run
+  --CollatzRemake.q00__HyperCollatz.SimplexSieve.run
+  --CollatzRemake.q00__HyperCollatz.RenormalizationTower.run
+  --CollatzRemake.q00__HyperCollatz.TopLevelBurnout.run
+  --CollatzRemake.q00__HyperCollatz.MatrixSemigroup.run
+  --CollatzRemake.q00__HyperCollatz.CycleBurnout.run
+  --CollatzRemake.q00__HyperCollatz.MagmaIdeals.run
+  --CollatzRemake.q00__HyperCollatz.RadicalPruning.run
+  --CollatzRemake.q00__HyperCollatz.LeftAnnihilators.run
+  --CollatzRemake.q00__HyperCollatz.CoreAnatomy.run
+  --CollatzRemake.q00__HyperCollatz.SupercriticalCycles.run
+  --CollatzRemake.q00__HyperCollatz.ThreeAdicSkeleton.run
+  --CollatzRemake.q00__HyperCollatz.ResonantAutomaton.run
+  --CollatzRemake.q00__HyperCollatz.KeySpectrum.run
+  --CollatzRemake.q00__HyperCollatz.AutonomousTail.run
+  --CollatzRemake.q00__HyperCollatz.TapeClosure.run
+  --CollatzRemake.q00__HyperCollatz.FractalCantorAttractor.run
+  --CollatzRemake.q00__HyperCollatz.CantorSubshift.run
 
-  --CollatzRemake.CantorShift.RationalRays.run
-  --CollatzRemake.CantorShift.HardProbes.run
-  --CollatzRemake.CantorShift.UltrametricDynamics.run
-  --CollatzRemake.CantorShift.AdelicBalance.run
-  --CollatzRemake.CantorShift.AdelicTubeVolume.run
-  --CollatzRemake.CantorShift.HeteroclinicCost.run
-  --CollatzRemake.CantorShift.AdelicSlipBarrier.run
-  --CollatzRemake.CantorShift.SubwordComplexity.run
-  --CollatzRemake.CantorShift.PrePeakEscape.run
-  --CollatzRemake.CantorShift.GlobalAdelicRunout.run
-  --CollatzRemake.CantorShift.PiecewiseAdelicBurnout.run
-  --CollatzRemake.CantorShift.TransferOperator.run
-  --CollatzRemake.CantorShift.CarryBoundaryDefect.run
-  --CollatzRemake.CantorShift.AutonomousExtinction.run
-  --CollatzRemake.CantorShift.AdelicFinale.run
-  --CollatzRemake.CantorShift.MetricDescentBridge.run
+  --CollatzRemake.q01__CantorShift.RationalRays.run
+  --CollatzRemake.q01__CantorShift.HardProbes.run
+  --CollatzRemake.q01__CantorShift.UltrametricDynamics.run
+  --CollatzRemake.q01__CantorShift.AdelicBalance.run
+  --CollatzRemake.q01__CantorShift.AdelicTubeVolume.run
+  --CollatzRemake.q01__CantorShift.HeteroclinicCost.run
+  --CollatzRemake.q01__CantorShift.AdelicSlipBarrier.run
+  --CollatzRemake.q01__CantorShift.SubwordComplexity.run
+  --CollatzRemake.q01__CantorShift.PrePeakEscape.run
+  --CollatzRemake.q01__CantorShift.GlobalAdelicRunout.run
+  --CollatzRemake.q01__CantorShift.PiecewiseAdelicBurnout.run
+  --CollatzRemake.q01__CantorShift.TransferOperator.run
+  --CollatzRemake.q01__CantorShift.CarryBoundaryDefect.run
+  --CollatzRemake.q01__CantorShift.AutonomousExtinction.run
+  --CollatzRemake.q01__CantorShift.AdelicFinale.run
+  --CollatzRemake.q01__CantorShift.MetricDescentBridge.run
 
 
-  -- CollatzRemake.MembraneClaim.Core.run
-  -- CollatzRemake.MembraneClaim.InverseFormulas.run
-  -- CollatzRemake.MembraneClaim.AdelicMembrane.run
-  -- CollatzRemake.MembraneClaim.AnnihilatingConstants.run
-  -- CollatzRemake.MembraneClaim.StructuralIsomorphism.run
-  -- CollatzRemake.MembraneClaim.PhaseCriterion.run
-  -- CollatzRemake.MembraneClaim.AdelicTorus.run
-  -- CollatzRemake.MembraneClaim.UniversalHypertorus.run
-  -- CollatzRemake.MembraneClaim.MultiAdicEngine.run
-  -- CollatzRemake.MembraneClaim.CrossTorusProjection.run
-  -- CollatzRemake.MembraneClaim.BiDirectionalInfinite.run
-  -- CollatzRemake.MembraneClaim.HypertorusLift.run
-  -- CollatzRemake.MembraneClaim.VariableAxisHypertorus.run
-  -- CollatzRemake.MembraneClaim.VariableMultiTorus.run
-  --CollatzRemake.MembraneClaim.CanonicalBasisCriterion.run
-  --CollatzRemake.MembraneClaim.TorusNeighborhoodDecoder.run
-  --CollatzRemake.MembraneClaim.ProjectionMorphismLaw.run
-  --CollatzRemake.MembraneClaim.DegeneratePairing.run
-  --CollatzRemake.MembraneClaim.RayAlgebra.run
-  --CollatzRemake.MembraneClaim.MembraneDiscreteAtlas.run
-  --CollatzRemake.MembraneClaim.BiSystemVerdict.run
+  -- CollatzRemake.s00__MembraneClaim.Core.run
+  -- CollatzRemake.s00__MembraneClaim.InverseFormulas.run
+  -- CollatzRemake.s00__MembraneClaim.AdelicMembrane.run
+  -- CollatzRemake.s00__MembraneClaim.AnnihilatingConstants.run
+  -- CollatzRemake.s00__MembraneClaim.StructuralIsomorphism.run
+  -- CollatzRemake.s00__MembraneClaim.PhaseCriterion.run
+  -- CollatzRemake.s00__MembraneClaim.AdelicTorus.run
+  -- CollatzRemake.s00__MembraneClaim.UniversalHypertorus.run
+  -- CollatzRemake.s00__MembraneClaim.MultiAdicEngine.run
+  -- CollatzRemake.s00__MembraneClaim.CrossTorusProjection.run
+  -- CollatzRemake.s00__MembraneClaim.BiDirectionalInfinite.run
+  -- CollatzRemake.s00__MembraneClaim.HypertorusLift.run
+  -- CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus.run
+  -- CollatzRemake.s00__MembraneClaim.VariableMultiTorus.run
+  --CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion.run
+  --CollatzRemake.s00__MembraneClaim.TorusNeighborhoodDecoder.run
+  --CollatzRemake.s00__MembraneClaim.ProjectionMorphismLaw.run
+  --CollatzRemake.s00__MembraneClaim.DegeneratePairing.run
+  --CollatzRemake.s00__MembraneClaim.RayAlgebra.run
+  --CollatzRemake.s00__MembraneClaim.MembraneDiscreteAtlas.run
+  --CollatzRemake.s00__MembraneClaim.BiSystemVerdict.run
 
   -- but may be??
-  --CollatzRemake.MembraneClaim.TransmembraneBridgeGate.run
-  --CollatzRemake.MembraneClaim.DiscretePadicResplice.run
+  --CollatzRemake.s00__MembraneClaim.TransmembraneBridgeGate.run
+  --CollatzRemake.s00__MembraneClaim.DiscretePadicResplice.run
 
 
   --AbcHypertorusResonance.scanAbcHits 600
@@ -194,12 +194,12 @@ def main : IO Unit := do
   HypertorusCore.runCoreSpecSelfTest
 
 #eval main
---#print axioms CollatzRemake.Graph6_Permutohedron.Theorems.wordSumS_swap_adj
+--#print axioms CollatzRemake.p09__Graph6_Permutohedron.Theorems.wordSumS_swap_adj
 
--- #check CollatzRemake.Graph1_Binary.Theorems.stepDown_valid
--- #check CollatzRemake.Graph1_Binary.Theorems.parent_valid
--- #check CollatzRemake.Graph1_Binary.Theorems.parent_stepDown
--- #check CollatzRemake.Graph1_Binary.Theorems.stepDown_parent
--- #check CollatzRemake.Graph1_Binary.Theorems.no_diamond_children
--- #check CollatzRemake.Graph1_Binary.Theorems.stepDown_injective
--- #check CollatzRemake.Graph1_Binary.Theorems.no_downward_cycle_step
+-- #check CollatzRemake.p01__Graph1_Binary.Theorems.stepDown_valid
+-- #check CollatzRemake.p01__Graph1_Binary.Theorems.parent_valid
+-- #check CollatzRemake.p01__Graph1_Binary.Theorems.parent_stepDown
+-- #check CollatzRemake.p01__Graph1_Binary.Theorems.stepDown_parent
+-- #check CollatzRemake.p01__Graph1_Binary.Theorems.no_diamond_children
+-- #check CollatzRemake.p01__Graph1_Binary.Theorems.stepDown_injective
+-- #check CollatzRemake.p01__Graph1_Binary.Theorems.no_downward_cycle_step

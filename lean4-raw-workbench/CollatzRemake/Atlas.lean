@@ -1,9 +1,9 @@
-import CollatzRemake.Graph12_PermutohedronOrder.ScaleLowerBound
-import CollatzRemake.Graph9_twoAdicConjugacy.Defs
-import CollatzRemake.Graph8_MacroTree.InverseDescent
-import CollatzRemake.Graph14_Crystallography.SyngonyClassification
-import CollatzRemake.HyperCollatz.EquivalenceBridge
-import CollatzRemake.HyperCollatz.EnergyGraph
+import CollatzRemake.p15__Graph12_PermutohedronOrder.ScaleLowerBound
+import CollatzRemake.p12__Graph9_twoAdicConjugacy.Defs
+import CollatzRemake.p11__Graph8_MacroTree.InverseDescent
+import CollatzRemake.p17__Graph14_Crystallography.SyngonyClassification
+import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+import CollatzRemake.q00__HyperCollatz.EnergyGraph
 
 
 /-!
@@ -11,9 +11,9 @@ import CollatzRemake.HyperCollatz.EnergyGraph
 
 Агрегирует проекции всех 12 уровней формальной архитектуры для произвольного нечётного числа $N$:
 * **Уровни 1–5 (`Graph1`–`Graph5`):** нечётный спуск и каноническое слово $W \in \mathcal{L}_{\text{norm}}$ (`normalWord`).
-* **Уровень 8 (`Graph8_MacroTree`):** детерминированная реконструкция пути из корня `1`.
-* **Уровень 9 (`Graph9_twoAdicConjugacy`):** $m$-битный 2-адический адрес спуска $Q_m(n)$.
-* **Уровень 10 (`Graph10_MergeUltrametric`):** активный опорный мост по остатку $N \bmod 9$.
+* **Уровень 8 (`p11__Graph8_MacroTree`):** детерминированная реконструкция пути из корня `1`.
+* **Уровень 9 (`p12__Graph9_twoAdicConjugacy`):** $m$-битный 2-адический адрес спуска $Q_m(n)$.
+* **Уровень 10 (`p13__Graph10_MergeUltrametric`):** активный опорный мост по остатку $N \bmod 9$.
 * **Уровни 11–12 (`Graph11`–`Graph12`):** вектор намотки $(c_B, c_R, c_{K_0}, c_{K_1})$,
   инвариантный масштаб $M = 2^a / 3^b$, аффинный сдвиг $\delta(W) = N - M$,
   потолок пермутоэдра $Q_{\max}$ и относительная глубина инверсий `inv / maxInv`.
@@ -21,17 +21,17 @@ import CollatzRemake.HyperCollatz.EnergyGraph
 
 namespace CollatzRemake.Atlas
 
-open CollatzRemake.Graph4_Unrestricted
-open CollatzRemake.Graph5_NormalWords
-open CollatzRemake.Graph8_MacroTree.InverseDescent
-open CollatzRemake.Graph9_twoAdicConjugacy
-open CollatzRemake.Graph12_PermutohedronOrder
-open CollatzRemake.Graph14_Crystallography
+open CollatzRemake.p06__Graph4_Unrestricted
+open CollatzRemake.p08__Graph5_NormalWords
+open CollatzRemake.p11__Graph8_MacroTree.InverseDescent
+open CollatzRemake.p12__Graph9_twoAdicConjugacy
+open CollatzRemake.p15__Graph12_PermutohedronOrder
+open CollatzRemake.p17__Graph14_Crystallography
 
 
-open CollatzRemake.HyperCollatz
-open CollatzRemake.HyperCollatz.EquivalenceBridge
-open CollatzRemake.HyperCollatz.EnergyGraph
+open CollatzRemake.q00__HyperCollatz
+open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.EnergyGraph
 
 /-- Единый структурный паспорт нечётного числа $N$ через все уровни проекта -/
 structure CollatzProfile where
@@ -93,7 +93,7 @@ def buildProfile (n : Nat) : Option CollatzProfile :=
         n := n
         normalWord := wNorm
         primitiveWord := wPrim
-        isNormal := Graph5_NormalWords.isNormalWord  wNorm
+        isNormal := p08__Graph5_NormalWords.isNormalWord  wNorm
         winding := (cB, cR, cK0, cK1)
         scaleExp := (a, b)
         affineShiftNum := shiftNum
@@ -356,7 +356,7 @@ def buildBridgeOperatorProfile (U : List FreeOp) : BridgeOperatorProfile :=
     else (-sh) / (p2 - p3) + 1
   {
     bridgeWord := U
-    isNormalBridge :=  Graph5_NormalWords.isNormalWord U
+    isNormalBridge :=  p08__Graph5_NormalWords.isNormalWord U
     scaleExp := (a, b)
     affineShift := sh
     isContracting := contr
@@ -667,7 +667,7 @@ def printHyperTrajectory (K N : Nat) (maxSteps : Nat := 15) : IO Unit := do
 
 /-- Единый сводный отчёт по Гиперколлатцу H_K (граф E_K + примеры траекторий) -/
 def printHyperAtlas (K : Nat := 8) : IO Unit := do
-  CollatzRemake.HyperCollatz.EnergyGraph.printEnergyGraph K
+  CollatzRemake.q00__HyperCollatz.EnergyGraph.printEnergyGraph K
   printHyperTrajectory K 27 15
   printHyperTrajectory K 1987 15
   printHyperTrajectory K (2 ^ 30 + 27) 15

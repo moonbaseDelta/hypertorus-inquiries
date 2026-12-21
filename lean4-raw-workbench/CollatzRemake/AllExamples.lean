@@ -1,31 +1,31 @@
-import CollatzRemake.Graph1_Binary.Examples
-import CollatzRemake.Bridges.Examples
-import CollatzRemake.Graph2_Towers.Examples
-import CollatzRemake.Graph3_Ternary.Examples
-import CollatzRemake.Graph3_Ternary.Theorems
+import CollatzRemake.p01__Graph1_Binary.Examples
+import CollatzRemake.p02__Bridges.Examples
+import CollatzRemake.p03__Graph2_Towers.Examples
+import CollatzRemake.p04__Graph3_Ternary.Examples
+import CollatzRemake.p04__Graph3_Ternary.Theorems
 
 namespace CollatzRemake.AllExamples
 
 def runAll : IO Unit := do
   IO.println "=================================================================="
-  IO.println "  1. БИНАРНЫЙ ГРАФ (Graph1_Binary: [N] и [N.5])"
+  IO.println "  1. БИНАРНЫЙ ГРАФ (p01__Graph1_Binary: [N] и [N.5])"
   IO.println "=================================================================="
-  CollatzRemake.Graph1_Binary.Examples.run
+  CollatzRemake.p01__Graph1_Binary.Examples.run
 
   IO.println "\n=================================================================="
   IO.println "  2. МОСТ К НАТУРАЛЬНЫМ ЧИСЛАМ (Bridges: cltzStep и InRootTree)"
   IO.println "=================================================================="
-  CollatzRemake.Bridges.Examples.run
+  CollatzRemake.p02__Bridges.Examples.run
 
   IO.println "\n=================================================================="
   IO.println "  3. ПРОМЕЖУТОЧНЫЙ ГРАФ БАШЕН (Graph2_Towers: бесконечные вееры)"
-  IO.println "=================================================================="
-  CollatzRemake.Graph2_Towers.Examples.run
+  IO.println "===================================p01__Graph1_Binary==============================="
+  CollatzRemake.p03__Graph2_Towers.Examples.run
 
   IO.println "\n=================================================================="
-  IO.println "  4. ФИНАЛЬНЫЙ ТЕРНАРНЫЙ ГРАФ НЕЧЁТНЫХ ЧИСЕЛ (Graph3_Ternary)"
+  IO.println "  4. ФИНАЛЬНЫЙ ТЕРНАРНЫЙ ГРАФ НЕЧЁТНЫХ ЧИСЕЛ (p04__Graph3_Ternary)"
   IO.println "=================================================================="
-  CollatzRemake.Graph3_Ternary.Examples.run
+  CollatzRemake.p04__Graph3_Ternary.Examples.run
 
 
 end CollatzRemake.AllExamples

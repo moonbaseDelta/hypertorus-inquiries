@@ -8,11 +8,11 @@
 
 Проект состоит из трёх последовательных уровней формализации:
 
-1. **`HyperCollatz` (18 модулей) — Комбинаторика окон, башня возгонки и конечные магмы:**
+1. **`q00__HyperCollatz` (18 модулей) — Комбинаторика окон, башня возгонки и конечные магмы:**
    * Формализация ускоренных редукторов, линейных форм $3^m n + c$, нильпотентных идеалов конечных магм и башни накрытий над кольцами вычетов.
-2. **`CantorShift` (17 модулей) — 2-адический канторов сдвиг и оператор переноса $W_K^2$:**
+2. **`q01__CantorShift` (17 модулей) — 2-адический канторов сдвиг и оператор переноса $W_K^2$:**
    * Перевод динамики в пространство 2-адических целых чисел $\mathbb{Z}_2$, доказательство субмультипликативности квадрата оператора переноса $W_K^2$ и экспоненциального вымирания меры неубывающих цилиндров со скоростью $2^{-mc}$.
-3. **`MembraneClaim` (20 модулей + корневой агрегатор) — Мембранная теория и универсальный гипертор $\widehat{\mathbb{Z}}$:**
+3. **`s00__MembraneClaim` (20 модулей + корневой агрегатор) — Мембранная теория и универсальный гипертор $\widehat{\mathbb{Z}}$:**
    * `Core`, `InverseFormulas`, `AdelicMembrane`, `AnnihilatingConstants`, `StructuralIsomorphism`, `PhaseCriterion`, `AdelicTorus`, `UniversalHypertorus`, `MultiAdicEngine`, `CrossTorusProjection`, `BiDirectionalInfinite`, `HypertorusLift`, `VariableAxisHypertorus`, `VariableMultiTorus`, `CanonicalBasisCriterion`, `TorusNeighborhoodDecoder`, `ProjectionMorphismLaw`, `DegeneratePairing`, `RayAlgebra`, `MembraneDiscreteAtlas`, `BiSystemVerdict`.
 
 ---
