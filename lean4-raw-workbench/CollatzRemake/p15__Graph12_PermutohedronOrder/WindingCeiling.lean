@@ -19,7 +19,7 @@ import CollatzRemake.p15__Graph12_PermutohedronOrder.PermutohedronExtremal
 namespace CollatzRemake.p15__Graph12_PermutohedronOrder
 
 open CollatzRemake.p06__Graph4_Unrestricted
-open CollatzRemake.p02__Bridges.LSystemToNat
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
 
 
 

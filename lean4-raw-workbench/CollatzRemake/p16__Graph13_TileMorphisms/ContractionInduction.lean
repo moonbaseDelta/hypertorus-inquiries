@@ -1,5 +1,5 @@
 import CollatzRemake.p16__Graph13_TileMorphisms.BridgeMorphism
-import CollatzRemake.p11__Graph8_MacroTree.Theorems
+import CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
 
 
 /-!
@@ -24,8 +24,8 @@ namespace CollatzRemake.p16__Graph13_TileMorphisms
 
 open CollatzRemake.p06__Graph4_Unrestricted
 open CollatzRemake.p08__Graph5_NormalWords
-open CollatzRemake.p02__Bridges.LSystemToNat
-open CollatzRemake.p11__Graph8_MacroTree.Theorems
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
+open CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
 
 /-- Число $N$ лежит в образе канонического языка $\mathcal{L}_{\text{norm}}$ -/
 def InNormalImage (N : Nat) : Prop :=

@@ -1,5 +1,5 @@
 import CollatzRemake.p16__Graph13_TileMorphisms.Defs
-import CollatzRemake.p11__Graph8_MacroTree.Theorems
+import CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
 
 /-!
 # Алгебраический морфизм склейки мостов $\Phi_U$ (`p16__Graph13_TileMorphisms.BridgeMorphism`)
@@ -20,8 +20,8 @@ import CollatzRemake.p11__Graph8_MacroTree.Theorems
 namespace CollatzRemake.p16__Graph13_TileMorphisms
 
 open CollatzRemake.p06__Graph4_Unrestricted
-open CollatzRemake.p11__Graph8_MacroTree.Theorems
-open CollatzRemake.p02__Bridges.LSystemToNat
+open CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
 open CollatzRemake.p15__Graph12_PermutohedronOrder
 
 /-- Точный целочисленный аффинный сдвиг моста $U$ в формуле $U(x) = \frac{2^{a(U)} x + \text{shift}(U)}{3^{b(U)}}$ -/

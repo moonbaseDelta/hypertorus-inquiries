@@ -1,7 +1,7 @@
 import CollatzRemake.p15__Graph12_PermutohedronOrder.RootGate
 import CollatzRemake.p13__Graph10_MergeUltrametric.Defs
-import CollatzRemake.p11__Graph8_MacroTree.Theorems
-import CollatzRemake.p08__Graph5_NormalWords.Defs
+import CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
+import CollatzRemake.p08__Graph5_NormalWords.f025d__Defs
 
 /-!
 # Беспрепятственный пермутоэдр (`cB = 0`) и 3-фазный автомат (`p15__Graph12_PermutohedronOrder.BlueFreePermutohedron`)
@@ -20,12 +20,12 @@ import CollatzRemake.p08__Graph5_NormalWords.Defs
 namespace CollatzRemake.p15__Graph12_PermutohedronOrder
 
 open CollatzRemake.p06__Graph4_Unrestricted
-open CollatzRemake.p02__Bridges.LSystemToNat
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
 open CollatzRemake.p13__Graph10_MergeUltrametric
 
 open CollatzRemake.p08__Graph5_NormalWords
 open CollatzRemake.p11__Graph8_MacroTree
-open CollatzRemake.p11__Graph8_MacroTree.Theorems
+open CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
 
 /-- Проверяет, что слово $W$ состоит исключительно из букв $\{R, K_0, K_1\}$ ($c_B = 0$) -/
 def isBlueFreeWord : List FreeOp → Bool

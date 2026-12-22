@@ -1,6 +1,6 @@
-import CollatzRemake.p11__Graph8_MacroTree.Theorems
+import CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
 import CollatzRemake.p13__Graph10_MergeUltrametric.Defs
-import CollatzRemake.p11__Graph8_MacroTree.InverseDescent
+import CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent
 import CollatzRemake.p15__Graph12_PermutohedronOrder.BlueFreePermutohedron
 
 /-!
@@ -21,7 +21,7 @@ import CollatzRemake.p15__Graph12_PermutohedronOrder.BlueFreePermutohedron
 namespace CollatzRemake.p15__Graph12_PermutohedronOrder.Examples
 
 open CollatzRemake.p06__Graph4_Unrestricted
-open CollatzRemake.p02__Bridges.LSystemToNat
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
 open CollatzRemake.p15__Graph12_PermutohedronOrder
 
 /-- Проверяет, принадлежит ли слово нормальному языку $\mathcal{L}_{\text{norm}}$
@@ -119,10 +119,10 @@ def inspectPrimitiveAtlas : IO Unit := do
   for k in List.range 22 do
   --for k in List.range 250 do
     let n := 2 * k + 3
-    match CollatzRemake.p11__Graph8_MacroTree.InverseDescent.reconstructPathFromOne n with
+    match CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.reconstructPathFromOne n with
     | none => pure ()
     | some (syr, _) =>
-        let wRaw := CollatzRemake.p11__Graph8_MacroTree.InverseDescent.compressToNormalWord syr
+        let wRaw := CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.compressToNormalWord syr
         let wPrim := stripLeadingRed wRaw
         let vec := windingVector wPrim
         records := records ++ [(n, vec, wPrim)]
@@ -188,10 +188,10 @@ def inspectLayer27Spectrum : IO Unit := do
   let mut neighborHits : List (Nat × (Nat × Nat × Nat × Nat)) := []
   for k in List.range 1000 do
     let n := 2 * k + 3
-    match CollatzRemake.p11__Graph8_MacroTree.InverseDescent.reconstructPathFromOne n with
+    match CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.reconstructPathFromOne n with
     | none => pure ()
     | some (syr, _) =>
-        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.InverseDescent.compressToNormalWord syr)
+        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.compressToNormalWord syr)
         let vec := windingVector wPrim
         if vec == target then
           exactHits := exactHits ++ [(n, wPrim)]
@@ -221,10 +221,10 @@ def inspectCeilingEfficiency : IO Unit := do
   let mut uniqueVecs : List (Nat × Nat × Nat × Nat) := []
   for k in List.range 1000 do
     let n := 2 * k + 3
-    match CollatzRemake.p11__Graph8_MacroTree.InverseDescent.reconstructPathFromOne n with
+    match CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.reconstructPathFromOne n with
     | none => pure ()
     | some (syr, _) =>
-        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.InverseDescent.compressToNormalWord syr)
+        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.compressToNormalWord syr)
         let vec := windingVector wPrim
         if !uniqueVecs.contains vec then
           uniqueVecs := uniqueVecs ++ [vec]
@@ -249,10 +249,10 @@ def inspectCeilingEfficiency : IO Unit := do
 def inspectAffineBackbone : IO Unit := do
   IO.println "\n7. Декомпозиция N = M(намотка) + δ(W), где M = 2^a / 3^b — инвариант всего пермутоэдра:"
   for n in [7, 15, 27, 31, 41, 173, 177, 277, 301, 1987] do
-    match CollatzRemake.p11__Graph8_MacroTree.InverseDescent.reconstructPathFromOne n with
+    match CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.reconstructPathFromOne n with
     | none => pure ()
     | some (syr, _) =>
-        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.InverseDescent.compressToNormalWord syr)
+        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.compressToNormalWord syr)
         let (cB, cR, cK0, cK1) := windingVector wPrim
         let a := cB + 2 * cR + 3 * cK0 + 2 * cK1
         let b := cB + cR + cK0
@@ -267,10 +267,10 @@ def inspectAffineBackbone : IO Unit := do
   let mut _ : Nat := 0
   for k in List.range 1000 do
     let n := 2 * k + 3
-    match CollatzRemake.p11__Graph8_MacroTree.InverseDescent.reconstructPathFromOne n with
+    match CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.reconstructPathFromOne n with
     | none => pure ()
     | some (syr, _) =>
-        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.InverseDescent.compressToNormalWord syr)
+        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.compressToNormalWord syr)
         let (cB, cR, cK0, cK1) := windingVector wPrim
         let a := cB + 2 * cR + 3 * cK0 + 2 * cK1
         let b := cB + cR + cK0
@@ -297,10 +297,10 @@ def inspectInversionGeometry : IO Unit := do
   --for n in [7, 15, 27, 31, 41, 173, 177, 277, 301, 1987] do
   for m in List.range 40 do
     let n := m --+ 123
-    match CollatzRemake.p11__Graph8_MacroTree.InverseDescent.reconstructPathFromOne n with
+    match CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.reconstructPathFromOne n with
     | none => pure ()
     | some (syr, _) =>
-        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.InverseDescent.compressToNormalWord syr)
+        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.compressToNormalWord syr)
         let (cB, cR, cK0, cK1) := windingVector wPrim
         let inv := invToMax wPrim
         let mInv := maxPermInv cB cR cK0 cK1
@@ -334,10 +334,10 @@ def inspectCascadeAndInversionBand : IO Unit := do
   let mut longestRunW : List FreeOp := []
   for k in List.range 8500 do
     let n := 2 * k + 3
-    match CollatzRemake.p11__Graph8_MacroTree.InverseDescent.reconstructPathFromOne n with
+    match CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.reconstructPathFromOne n with
     | none => pure ()
     | some (syr, _) =>
-        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.InverseDescent.compressToNormalWord syr)
+        let wPrim := stripLeadingRed (CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent.compressToNormalWord syr)
         let rLen := maxRunLen wPrim
         if rLen > longestRun then
           longestRun := rLen

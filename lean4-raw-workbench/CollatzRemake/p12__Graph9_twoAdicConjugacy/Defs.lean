@@ -1,4 +1,4 @@
-import CollatzRemake.p11__Graph8_MacroTree.InverseDescent
+import CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent
 
 /-!
 # 2-адическое сопряжение и адресация траекторий (`Graph9_2AdicConjugacy.Defs`)

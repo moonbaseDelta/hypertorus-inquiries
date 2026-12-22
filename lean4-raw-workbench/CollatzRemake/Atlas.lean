@@ -1,6 +1,6 @@
 import CollatzRemake.p15__Graph12_PermutohedronOrder.ScaleLowerBound
 import CollatzRemake.p12__Graph9_twoAdicConjugacy.Defs
-import CollatzRemake.p11__Graph8_MacroTree.InverseDescent
+import CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent
 import CollatzRemake.p17__Graph14_Crystallography.SyngonyClassification
 import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
 import CollatzRemake.q00__HyperCollatz.EnergyGraph
@@ -23,7 +23,7 @@ namespace CollatzRemake.Atlas
 
 open CollatzRemake.p06__Graph4_Unrestricted
 open CollatzRemake.p08__Graph5_NormalWords
-open CollatzRemake.p11__Graph8_MacroTree.InverseDescent
+open CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
 open CollatzRemake.p15__Graph12_PermutohedronOrder
 open CollatzRemake.p17__Graph14_Crystallography

@@ -13,10 +13,10 @@ open CollatzRemake.p12__Graph9_twoAdicConjugacy
     2) Проверка периодических контуров $\mathcal{L}_{\text{norm}}$ на существование циклов в $\mathbb{N}$. -/
 def analyze2AdicConjugacy : IO Unit := do
   for n in [27, 871, 6171] do
-    match InverseDescent.reconstructPathFromOne n with
+    match f040t__InverseDescent.reconstructPathFromOne n with
     | none => pure ()
     | some (syrWord, _) =>
-        let normWord := InverseDescent.compressToNormalWord syrWord
+        let normWord := f040t__InverseDescent.compressToNormalWord syrWord
         let (recN, kBits) := p12__Graph9_twoAdicConjugacy.reconstructNatFromWord2Adic normWord
         IO.println s!"N = {n} → 2-адический адрес длины K = {kBits} бит → invertParityAddress = {recN} (совпадение: {recN == n})"
   IO.println "Проверка периодических слов W из L_norm как кандидатов в замкнутые циклы:"
@@ -47,12 +47,12 @@ def commonWordPrefix : List FreeOp → List FreeOp → List FreeOp
 def analyzeNeighborMergeTopology : IO Unit := do
   let pairs := [3, 5, 7, 9, 11, 13, 15, 25, 27, 29, 31]
   for n in pairs do
-    match InverseDescent.reconstructPathFromOne n, InverseDescent.reconstructPathFromOne (n + 2) with
+    match f040t__InverseDescent.reconstructPathFromOne n, f040t__InverseDescent.reconstructPathFromOne (n + 2) with
     | some (syr1, _), some (syr2, _) =>
-        let w1 := InverseDescent.compressToNormalWord syr1
-        let w2 := InverseDescent.compressToNormalWord syr2
+        let w1 := f040t__InverseDescent.compressToNormalWord syr1
+        let w2 := f040t__InverseDescent.compressToNormalWord syr2
         let lca := commonWordPrefix w1 w2
-        let mergeVal := (p02__Bridges.LSystemToNat.resolveWordToNat lca).getD 1
+        let mergeVal := (p02__Bridges.f021t__LSystemToNat.resolveWordToNat lca).getD 1
         let tail1 := w1.drop lca.length
         let tail2 := w2.drop lca.length
         IO.println s!"({n}, {n + 2}): LCA_len = {lca.length} (точка слияния = {mergeVal}) | хвосты: {tail1} vs {tail2}"
@@ -64,10 +64,10 @@ def run : IO Unit := do
   analyze2AdicConjugacy
 
   IO.println "Проверка аффинного тождества B(W) = 3^S_odd · N - 2^K для N = 27:"
-  match InverseDescent.reconstructPathFromOne 27 with
+  match f040t__InverseDescent.reconstructPathFromOne 27 with
   | none => pure ()
   | some (syr27, _) =>
-      let norm27 := InverseDescent.compressToNormalWord syr27
+      let norm27 := f040t__InverseDescent.compressToNormalWord syr27
       let (sOdd, kTwo, bVal) := p12__Graph9_twoAdicConjugacy.wordAffineParams norm27
       let lhs : Int := (3 ^ sOdd : Nat) * 27 - (2 ^ kTwo : Nat)
       IO.println s!"  • S_odd = {sOdd}, K = {kTwo}, B(W) == 3^41·27 - 2^70: {lhs == bVal}"

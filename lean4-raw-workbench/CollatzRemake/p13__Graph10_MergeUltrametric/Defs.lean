@@ -1,4 +1,4 @@
-import CollatzRemake.p11__Graph8_MacroTree.Theorems
+import CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
 
 /-!
 # Ультраметрика слияния и алгебра опорных мостов (`p13__Graph10_MergeUltrametric.Defs`)
@@ -15,8 +15,8 @@ import CollatzRemake.p11__Graph8_MacroTree.Theorems
 namespace CollatzRemake.p13__Graph10_MergeUltrametric
 
 open CollatzRemake.p06__Graph4_Unrestricted
-open CollatzRemake.p02__Bridges.LSystemToNat
-open CollatzRemake.p11__Graph8_MacroTree.Theorems
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
+open CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
 
 /-- Наибольший общий префикс двух слов (от корня `1`) -/
 def lcaWord : List FreeOp → List FreeOp → List FreeOp

@@ -21,7 +21,7 @@ namespace CollatzRemake.p17__Graph14_Crystallography
 
 open CollatzRemake.p06__Graph4_Unrestricted
 open CollatzRemake.p08__Graph5_NormalWords
-open CollatzRemake.p02__Bridges.LSystemToNat
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
 open CollatzRemake.p15__Graph12_PermutohedronOrder
 
 /-- 4-битная сигнатура кристаллографической сингонии пермутоэдра -/

@@ -1,5 +1,5 @@
 import CollatzRemake.p13__Graph10_MergeUltrametric.Bridges
-import CollatzRemake.p11__Graph8_MacroTree.InverseDescent
+import CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent
 import CollatzRemake.p13__Graph10_MergeUltrametric.DualUltrametrics
 import CollatzRemake.p13__Graph10_MergeUltrametric.AdelicTransduction
 import CollatzRemake.p13__Graph10_MergeUltrametric.AdelicCascade
@@ -19,7 +19,7 @@ import CollatzRemake.p12__Graph9_twoAdicConjugacy.Bijection
 namespace CollatzRemake.p13__Graph10_MergeUltrametric.Examples
 
 open CollatzRemake.p06__Graph4_Unrestricted
-open CollatzRemake.p02__Bridges.LSystemToNat
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
 open CollatzRemake.p11__Graph8_MacroTree
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
 open CollatzRemake.p13__Graph10_MergeUltrametric
@@ -36,9 +36,9 @@ def selectContractionBridge (x : Nat) : Option (String × List FreeOp) :=
 def testContractionBridges : IO Unit := do
   IO.println "1. Действие 2-шаговых сжимающих мостов (x mod 9 ∈ {2, 4, 8}):"
   for x in [11, 13, 17, 29, 31, 35, 83, 85, 89] do
-    match InverseDescent.reconstructPathFromOne x, selectContractionBridge x with
+    match f040t__InverseDescent.reconstructPathFromOne x, selectContractionBridge x with
     | some (syrW, _), some (label, bridge) =>
-        let p := InverseDescent.compressToNormalWord syrW
+        let p := f040t__InverseDescent.compressToNormalWord syrW
         let childWord := p ++ bridge
         let y := (resolveWordToNat childWord).getD 0
         let depth := lcaDepth p childWord
@@ -51,8 +51,8 @@ def testUltrametricBall13 : IO Unit := do
   IO.println "\n2. Ультраметрический шар с центром в узле `13` (глубина LCA ≥ 3):"
   let nodes := [11, 13, 15, 17, 25, 27, 29, 31, 33]
   let words : List (Nat × List FreeOp) := nodes.filterMap fun n =>
-    match InverseDescent.reconstructPathFromOne n with
-    | some (syrW, _) => some (n, InverseDescent.compressToNormalWord syrW)
+    match f040t__InverseDescent.reconstructPathFromOne n with
+    | some (syrW, _) => some (n, f040t__InverseDescent.compressToNormalWord syrW)
     | none => none
   match words.find? (fun (n, _) => n == 13) with
   | none => pure ()
@@ -75,9 +75,9 @@ def countBridgesInWord : List FreeOp → Nat
 def testBridgesInRecordTrajectories : IO Unit := do
   IO.println "\n3. Насыщенность рекордных траекторий сжимающими мостами ([B,R], [R,B], [B,B]):"
   for n in [27, 871, 6171, 77031] do
-    match InverseDescent.reconstructPathFromOne n with
+    match f040t__InverseDescent.reconstructPathFromOne n with
     | some (syrW, _) =>
-        let w := InverseDescent.compressToNormalWord syrW
+        let w := f040t__InverseDescent.compressToNormalWord syrW
         let bridges := countBridgesInWord w
         let coveragePct := (bridges * 2 * 100) / w.length
         IO.println s!"  • N = {n}: длина слова |W| = {w.length}, сжимающих мостов = {bridges} (покрывают {coveragePct}% букв траектории)"
@@ -119,10 +119,10 @@ def decomposeIntoBridges : List FreeOp → Nat → List (String × Nat × Nat)
 /-- 4. Полная пошаговая декомпозиция пути `1 → 27` в цепочку опорных мостов -/
 def testBridgeChainOn27 : IO Unit := do
   IO.println "\n4. Пошаговая декомпозиция пути 1 → 27 в последовательность мостов:"
-  match InverseDescent.reconstructPathFromOne 27 with
+  match f040t__InverseDescent.reconstructPathFromOne 27 with
   | none => pure ()
   | some (syr27, _) =>
-      let w27 := InverseDescent.compressToNormalWord syr27
+      let w27 := f040t__InverseDescent.compressToNormalWord syr27
       let chain := decomposeIntoBridges w27 1
       IO.println s!"  Всего звеньев мостов на пути 1 → 27: {chain.length} (из {w27.length} букв слова)"
       for (label, x, y) in chain do

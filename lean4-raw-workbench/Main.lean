@@ -1,23 +1,23 @@
 import CollatzRemake
 
-import CollatzRemake.p01__Graph1_Binary.Examples
-import CollatzRemake.p03__Graph2_Towers.Examples
-import CollatzRemake.p04__Graph3_Ternary.Examples
-import CollatzRemake.p05__Graph3_Mosaic.Examples
-import CollatzRemake.p06__Graph4_Unrestricted.Examples
-import CollatzRemake.p08__Graph5_NormalWords.Examples
-import CollatzRemake.p07__Graph5_FactorSurface.Examples
-import CollatzRemake.p09__Graph6_Permutohedron.Examples
-import CollatzRemake.p10__Graph7_ResonanceGroup.Examples
-import CollatzRemake.p11__Graph8_MacroTree.Examples
+import CollatzRemake.p01__Graph1_Binary.f003e__Examples
+import CollatzRemake.p03__Graph2_Towers.f008e__Examples
+import CollatzRemake.p04__Graph3_Ternary.f012e__Examples
+import CollatzRemake.p05__Graph3_Mosaic.f016e__Examples
+import CollatzRemake.p06__Graph4_Unrestricted.f019e__Examples
+import CollatzRemake.p08__Graph5_NormalWords.f026e__Examples
+import CollatzRemake.p07__Graph5_FactorSurface.f023e__Examples
+import CollatzRemake.p09__Graph6_Permutohedron.f029e__Examples
+import CollatzRemake.p10__Graph7_ResonanceGroup.f032e__Examples
+import CollatzRemake.p11__Graph8_MacroTree.f036e__Examples
 import CollatzRemake.p12__Graph9_twoAdicConjugacy.Examples
 import CollatzRemake.p13__Graph10_MergeUltrametric.Examples
 import CollatzRemake.p15__Graph12_PermutohedronOrder.Examples
 import CollatzRemake.p17__Graph14_Crystallography.Examples
 import CollatzRemake.p18__Graph15_SimplicialRenormalization.Examples
-import CollatzRemake.p02__Bridges.Examples
+import CollatzRemake.p02__Bridges.f005e__Examples
 
-import CollatzRemake.AllExamples
+import CollatzRemake.f013e__AllExamples
 
 import CollatzRemake.q00__HyperCollatz.EnergyGraph
 import CollatzRemake.q00__HyperCollatz.Examples
@@ -94,16 +94,16 @@ import CollatzRemake.HypertorusCoreSpec
 
 
 def main : IO Unit := do
-  --CollatzRemake.p01__Graph1_Binary.Examples.run
-  --CollatzRemake.p03__Graph2_Towers.Examples.run
-  --CollatzRemake.p04__Graph3_Ternary.Examples.run
-  --CollatzRemake.p05__Graph3_Mosaic.Examples.run
-  --CollatzRemake.p06__Graph4_Unrestricted.Examples.run
-  --CollatzRemake.p08__Graph5_NormalWords.Examples.run
-  --CollatzRemake.p07__Graph5_FactorSurface.Examples.run
-  --CollatzRemake.p09__Graph6_Permutohedron.Examples.run
-  --CollatzRemake.p10__Graph7_ResonanceGroup.Examples.run
-  --CollatzRemake.p11__Graph8_MacroTree.Examples.run
+  --CollatzRemake.p01__Graph1_Binary.f003e__Examples.run
+  --CollatzRemake.p03__Graph2_Towers.f008e__Examples.run
+  --CollatzRemake.p04__Graph3_Ternary.f012e__Examples.run
+  --CollatzRemake.p05__Graph3_Mosaic.f016e__Examples.run
+  --CollatzRemake.p06__Graph4_Unrestricted.f019e__Examples.run
+  --CollatzRemake.p08__Graph5_NormalWords.f026e__Examples.run
+  --CollatzRemake.p07__Graph5_FactorSurface.f023e__Examples.run
+  --CollatzRemake.p09__Graph6_Permutohedron.f029e__Examples.run
+  --CollatzRemake.p10__Graph7_ResonanceGroup.f032e__Examples.run
+  --CollatzRemake.p11__Graph8_MacroTree.f036e__Examples.run
   --CollatzRemake.p12__Graph9_twoAdicConjugacy.Examples.run
   --CollatzRemake.p13__Graph10_MergeUltrametric.Examples.run
   --CollatzRemake.p15__Graph12_PermutohedronOrder.Examples.run
@@ -111,9 +111,9 @@ def main : IO Unit := do
 
   --CollatzRemake.p17__Graph14_Crystallography.Examples.run
 
-  --CollatzRemake.AllExamples.runAll
-  --CollatzRemake.p02__Bridges.MosaicResolver.run
-  --CollatzRemake.p02__Bridges.LSystemToNat.run
+  --CollatzRemake.f013e__AllExamples.runAll
+  --CollatzRemake.p02__Bridges.f014d__MosaicResolver.run
+  --CollatzRemake.p02__Bridges.f021t__LSystemToNat.run
   --CollatzRemake.Atlas.run
 
   --CollatzRemake.q00__HyperCollatz.EnergyGraph.run
@@ -194,12 +194,12 @@ def main : IO Unit := do
   HypertorusCore.runCoreSpecSelfTest
 
 #eval main
---#print axioms CollatzRemake.p09__Graph6_Permutohedron.Theorems.wordSumS_swap_adj
+--#print axioms CollatzRemake.p09__Graph6_Permutohedron.f030t__Theorems.wordSumS_swap_adj
 
--- #check CollatzRemake.p01__Graph1_Binary.Theorems.stepDown_valid
--- #check CollatzRemake.p01__Graph1_Binary.Theorems.parent_valid
--- #check CollatzRemake.p01__Graph1_Binary.Theorems.parent_stepDown
--- #check CollatzRemake.p01__Graph1_Binary.Theorems.stepDown_parent
--- #check CollatzRemake.p01__Graph1_Binary.Theorems.no_diamond_children
--- #check CollatzRemake.p01__Graph1_Binary.Theorems.stepDown_injective
--- #check CollatzRemake.p01__Graph1_Binary.Theorems.no_downward_cycle_step
+-- #check CollatzRemake.p01__Graph1_Binary.f004t__Theorems.stepDown_valid
+-- #check CollatzRemake.p01__Graph1_Binary.f004t__Theorems.parent_valid
+-- #check CollatzRemake.p01__Graph1_Binary.f004t__Theorems.parent_stepDown
+-- #check CollatzRemake.p01__Graph1_Binary.f004t__Theorems.stepDown_parent
+-- #check CollatzRemake.p01__Graph1_Binary.f004t__Theorems.no_diamond_children
+-- #check CollatzRemake.p01__Graph1_Binary.f004t__Theorems.stepDown_injective
+-- #check CollatzRemake.p01__Graph1_Binary.f004t__Theorems.no_downward_cycle_step

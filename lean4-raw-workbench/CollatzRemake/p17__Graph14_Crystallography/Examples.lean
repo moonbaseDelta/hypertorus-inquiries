@@ -1,5 +1,5 @@
 import CollatzRemake.p17__Graph14_Crystallography.SyngonyClassification
-import CollatzRemake.p11__Graph8_MacroTree.InverseDescent
+import CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent
 import CollatzRemake.p15__Graph12_PermutohedronOrder.ScaleLowerBound
 
 /-!
@@ -9,7 +9,7 @@ import CollatzRemake.p15__Graph12_PermutohedronOrder.ScaleLowerBound
 namespace CollatzRemake.p17__Graph14_Crystallography.Examples
 
 open CollatzRemake.p06__Graph4_Unrestricted
-open CollatzRemake.p11__Graph8_MacroTree.InverseDescent
+open CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent
 open CollatzRemake.p15__Graph12_PermutohedronOrder
 
 private def stripLeadingRedLocal : List FreeOp → List FreeOp

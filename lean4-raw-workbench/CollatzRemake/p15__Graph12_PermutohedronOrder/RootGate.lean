@@ -17,7 +17,7 @@ import CollatzRemake.p15__Graph12_PermutohedronOrder.CommutatorLattice
 namespace CollatzRemake.p15__Graph12_PermutohedronOrder
 
 open CollatzRemake.p06__Graph4_Unrestricted
-open CollatzRemake.p02__Bridges.LSystemToNat
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
 
 /-- **Теорема стерильности луча `K0` на корне (`black0_head_resolve_none`):**
     Поскольку $K_0(1) = 3$, а ни один шаг в L-системе не выводит делимость на $3^d$,

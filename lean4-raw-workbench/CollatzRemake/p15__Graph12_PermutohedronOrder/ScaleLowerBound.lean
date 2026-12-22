@@ -1,6 +1,6 @@
 import CollatzRemake.p15__Graph12_PermutohedronOrder.BlueFreePermutohedron
 import CollatzRemake.p15__Graph12_PermutohedronOrder.WindingCeiling
-import CollatzRemake.p11__Graph8_MacroTree.Theorems
+import CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
 
 /-!
 # Теорема точной нижней границы беспрепятственного пермутоэдра (`p15__Graph12_PermutohedronOrder.ScaleLowerBound`)
@@ -22,10 +22,10 @@ import CollatzRemake.p11__Graph8_MacroTree.Theorems
 namespace CollatzRemake.p15__Graph12_PermutohedronOrder
 
 open CollatzRemake.p06__Graph4_Unrestricted
-open CollatzRemake.p02__Bridges.LSystemToNat
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
 open CollatzRemake.p13__Graph10_MergeUltrametric
 open CollatzRemake.p15__Graph12_PermutohedronOrder
-open CollatzRemake.p11__Graph8_MacroTree.Theorems
+open CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
 
 /-- Суммарный показатель степени двойки $a(W) = c_B + 2 c_R + 3 c_{K_0} + 2 c_{K_1}$ -/
 def pow2Exp : List FreeOp → Nat

@@ -15,8 +15,8 @@ import CollatzRemake.p13__Graph10_MergeUltrametric.Defs
 namespace CollatzRemake.p13__Graph10_MergeUltrametric
 
 open CollatzRemake.p06__Graph4_Unrestricted
-open CollatzRemake.p02__Bridges.LSystemToNat
-open CollatzRemake.p11__Graph8_MacroTree.Theorems
+open CollatzRemake.p02__Bridges.f021t__LSystemToNat
+open CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
 
 /-- **Мост 1 (`bridge_BR_mod9_2`):**
     Для любого $x \equiv 2 \pmod 9$ (достижимого префиксом $P$) 2-буквенный фрагмент `[.blue, .red]`

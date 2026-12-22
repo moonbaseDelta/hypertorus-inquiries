@@ -1,36 +1,36 @@
-import CollatzRemake.p00__Core.Defs
-import CollatzRemake.p01__Graph1_Binary.Defs
-import CollatzRemake.p01__Graph1_Binary.Theorems
+import CollatzRemake.p00__Core.f001d__Defs
+import CollatzRemake.p01__Graph1_Binary.f002d__Defs
+import CollatzRemake.p01__Graph1_Binary.f004t__Theorems
 
-import CollatzRemake.p03__Graph2_Towers.Defs
-import CollatzRemake.p03__Graph2_Towers.Theorems
+import CollatzRemake.p03__Graph2_Towers.f007d__Defs
+import CollatzRemake.p03__Graph2_Towers.f009t__Theorems
 
-import CollatzRemake.p04__Graph3_Ternary.Defs
-import CollatzRemake.p04__Graph3_Ternary.Theorems
+import CollatzRemake.p04__Graph3_Ternary.f010d__Defs
+import CollatzRemake.p04__Graph3_Ternary.f011t__Theorems
 
-import CollatzRemake.p05__Graph3_Mosaic.Defs
-import CollatzRemake.p05__Graph3_Mosaic.Theorems
+import CollatzRemake.p05__Graph3_Mosaic.f015d__Defs
+import CollatzRemake.p05__Graph3_Mosaic.f017t__Theorems
 
-import CollatzRemake.p06__Graph4_Unrestricted.Defs
-import CollatzRemake.p06__Graph4_Unrestricted.Theorems
+import CollatzRemake.p06__Graph4_Unrestricted.f018d__Defs
+import CollatzRemake.p06__Graph4_Unrestricted.f020t__Theorems
 
-import CollatzRemake.p08__Graph5_NormalWords.Defs
-import CollatzRemake.p08__Graph5_NormalWords.Theorems
+import CollatzRemake.p08__Graph5_NormalWords.f025d__Defs
+import CollatzRemake.p08__Graph5_NormalWords.f027t__Theorems
 
-import CollatzRemake.p07__Graph5_FactorSurface.Defs
-import CollatzRemake.p07__Graph5_FactorSurface.Theorems
+import CollatzRemake.p07__Graph5_FactorSurface.f022d__Defs
+import CollatzRemake.p07__Graph5_FactorSurface.f024t___Theorems
 
-import CollatzRemake.p09__Graph6_Permutohedron.Defs
-import CollatzRemake.p09__Graph6_Permutohedron.Theorems
+import CollatzRemake.p09__Graph6_Permutohedron.f028d__Defs
+import CollatzRemake.p09__Graph6_Permutohedron.f030t__Theorems
 
-import CollatzRemake.p10__Graph7_ResonanceGroup.Defs
-import CollatzRemake.p10__Graph7_ResonanceGroup.Theorems
+import CollatzRemake.p10__Graph7_ResonanceGroup.f031d__Defs
+import CollatzRemake.p10__Graph7_ResonanceGroup.f033t__Theorems
 
-import CollatzRemake.p11__Graph8_MacroTree.Defs
-import CollatzRemake.p11__Graph8_MacroTree.Theorems
-import CollatzRemake.p11__Graph8_MacroTree.DipoleLattice
-import CollatzRemake.p11__Graph8_MacroTree.ExactMemoryMatrix
-import CollatzRemake.p11__Graph8_MacroTree.InverseDescent
+import CollatzRemake.p11__Graph8_MacroTree.f034d__Defs
+import CollatzRemake.p11__Graph8_MacroTree.f035t__Theorems
+import CollatzRemake.p11__Graph8_MacroTree.f038t__DipoleLattice
+import CollatzRemake.p11__Graph8_MacroTree.f039t__ExactMemoryMatrix
+import CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent
 
 import CollatzRemake.p12__Graph9_twoAdicConjugacy.Defs
 import CollatzRemake.p12__Graph9_twoAdicConjugacy.Bijection
@@ -73,6 +73,6 @@ import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
 
 import CollatzRemake.q01__CantorShift.SymbolicSpace
 
-import CollatzRemake.p02__Bridges.NatToBinary
-import CollatzRemake.p02__Bridges.MosaicResolver
-import CollatzRemake.p02__Bridges.LSystemToNat
+import CollatzRemake.p02__Bridges.f006t__NatToBinary
+import CollatzRemake.p02__Bridges.f014d__MosaicResolver
+import CollatzRemake.p02__Bridges.f021t__LSystemToNat

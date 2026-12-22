@@ -1949,7 +1949,7 @@ theorem rad_coprime_of_coprime (a b : Nat) (ha : 1 ≤ a) (hb : 1 ≤ b)
       (что выполнено автоматически, если каждый простой множитель входит в степени $k \cdot v \le v + u$),
       то тройка **не может пробить единичное плато** (`AbcBoundHolds 1 u v a b c`). -/
   theorem shallow_towers_stay_on_unit_plateau (a b c u v : Nat)
-      (ha : 1 ≤ a) (hb : 1 ≤ b) (hc : 1 ≤ c)
+      (ha : 1 ≤ a) (hb : 1 ≤ b) (_ : 1 ≤ c)
       (h_shallow : (a * b * c) ^ v ≤ rad (a * b * c) ^ (v + u)) :
       AbcBoundHolds 1 u v a b c := by
     unfold AbcBoundHolds
