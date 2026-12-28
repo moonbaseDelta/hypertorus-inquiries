@@ -1,5 +1,5 @@
 import CollatzRemake.f013e__AllExamples
-import CollatzRemake.Atlas
+import CollatzRemake.f111e__Atlas
 import CollatzRemake.p02__Bridges.f005e__Examples
 import CollatzRemake.p02__Bridges.f021t__LSystemToNat
 import CollatzRemake.p02__Bridges.f014d__MosaicResolver

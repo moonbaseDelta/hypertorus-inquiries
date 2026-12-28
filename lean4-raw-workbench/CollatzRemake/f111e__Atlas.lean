@@ -7,7 +7,7 @@ import CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 
 
 /-!
-# Единый Атлас и Паспорт числа Коллатца (`CollatzRemake.Atlas`)
+# Единый Атлас и Паспорт числа Коллатца (`CollatzRemake.f111e__Atlas`)
 
 Агрегирует проекции всех 12 уровней формальной архитектуры для произвольного нечётного числа $N$:
 * **Уровни 1–5 (`Graph1`–`Graph5`):** нечётный спуск и каноническое слово $W \in \mathcal{L}_{\text{norm}}$ (`normalWord`).
@@ -19,7 +19,7 @@ import CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
   потолок пермутоэдра $Q_{\max}$ и относительная глубина инверсий `inv / maxInv`.
 -/
 
-namespace CollatzRemake.Atlas
+namespace CollatzRemake.f111e__Atlas
 
 open CollatzRemake.p06__Graph4_Unrestricted
 open CollatzRemake.p08__Graph5_NormalWords
@@ -685,4 +685,4 @@ def run : IO Unit := do
   --demoMosaicTiles
 
   printHyperAtlas 8
-end CollatzRemake.Atlas
+end CollatzRemake.f111e__Atlas

@@ -56,7 +56,7 @@ import CollatzRemake.q01__CantorShift.f108t__AutonomousExtinction
 import CollatzRemake.q01__CantorShift.f109t__AdelicFinale
 import CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
 
-import CollatzRemake.Atlas
+import CollatzRemake.f111e__Atlas
 
 import CollatzRemake.s00__MembraneClaim.Core
 import CollatzRemake.s00__MembraneClaim.InverseFormulas
@@ -114,7 +114,7 @@ def main : IO Unit := do
   --CollatzRemake.f013e__AllExamples.runAll
   --CollatzRemake.p02__Bridges.f014d__MosaicResolver.run
   --CollatzRemake.p02__Bridges.f021t__LSystemToNat.run
-  --CollatzRemake.Atlas.run
+  --CollatzRemake.f111e__Atlas.run
 
   --CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph.run
   --CollatzRemake.q00__HyperCollatz.f076e__Examples.run
