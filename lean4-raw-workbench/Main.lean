@@ -39,22 +39,22 @@ import CollatzRemake.q00__HyperCollatz.f091t__TapeClosure
 import CollatzRemake.q00__HyperCollatz.f092t__FractalCantorAttractor
 import CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift
 
-import CollatzRemake.q01__CantorShift.RationalRays
-import CollatzRemake.q01__CantorShift.HardProbes
-import CollatzRemake.q01__CantorShift.UltrametricDynamics
-import CollatzRemake.q01__CantorShift.AdelicBalance
-import CollatzRemake.q01__CantorShift.AdelicTubeVolume
-import CollatzRemake.q01__CantorShift.HeteroclinicCost
-import CollatzRemake.q01__CantorShift.AdelicSlipBarrier
-import CollatzRemake.q01__CantorShift.SubwordComplexity
-import CollatzRemake.q01__CantorShift.PrePeakEscape
-import CollatzRemake.q01__CantorShift.GlobalAdelicRunout
-import CollatzRemake.q01__CantorShift.PiecewiseAdelicBurnout
-import CollatzRemake.q01__CantorShift.TransferOperator
-import CollatzRemake.q01__CantorShift.CarryBoundaryDefect
-import CollatzRemake.q01__CantorShift.AutonomousExtinction
-import CollatzRemake.q01__CantorShift.AdelicFinale
-import CollatzRemake.q01__CantorShift.MetricDescentBridge
+import CollatzRemake.q01__CantorShift.f095t__RationalRays
+import CollatzRemake.q01__CantorShift.f096t__HardProbes
+import CollatzRemake.q01__CantorShift.f097t__UltrametricDynamics
+import CollatzRemake.q01__CantorShift.f098t__AdelicBalance
+import CollatzRemake.q01__CantorShift.f099t__AdelicTubeVolume
+import CollatzRemake.q01__CantorShift.f100t__HeteroclinicCost
+import CollatzRemake.q01__CantorShift.f101t__AdelicSlipBarrier
+import CollatzRemake.q01__CantorShift.f102t__SubwordComplexity
+import CollatzRemake.q01__CantorShift.f103t__PrePeakEscape
+import CollatzRemake.q01__CantorShift.f104t__GlobalAdelicRunout
+import CollatzRemake.q01__CantorShift.f105t__PiecewiseAdelicBurnout
+import CollatzRemake.q01__CantorShift.f106t__TransferOperator
+import CollatzRemake.q01__CantorShift.f107t__CarryBoundaryDefect
+import CollatzRemake.q01__CantorShift.f108t__AutonomousExtinction
+import CollatzRemake.q01__CantorShift.f109t__AdelicFinale
+import CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
 
 import CollatzRemake.Atlas
 
@@ -136,22 +136,22 @@ def main : IO Unit := do
   --CollatzRemake.q00__HyperCollatz.f092t__FractalCantorAttractor.run
   --CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift.run
 
-  --CollatzRemake.q01__CantorShift.RationalRays.run
-  --CollatzRemake.q01__CantorShift.HardProbes.run
-  --CollatzRemake.q01__CantorShift.UltrametricDynamics.run
-  --CollatzRemake.q01__CantorShift.AdelicBalance.run
-  --CollatzRemake.q01__CantorShift.AdelicTubeVolume.run
-  --CollatzRemake.q01__CantorShift.HeteroclinicCost.run
-  --CollatzRemake.q01__CantorShift.AdelicSlipBarrier.run
-  --CollatzRemake.q01__CantorShift.SubwordComplexity.run
-  --CollatzRemake.q01__CantorShift.PrePeakEscape.run
-  --CollatzRemake.q01__CantorShift.GlobalAdelicRunout.run
-  --CollatzRemake.q01__CantorShift.PiecewiseAdelicBurnout.run
-  --CollatzRemake.q01__CantorShift.TransferOperator.run
-  --CollatzRemake.q01__CantorShift.CarryBoundaryDefect.run
-  --CollatzRemake.q01__CantorShift.AutonomousExtinction.run
-  --CollatzRemake.q01__CantorShift.AdelicFinale.run
-  --CollatzRemake.q01__CantorShift.MetricDescentBridge.run
+  --CollatzRemake.q01__CantorShift.f095t__RationalRays.run
+  --CollatzRemake.q01__CantorShift.f096t__HardProbes.run
+  --CollatzRemake.q01__CantorShift.f097t__UltrametricDynamics.run
+  --CollatzRemake.q01__CantorShift.f098t__AdelicBalance.run
+  --CollatzRemake.q01__CantorShift.f099t__AdelicTubeVolume.run
+  --CollatzRemake.q01__CantorShift.f100t__HeteroclinicCost.run
+  --CollatzRemake.q01__CantorShift.f101t__AdelicSlipBarrier.run
+  --CollatzRemake.q01__CantorShift.f102t__SubwordComplexity.run
+  --CollatzRemake.q01__CantorShift.f103t__PrePeakEscape.run
+  --CollatzRemake.q01__CantorShift.f104t__GlobalAdelicRunout.run
+  --CollatzRemake.q01__CantorShift.f105t__PiecewiseAdelicBurnout.run
+  --CollatzRemake.q01__CantorShift.f106t__TransferOperator.run
+  --CollatzRemake.q01__CantorShift.f107t__CarryBoundaryDefect.run
+  --CollatzRemake.q01__CantorShift.f108t__AutonomousExtinction.run
+  --CollatzRemake.q01__CantorShift.f109t__AdelicFinale.run
+  --CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge.run
 
 
   -- CollatzRemake.s00__MembraneClaim.Core.run

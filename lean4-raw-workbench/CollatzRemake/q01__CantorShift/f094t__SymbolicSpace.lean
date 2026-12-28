@@ -1,7 +1,7 @@
 import CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift
 
 /-!
-# Фундамент 2-адического Софического Подшифта (`q01__CantorShift.SymbolicSpace`)
+# Фундамент 2-адического Софического Подшифта (`q01__CantorShift.f094t__SymbolicSpace`)
 
 Автономный плацдарм символической динамики на канторовом компакте $\mathcal{K}_\infty \subset \mathbb{Z}_2$
 с явным верифицированным мостом к `q00__HyperCollatz` и классической задаче Коллатца:
@@ -14,7 +14,7 @@ import CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift
   на символическом подшифте с $K$-кратной классической итерацией Терраса $T^K(x)$.
 -/
 
-namespace CollatzRemake.q01__CantorShift.SymbolicSpace
+namespace CollatzRemake.q01__CantorShift.f094t__SymbolicSpace
 
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
@@ -67,4 +67,4 @@ theorem cantor_shift_terras_equivalence (K x : Nat) :
     shiftLeft (orbitCode K x) = orbitCode K (terrasIter K x) :=
   orbitCode_shift_terras_comm K x
 
-end CollatzRemake.q01__CantorShift.SymbolicSpace
+end CollatzRemake.q01__CantorShift.f094t__SymbolicSpace

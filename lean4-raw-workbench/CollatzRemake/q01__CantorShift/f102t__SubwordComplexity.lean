@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.AdelicSlipBarrier
+import CollatzRemake.q01__CantorShift.f101t__AdelicSlipBarrier
 
 /-!
-# Символическая Сложность Подшифта $p_{\mathcal{K}}(L)$ (`q01__CantorShift.SubwordComplexity`)
+# Символическая Сложность Подшифта $p_{\mathcal{K}}(L)$ (`q01__CantorShift.f102t__SubwordComplexity`)
 
 Исследует комбинаторную сложность (Subword Complexity) языка допустимых траекторий
 в 2-адическом софическом подшифте $(\mathcal{K}_\infty, \sigma_K)$:
@@ -15,13 +15,13 @@ import CollatzRemake.q01__CantorShift.AdelicSlipBarrier
   ($L = 1 \dots 4$) при одновременном наложении 2-адической склейки и 3-адического фильтра $\bmod 9$.
 -/
 
-namespace CollatzRemake.q01__CantorShift.SubwordComplexity
+namespace CollatzRemake.q01__CantorShift.f102t__SubwordComplexity
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
 open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
-open CollatzRemake.q01__CantorShift.SymbolicSpace
+open CollatzRemake.q01__CantorShift.f094t__SymbolicSpace
 
 /-- Извлекает конечное подслово длины $L$ из символической орбиты числа $x$ в окне $K$ -/
 def extractWord (K : Nat) : Nat → Nat → List Nat
@@ -126,4 +126,4 @@ def inspectSubwordComplexity : IO Unit := do
 def run : IO Unit := do
   inspectSubwordComplexity
 
-end CollatzRemake.q01__CantorShift.SubwordComplexity
+end CollatzRemake.q01__CantorShift.f102t__SubwordComplexity

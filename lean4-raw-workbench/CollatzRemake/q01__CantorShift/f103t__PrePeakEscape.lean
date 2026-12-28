@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.SubwordComplexity
+import CollatzRemake.q01__CantorShift.f102t__SubwordComplexity
 
 /-!
-# Сжатие Объёма Трубки на Предпиковом Этаже $E_{K-1}$ (`q01__CantorShift.PrePeakEscape`)
+# Сжатие Объёма Трубки на Предпиковом Этаже $E_{K-1}$ (`q01__CantorShift.f103t__PrePeakEscape`)
 
 Закрывает единственную зону локального адельного расширения ($|S| \cdot 3^{K-1} > 2^{2K}$ при $K \ge 9$):
 * `prepeak_multi_step_contraction`: **Теорема многошагового выравнивания трубки** —
@@ -14,7 +14,7 @@ import CollatzRemake.q01__CantorShift.SubwordComplexity
   реальное время побега из $E_{K-1}$ в нижние этажи скелета.
 -/
 
-namespace CollatzRemake.q01__CantorShift.PrePeakEscape
+namespace CollatzRemake.q01__CantorShift.f103t__PrePeakEscape
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
@@ -85,4 +85,4 @@ def inspectPrePeakSubgraph : IO Unit := do
 def run : IO Unit := do
   inspectPrePeakSubgraph
 
-end CollatzRemake.q01__CantorShift.PrePeakEscape
+end CollatzRemake.q01__CantorShift.f103t__PrePeakEscape

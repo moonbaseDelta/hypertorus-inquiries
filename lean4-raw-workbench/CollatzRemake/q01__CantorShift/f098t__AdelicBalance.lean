@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.UltrametricDynamics
+import CollatzRemake.q01__CantorShift.f097t__UltrametricDynamics
 
 /-!
-# Закон Адельного Баланса на Канторовом Аттракторе (`q01__CantorShift.AdelicBalance`)
+# Закон Адельного Баланса на Канторовом Аттракторе (`q01__CantorShift.f098t__AdelicBalance`)
 
 Формально объединяет 2-адическую и архимедову компоненты расхождения двух орбит в одном
 канторовом цилиндре в единый неасимптотический закон сохранения:
@@ -16,12 +16,12 @@ import CollatzRemake.q01__CantorShift.UltrametricDynamics
   рационального 3-цикла $\omega = -94612847 / 52949039$ в окне $K = 8$.
 -/
 
-namespace CollatzRemake.q01__CantorShift.AdelicBalance
+namespace CollatzRemake.q01__CantorShift.f098t__AdelicBalance
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
-open CollatzRemake.q01__CantorShift.UltrametricDynamics
+open CollatzRemake.q01__CantorShift.f097t__UltrametricDynamics
 
 /-- Разлагает натуральное число $n$ на `(v, u)` с ограничением по топливу `fuel`:
     если $n > 0$ и `fuel ≥ n`, возвращает $v = v_2(n)$ и нечётную часть $u = \text{odd}(n)$ -/
@@ -193,4 +193,4 @@ def run : IO Unit := do
   inspectAdelicEjection
 
 
-end CollatzRemake.q01__CantorShift.AdelicBalance
+end CollatzRemake.q01__CantorShift.f098t__AdelicBalance

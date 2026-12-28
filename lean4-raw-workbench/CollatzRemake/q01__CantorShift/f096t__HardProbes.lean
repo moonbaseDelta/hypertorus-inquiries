@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.RationalRays
+import CollatzRemake.q01__CantorShift.f095t__RationalRays
 
 /-!
-# Жёсткие Конечные Пробы на Канторовом Аттракторе (`q01__CantorShift.HardProbes`)
+# Жёсткие Конечные Пробы на Канторовом Аттракторе (`q01__CantorShift.f096t__HardProbes`)
 
 Ставит три точных, неасимптотических вычислительных эксперимента на скелете $\mathcal{K}_\infty$:
 1. **Проба 1 (Жесткое ультраметрическое расхождение):** измеряет точное падение 2-адической
@@ -13,7 +13,7 @@ import CollatzRemake.q01__CantorShift.RationalRays
    изолирует точное множество допустимых троек $(u, v, w)$ в символическом подшифте.
 -/
 
-namespace CollatzRemake.q01__CantorShift.HardProbes
+namespace CollatzRemake.q01__CantorShift.f096t__HardProbes
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
@@ -138,4 +138,4 @@ def run : IO Unit := do
   probeHeteroclinicSwitches
   probeAllowedThreeGrams
 
-end CollatzRemake.q01__CantorShift.HardProbes
+end CollatzRemake.q01__CantorShift.f096t__HardProbes

@@ -1,8 +1,8 @@
-import CollatzRemake.q01__CantorShift.HardProbes
+import CollatzRemake.q01__CantorShift.f096t__HardProbes
 import CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
 
 /-!
-# Закон 2-адического (Ультраметрического) Растяжения (`q01__CantorShift.UltrametricDynamics`)
+# Закон 2-адического (Ультраметрического) Растяжения (`q01__CantorShift.f097t__UltrametricDynamics`)
 
 Формально доказывает жёсткий целочисленный закон расхождения двух орбит в одном канторовом
 цилиндре без асимптотических оценок:
@@ -18,7 +18,7 @@ import CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
   (потеря ровно $K$ бит 2-адической точности на каждом шаге).
 -/
 
-namespace CollatzRemake.q01__CantorShift.UltrametricDynamics
+namespace CollatzRemake.q01__CantorShift.f097t__UltrametricDynamics
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
@@ -226,10 +226,10 @@ theorem cylinder_precision_burnout_bound (K t x y : Nat) (hK : K ≥ 1) (hne : x
 
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
-  IO.println " ТЕОРЕМЫ УЛЬТРАМЕТРИЧЕСКОГО РАСТЯЖЕНИЯ (q01__CantorShift.UltrametricDynamics)"
+  IO.println " ТЕОРЕМЫ УЛЬТРАМЕТРИЧЕСКОГО РАСТЯЖЕНИЯ (q01__CantorShift.f097t__UltrametricDynamics)"
   IO.println "════════════════════════════════════════════════════════════════════════════"
   IO.println "  • hyperStep_same_tile_dist          : 2^K · |H_K(x) - H_K(y)| = 3^s · |x - y|  [ОК]"
   IO.println "  • hyperIter_cylinder_dist_law       : 2^(tK) · |H_K^t(x) - H_K^t(y)| = 3^S · |x - y| [ОК]"
   IO.println "  • cylinder_precision_burnout_bound  : 2^(tK) ∣ |x - y|  и  2^(tK) ≤ |x - y|      [ОК]"
 
-end CollatzRemake.q01__CantorShift.UltrametricDynamics
+end CollatzRemake.q01__CantorShift.f097t__UltrametricDynamics

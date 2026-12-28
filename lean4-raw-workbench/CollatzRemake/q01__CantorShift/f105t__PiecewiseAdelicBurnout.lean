@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.GlobalAdelicRunout
+import CollatzRemake.q01__CantorShift.f104t__GlobalAdelicRunout
 
 /-!
-# Кусочно-Цилиндрический Адельный Баланс с Мостами (`q01__CantorShift.PiecewiseAdelicBurnout`)
+# Кусочно-Цилиндрический Адельный Баланс с Мостами (`q01__CantorShift.f105t__PiecewiseAdelicBurnout`)
 
 Обобщает адельный баланс на составные траектории, перепрыгивающие по гетероклиническим
 мостам между несколькими рациональными циклами $\omega_1 \to \omega_2 \to \dots \to \omega_m$:
@@ -21,14 +21,14 @@ import CollatzRemake.q01__CantorShift.GlobalAdelicRunout
   и измеряет расход битового бюджета на каждом сегменте.
 -/
 
-namespace CollatzRemake.q01__CantorShift.PiecewiseAdelicBurnout
+namespace CollatzRemake.q01__CantorShift.f105t__PiecewiseAdelicBurnout
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
-open CollatzRemake.q01__CantorShift.UltrametricDynamics
-open CollatzRemake.q01__CantorShift.AdelicBalance
-open CollatzRemake.q01__CantorShift.HeteroclinicCost
+open CollatzRemake.q01__CantorShift.f097t__UltrametricDynamics
+open CollatzRemake.q01__CantorShift.f098t__AdelicBalance
+open CollatzRemake.q01__CantorShift.f100t__HeteroclinicCost
 
 /-- Описание одного цилиндрического сегмента кусочной траектории -/
 structure SegmentSpec where
@@ -115,4 +115,4 @@ def inspectPiecewiseBridgeTrajectory : IO Unit := do
 def run : IO Unit := do
   inspectPiecewiseBridgeTrajectory
 
-end CollatzRemake.q01__CantorShift.PiecewiseAdelicBurnout
+end CollatzRemake.q01__CantorShift.f105t__PiecewiseAdelicBurnout

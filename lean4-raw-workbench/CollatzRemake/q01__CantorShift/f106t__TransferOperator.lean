@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.PiecewiseAdelicBurnout
+import CollatzRemake.q01__CantorShift.f105t__PiecewiseAdelicBurnout
 
 /-!
-# Взвешенный Оператор Переноса Рюэля — Перрона — Фробениуса (`q01__CantorShift.TransferOperator`)
+# Взвешенный Оператор Переноса Рюэля — Перрона — Фробениуса (`q01__CantorShift.f106t__TransferOperator`)
 
 Формально задаёт и исследует матрицу адельного переноса $W_K$ на непиковом скелете
 $S = \mathcal{C}_2 \setminus \{\bar{1}\}$:
@@ -16,7 +16,7 @@ $S = \mathcal{C}_2 \setminus \{\bar{1}\}$:
   $\|W_K\|_\infty$ и $\|W_K^2\|_\infty$ на реальном резонансном графе скелета.
 -/
 
-namespace CollatzRemake.q01__CantorShift.TransferOperator
+namespace CollatzRemake.q01__CantorShift.f106t__TransferOperator
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
@@ -397,4 +397,4 @@ theorem even_power_operator_contraction (K c m : Nat) (W2 : TransferMatrix)
 def run : IO Unit := do
   inspectTransferOperatorSpectrum
 
-end CollatzRemake.q01__CantorShift.TransferOperator
+end CollatzRemake.q01__CantorShift.f106t__TransferOperator

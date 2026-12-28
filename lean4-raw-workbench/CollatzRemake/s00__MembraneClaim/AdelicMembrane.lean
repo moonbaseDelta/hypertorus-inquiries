@@ -1,5 +1,5 @@
 import CollatzRemake.s00__MembraneClaim.InverseFormulas
-import CollatzRemake.q01__CantorShift.MetricDescentBridge
+import CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
 
 /-!
 # Адельная Структура Мембраны и Мост к W-Оценкам (`s00__MembraneClaim.AdelicMembrane`)
@@ -20,8 +20,8 @@ namespace CollatzRemake.s00__MembraneClaim.AdelicMembrane
 
 open CollatzRemake.s00__MembraneClaim.Core
 open CollatzRemake.s00__MembraneClaim.InverseFormulas
-open CollatzRemake.q01__CantorShift.TransferOperator
-open CollatzRemake.q01__CantorShift.MetricDescentBridge
+open CollatzRemake.q01__CantorShift.f106t__TransferOperator
+open CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
 
 /-- Адельное представление усечённого луча мембраны для параметров $(\alpha, \beta)$ и базы $b$:
     объединяет 2-адический числитель $P(A)$, знаменатель $\alpha^{|A|}$, сумму 2-адических

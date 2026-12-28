@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.AdelicBalance
+import CollatzRemake.q01__CantorShift.f098t__AdelicBalance
 
 /-!
-# Адельная Плотность Выживания и Объём Трубки (`q01__CantorShift.AdelicTubeVolume`)
+# Адельная Плотность Выживания и Объём Трубки (`q01__CantorShift.f099t__AdelicTubeVolume`)
 
 Соединяет 2-адическое сжатие меры канторовых цилиндров $(|S| / 2^K)^t$ с архимедовым
 раздутием траектории $(3^{S_t} / 2^{tK})$ в единый **адельный объём трубки выживания**:
@@ -15,12 +15,12 @@ $$\mathcal{V}_t = \frac{|S|^t \cdot 3^{S_t}}{2^{2tK}}.$$
   по всем непиковым уровням $E_s$ для окон $K = 6 \dots 10$.
 -/
 
-namespace CollatzRemake.q01__CantorShift.AdelicTubeVolume
+namespace CollatzRemake.q01__CantorShift.f099t__AdelicTubeVolume
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
 open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
-open CollatzRemake.q01__CantorShift.UltrametricDynamics
+open CollatzRemake.q01__CantorShift.f097t__UltrametricDynamics
 
 /-- **Теорема 1 (Закон экспоненциального сжатия адельного объёма трубки `adelic_tube_contraction_law`):**
     Пусть на траектории из $t$ макро-прыжков суммарное число подъёмов ограничено сверху:
@@ -176,4 +176,4 @@ def run : IO Unit := do
 
   inspectTwoStepPrePeakAdelic
 
-end CollatzRemake.q01__CantorShift.AdelicTubeVolume
+end CollatzRemake.q01__CantorShift.f099t__AdelicTubeVolume

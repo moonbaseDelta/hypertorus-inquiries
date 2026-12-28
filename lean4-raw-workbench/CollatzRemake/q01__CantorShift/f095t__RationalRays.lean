@@ -1,8 +1,8 @@
-import CollatzRemake.q01__CantorShift.SymbolicSpace
+import CollatzRemake.q01__CantorShift.f094t__SymbolicSpace
 import CollatzRemake.q00__HyperCollatz.f086t__SupercriticalCycles
 
 /-!
-# Рациональные Точки Канторова Аттрактора $\mathbb{Q}_{\text{odd}} \cap \mathcal{K}_\infty$ (`q01__CantorShift.RationalRays`)
+# Рациональные Точки Канторова Аттрактора $\mathbb{Q}_{\text{odd}} \cap \mathcal{K}_\infty$ (`q01__CantorShift.f095t__RationalRays`)
 
 Исследует периодические 2-адические лучи внутри канторова компакта $\mathcal{K}_\infty \subset \mathbb{Z}_2$:
 * В кольце $\mathbb{Z}_2$ периодический путь периода $A = p \cdot K$ с матрицей $(A, B, C)$
@@ -15,7 +15,7 @@ import CollatzRemake.q00__HyperCollatz.f086t__SupercriticalCycles
   для циклов скелета $K = 6, 8$ (включая петлю `[103]` при $K=8$).
 -/
 
-namespace CollatzRemake.q01__CantorShift.RationalRays
+namespace CollatzRemake.q01__CantorShift.f095t__RationalRays
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
@@ -77,4 +77,4 @@ def run : IO Unit := do
   inspectPeriodicRayFraction 8 "3-цикл I скелета K=8" [63, 71, 253]
   inspectPeriodicRayFraction 8 "3-цикл II скелета K=8" [191, 235, 253]
 
-end CollatzRemake.q01__CantorShift.RationalRays
+end CollatzRemake.q01__CantorShift.f095t__RationalRays

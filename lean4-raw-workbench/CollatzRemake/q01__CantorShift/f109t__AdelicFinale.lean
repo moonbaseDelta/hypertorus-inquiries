@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.AutonomousExtinction
+import CollatzRemake.q01__CantorShift.f108t__AutonomousExtinction
 
 /-!
-# Адельный Финал: Синтез Сжатия Трубки и Спуска в Базовое Окно (`q01__CantorShift.AdelicFinale`)
+# Адельный Финал: Синтез Сжатия Трубки и Спуска в Базовое Окно (`q01__CantorShift.f109t__AdelicFinale`)
 
 Связывает всю построенную иерархию (`EquivalenceBridge`, `TransferOperator`, `GlobalAdelicRunout`,
 `AutonomousExtinction`) в единый финальный критерий сходимости:
@@ -13,13 +13,13 @@ import CollatzRemake.q01__CantorShift.AutonomousExtinction
   доказывающий полную сходимость всех $255$ положительных вычетов базового окна $K = 8$ в корень $1$.
 -/
 
-namespace CollatzRemake.q01__CantorShift.AdelicFinale
+namespace CollatzRemake.q01__CantorShift.f109t__AdelicFinale
 
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
-open CollatzRemake.q01__CantorShift.TransferOperator
-open CollatzRemake.q01__CantorShift.AutonomousExtinction
+open CollatzRemake.q01__CantorShift.f106t__TransferOperator
+open CollatzRemake.q01__CantorShift.f108t__AutonomousExtinction
 
 
 /-- Классическое достижение корня `1` в ускоренной динамике Терраса -/
@@ -174,4 +174,4 @@ def run : IO Unit := do
   IO.println "  • Адельный баланс и выбег ленты: v_2(Δ_t) = v_2(Δ_0) - tK, T_esc ≤ P + |S|"
   IO.println "  • Единый открытый барьер: невозможность бесконечной self-feeding инъекции ключа"
 
-end CollatzRemake.q01__CantorShift.AdelicFinale
+end CollatzRemake.q01__CantorShift.f109t__AdelicFinale

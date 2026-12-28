@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.TransferOperator
+import CollatzRemake.q01__CantorShift.f106t__TransferOperator
 
 /-!
-# Дефект Переноса на Границе Ленты (`q01__CantorShift.CarryBoundaryDefect`)
+# Дефект Переноса на Границе Ленты (`q01__CantorShift.f107t__CarryBoundaryDefect`)
 
 Формально исследует стык между последним пакетом входной ленты $m_{\text{top}} \in \{1 \dots 2^K - 1\}$
 и 3-адическим переносом $C_P = H_{P \cdot K}(M_P)$, накопленным за время подъёма:
@@ -18,7 +18,7 @@ import CollatzRemake.q01__CantorShift.TransferOperator
   резонансных попаданий на границе ленты для окон $K = 6, 7, 8, 9, 10$.
 -/
 
-namespace CollatzRemake.q01__CantorShift.CarryBoundaryDefect
+namespace CollatzRemake.q01__CantorShift.f107t__CarryBoundaryDefect
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
@@ -104,4 +104,4 @@ def inspectCarryBoundaryDefect : IO Unit := do
 def run : IO Unit := do
   inspectCarryBoundaryDefect
 
-end CollatzRemake.q01__CantorShift.CarryBoundaryDefect
+end CollatzRemake.q01__CantorShift.f107t__CarryBoundaryDefect

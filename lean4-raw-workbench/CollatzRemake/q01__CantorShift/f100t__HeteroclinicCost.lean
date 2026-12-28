@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.AdelicTubeVolume
+import CollatzRemake.q01__CantorShift.f099t__AdelicTubeVolume
 
 /-!
-# Цена Гетероклинического Моста (`q01__CantorShift.HeteroclinicCost`)
+# Цена Гетероклинического Моста (`q01__CantorShift.f100t__HeteroclinicCost`)
 
 Формально определяет и вычисляет 2-адическую и адельную стоимость переключения траектории
 с одного рационального цикла $\omega_A = -p_A / q_A \in \mathbb{Q}_{\text{odd}} \cap \mathcal{K}_\infty$
@@ -14,13 +14,13 @@ import CollatzRemake.q01__CantorShift.AdelicTubeVolume
   непикового скелета $K = 8$ и матрицу их взаимных 2-адических зазоров $v_{\text{gap}}(\omega_A, \omega_B)$.
 -/
 
-namespace CollatzRemake.q01__CantorShift.HeteroclinicCost
+namespace CollatzRemake.q01__CantorShift.f100t__HeteroclinicCost
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
 open CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum
-open CollatzRemake.q01__CantorShift.AdelicBalance
+open CollatzRemake.q01__CantorShift.f098t__AdelicBalance
 
 /-- Элементарная лемма разности делителей на чистом `Init` -/
 private theorem dvd_sub_init {d a b : Nat} (ha : d ∣ a) (hb : d ∣ b) : d ∣ (a - b) := by
@@ -100,4 +100,4 @@ def inspectHeteroclinicBridgeCosts : IO Unit := do
 def run : IO Unit := do
   inspectHeteroclinicBridgeCosts
 
-end CollatzRemake.q01__CantorShift.HeteroclinicCost
+end CollatzRemake.q01__CantorShift.f100t__HeteroclinicCost

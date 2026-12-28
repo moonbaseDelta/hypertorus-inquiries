@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.AdelicFinale
+import CollatzRemake.q01__CantorShift.f109t__AdelicFinale
 
 /-!
-# Дедуктивный Мост: От Оператора Переноса к Метрическому Спуску (`q01__CantorShift.MetricDescentBridge`)
+# Дедуктивный Мост: От Оператора Переноса к Метрическому Спуску (`q01__CantorShift.f110t__MetricDescentBridge`)
 
 Связывает субмультипликативное сжатие квадрата оператора переноса $W_K^2$ (`TransferOperator`)
 со строгой комбинаторной теоремой об **экспоненциальном убывании доли неубывающих цилиндров**
@@ -20,12 +20,12 @@ import CollatzRemake.q01__CantorShift.AdelicFinale
   неубывающих цилиндров по всем окнам $K = 6 \dots 10$.
 -/
 
-namespace CollatzRemake.q01__CantorShift.MetricDescentBridge
+namespace CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
 open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
-open CollatzRemake.q01__CantorShift.TransferOperator
+open CollatzRemake.q01__CantorShift.f106t__TransferOperator
 
 /-- Полная сумма всех элементов матрицы переноса $M$ -/
 def matrixTotalSum (M : TransferMatrix) : Nat :=
@@ -210,4 +210,4 @@ def inspectMetricDescentDecay : IO Unit := do
 
 def run : IO Unit := do
   inspectMetricDescentDecay
-end CollatzRemake.q01__CantorShift.MetricDescentBridge
+end CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge

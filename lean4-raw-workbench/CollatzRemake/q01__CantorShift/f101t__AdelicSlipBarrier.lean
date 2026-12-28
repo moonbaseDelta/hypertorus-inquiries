@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.HeteroclinicCost
+import CollatzRemake.q01__CantorShift.f100t__HeteroclinicCost
 
 /-!
-# Адельный Запрет Бесшумного Скольжения (`q01__CantorShift.AdelicSlipBarrier`)
+# Адельный Запрет Бесшумного Скольжения (`q01__CantorShift.f101t__AdelicSlipBarrier`)
 
 Формально доказывает невозможность «бесшумного скольжения» натурального числа $x \in \mathbb{N}$
 вдоль любого отрицательного рационального луча $\omega = -p/q \in \mathbb{Q}_{\text{odd}} \cap \mathcal{K}_\infty$:
@@ -17,13 +17,13 @@ import CollatzRemake.q01__CantorShift.HeteroclinicCost
   на $t = 1 \dots 8$ шагов вдоль всех 4 циклов скелета $K = 8$.
 -/
 
-namespace CollatzRemake.q01__CantorShift.AdelicSlipBarrier
+namespace CollatzRemake.q01__CantorShift.f101t__AdelicSlipBarrier
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
-open CollatzRemake.q01__CantorShift.UltrametricDynamics
-open CollatzRemake.q01__CantorShift.AdelicBalance
+open CollatzRemake.q01__CantorShift.f097t__UltrametricDynamics
+open CollatzRemake.q01__CantorShift.f098t__AdelicBalance
 
 /-- **Лемма 1 (Строгая положительность адельного дефекта `rational_defect_pos`):**
     Для любого рационального луча $\omega = -p/q$ ($p \ge 1$) и любого натурального $x \in \mathbb{N}$
@@ -119,4 +119,4 @@ def inspectAdelicSlipBarrier : IO Unit := do
 def run : IO Unit := do
   inspectAdelicSlipBarrier
 
-end CollatzRemake.q01__CantorShift.AdelicSlipBarrier
+end CollatzRemake.q01__CantorShift.f101t__AdelicSlipBarrier

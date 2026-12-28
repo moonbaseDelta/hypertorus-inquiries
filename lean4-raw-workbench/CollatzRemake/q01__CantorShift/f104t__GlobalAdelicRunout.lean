@@ -1,8 +1,8 @@
-import CollatzRemake.q01__CantorShift.PrePeakEscape
+import CollatzRemake.q01__CantorShift.f103t__PrePeakEscape
 import CollatzRemake.q00__HyperCollatz.f091t__TapeClosure
 
 /-!
-# Глобальная Оценка Полного Выбега Траектории (`q01__CantorShift.GlobalAdelicRunout`)
+# Глобальная Оценка Полного Выбега Траектории (`q01__CantorShift.f104t__GlobalAdelicRunout`)
 
 Связывает **адельный баланс** (Фаза I: выгорание 2-адического резерва $v_2(|x - y|)$
 на протяжении $P$ макро-прыжков вдоль эталонного луча $y$) и **автономный побег хвоста**
@@ -17,7 +17,7 @@ import CollatzRemake.q00__HyperCollatz.f091t__TapeClosure
   $\tau_{\text{total}} = \tau_{\text{Phase I}} + \tau_{\text{Phase II}}$ до падения ниже порога $2^K$.
 -/
 
-namespace CollatzRemake.q01__CantorShift.GlobalAdelicRunout
+namespace CollatzRemake.q01__CantorShift.f104t__GlobalAdelicRunout
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
@@ -25,8 +25,8 @@ open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
 open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
 open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 open CollatzRemake.q00__HyperCollatz.f091t__TapeClosure
-open CollatzRemake.q01__CantorShift.AdelicBalance
-open CollatzRemake.q01__CantorShift.AdelicSlipBarrier
+open CollatzRemake.q01__CantorShift.f098t__AdelicBalance
+open CollatzRemake.q01__CantorShift.f101t__AdelicSlipBarrier
 
 /-- **Теорема (Сквозной адельный закон полного выбега `global_adelic_runout_bound`):**
     Пусть $S$ — конечный непиковый скелет без автономных циклов длины $p \in [1 \dots |S|]$,
@@ -104,4 +104,4 @@ def inspectGlobalRunoutBudget : IO Unit := do
 def run : IO Unit := do
   inspectGlobalRunoutBudget
 
-end CollatzRemake.q01__CantorShift.GlobalAdelicRunout
+end CollatzRemake.q01__CantorShift.f104t__GlobalAdelicRunout

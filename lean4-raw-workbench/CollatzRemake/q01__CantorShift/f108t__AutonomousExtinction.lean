@@ -1,7 +1,7 @@
-import CollatzRemake.q01__CantorShift.CarryBoundaryDefect
+import CollatzRemake.q01__CantorShift.f107t__CarryBoundaryDefect
 
 /-!
-# Глобальное Автономное Вымирание до Корня $1$ (`q01__CantorShift.AutonomousExtinction`)
+# Глобальное Автономное Вымирание до Корня $1$ (`q01__CantorShift.f108t__AutonomousExtinction`)
 
 Завершает анализ Фазы II (после обрыва входной ленты), прослеживая траекторию от момента
 выхода из непикового скелета $S$ до полного поглощения в базовом окне $[1 \dots 2^K]$ и корне $1$:
@@ -16,7 +16,7 @@ import CollatzRemake.q01__CantorShift.CarryBoundaryDefect
   суммарную долю шагов в Стоке, число случайных рецидивов в скелет и полное время жизни.
 -/
 
-namespace CollatzRemake.q01__CantorShift.AutonomousExtinction
+namespace CollatzRemake.q01__CantorShift.f108t__AutonomousExtinction
 
 open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
@@ -116,4 +116,4 @@ def inspectFullExtinctionToOne : IO Unit := do
 def run : IO Unit := do
   inspectFullExtinctionToOne
 
-end CollatzRemake.q01__CantorShift.AutonomousExtinction
+end CollatzRemake.q01__CantorShift.f108t__AutonomousExtinction

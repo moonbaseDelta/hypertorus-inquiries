@@ -71,7 +71,7 @@ import CollatzRemake.q00__HyperCollatz.f074t__BinomialLaw
 import CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 
 
-import CollatzRemake.q01__CantorShift.SymbolicSpace
+import CollatzRemake.q01__CantorShift.f094t__SymbolicSpace
 
 import CollatzRemake.p02__Bridges.f006t__NatToBinary
 import CollatzRemake.p02__Bridges.f014d__MosaicResolver
