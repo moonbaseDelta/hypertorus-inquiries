@@ -1,8 +1,8 @@
-import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+import CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 import CollatzRemake.p12__Graph9_twoAdicConjugacy.f043t__WordConjugacy
 
 /-!
-# Башня Возгонки Гиперграфов и Нижние Оценки Размера Чисел (`q00__HyperCollatz.RenormalizationTower`)
+# Башня Возгонки Гиперграфов и Нижние Оценки Размера Чисел (`q00__HyperCollatz.f078t__RenormalizationTower`)
 
 Реализует поэтапную ренормализацию (возгонку) гиперграфов $\mathcal{H}_K^{(1)} \to \mathcal{H}_K^{(2)} \to \dots \to \mathcal{H}_K^{(r)}$
 на горизонтах $D = r \cdot K$ тактов с вычислением точных нижних оценок размеров чисел:
@@ -14,10 +14,10 @@ import CollatzRemake.p12__Graph9_twoAdicConjugacy.f043t__WordConjugacy
   и дефектом резонанса цикла $\delta_{\text{cycle}}$.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.RenormalizationTower
+namespace CollatzRemake.q00__HyperCollatz.f078t__RenormalizationTower
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
 
 /-- **Теорема 1 (2-адическая нижняя граница этажа возгонки):**
@@ -124,4 +124,4 @@ def inspectRenormalizationTower (K : Nat := 6) (maxFloor : Nat := 4) : IO Unit :
 def run : IO Unit := do
   inspectRenormalizationTower 6 4
 
-end CollatzRemake.q00__HyperCollatz.RenormalizationTower
+end CollatzRemake.q00__HyperCollatz.f078t__RenormalizationTower

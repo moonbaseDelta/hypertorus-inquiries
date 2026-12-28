@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+import CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 
 /-!
-# Адаптивная Факторизация Бесконечных Симплексов (`q00__HyperCollatz.SimplexSieve`)
+# Адаптивная Факторизация Бесконечных Симплексов (`q00__HyperCollatz.f077t__SimplexSieve`)
 
 Реализует тесселяцию пространства нечётных чисел $\mathbb{N}_{\text{odd}}$ непересекающимися
 2-адическими симплексами (ультраметрическими шарами) $\Delta(y, d) = \{y + 2^d m \mid m \in \mathbb{N}\}$:
@@ -13,10 +13,10 @@ import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
   вычисляющий точную долю вырезанного бесконечного пространства и строящий ASCII-карту ячеек.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.SimplexSieve
+namespace CollatzRemake.q00__HyperCollatz.f077t__SimplexSieve
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 
 /-- Бесконечный 2-адический симплекс $\Delta(y, d) = \{y + 2^d \cdot m \mid m \in \mathbb{N}\}$ -/
 structure Simplex where
@@ -488,4 +488,4 @@ def run : IO Unit := do
   renderClosedCayleySquare8x8
   inspectCayleyEvolution
 
-end CollatzRemake.q00__HyperCollatz.SimplexSieve
+end CollatzRemake.q00__HyperCollatz.f077t__SimplexSieve

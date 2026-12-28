@@ -18,9 +18,9 @@ $S = \mathcal{C}_2 \setminus \{\bar{1}\}$:
 
 namespace CollatzRemake.q01__CantorShift.TransferOperator
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 
 /-- Квадратная матрица весов оператора переноса размера $N \times N$ -/
 abbrev TransferMatrix := List (List Nat)

@@ -1,5 +1,5 @@
 import CollatzRemake.q01__CantorShift.SymbolicSpace
-import CollatzRemake.q00__HyperCollatz.SupercriticalCycles
+import CollatzRemake.q00__HyperCollatz.f086t__SupercriticalCycles
 
 /-!
 # Рациональные Точки Канторова Аттрактора $\mathbb{Q}_{\text{odd}} \cap \mathcal{K}_\infty$ (`q01__CantorShift.RationalRays`)
@@ -17,10 +17,10 @@ import CollatzRemake.q00__HyperCollatz.SupercriticalCycles
 
 namespace CollatzRemake.q01__CantorShift.RationalRays
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MatrixSemigroup
-open CollatzRemake.q00__HyperCollatz.SupercriticalCycles
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f080t__MatrixSemigroup
+open CollatzRemake.q00__HyperCollatz.f086t__SupercriticalCycles
 
 /-- **Теорема (Отрицательность 2-адических рациональных точек надкритического скелета):**
     Если периодический луч периода $A$ тактов и $B$ подъёмов является надкритическим ($3^B > 2^A$)

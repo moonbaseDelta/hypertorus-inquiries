@@ -2,8 +2,8 @@ import CollatzRemake.p15__Graph12_PermutohedronOrder.f062t__ScaleLowerBound
 import CollatzRemake.p12__Graph9_twoAdicConjugacy.f041d__Defs
 import CollatzRemake.p11__Graph8_MacroTree.f040t__InverseDescent
 import CollatzRemake.p17__Graph14_Crystallography.f069t__SyngonyClassification
-import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-import CollatzRemake.q00__HyperCollatz.EnergyGraph
+import CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+import CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 
 
 /-!
@@ -30,8 +30,8 @@ open CollatzRemake.p17__Graph14_Crystallography
 
 
 open CollatzRemake.q00__HyperCollatz
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 
 /-- Единый структурный паспорт нечётного числа $N$ через все уровни проекта -/
 structure CollatzProfile where
@@ -667,7 +667,7 @@ def printHyperTrajectory (K N : Nat) (maxSteps : Nat := 15) : IO Unit := do
 
 /-- Единый сводный отчёт по Гиперколлатцу H_K (граф E_K + примеры траекторий) -/
 def printHyperAtlas (K : Nat := 8) : IO Unit := do
-  CollatzRemake.q00__HyperCollatz.EnergyGraph.printEnergyGraph K
+  CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph.printEnergyGraph K
   printHyperTrajectory K 27 15
   printHyperTrajectory K 1987 15
   printHyperTrajectory K (2 ^ 30 + 27) 15

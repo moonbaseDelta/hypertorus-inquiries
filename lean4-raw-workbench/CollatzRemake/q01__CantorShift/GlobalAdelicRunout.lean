@@ -1,5 +1,5 @@
 import CollatzRemake.q01__CantorShift.PrePeakEscape
-import CollatzRemake.q00__HyperCollatz.TapeClosure
+import CollatzRemake.q00__HyperCollatz.f091t__TapeClosure
 
 /-!
 # Глобальная Оценка Полного Выбега Траектории (`q01__CantorShift.GlobalAdelicRunout`)
@@ -19,12 +19,12 @@ import CollatzRemake.q00__HyperCollatz.TapeClosure
 
 namespace CollatzRemake.q01__CantorShift.GlobalAdelicRunout
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.CycleBurnout
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
-open CollatzRemake.q00__HyperCollatz.TapeClosure
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f091t__TapeClosure
 open CollatzRemake.q01__CantorShift.AdelicBalance
 open CollatzRemake.q01__CantorShift.AdelicSlipBarrier
 

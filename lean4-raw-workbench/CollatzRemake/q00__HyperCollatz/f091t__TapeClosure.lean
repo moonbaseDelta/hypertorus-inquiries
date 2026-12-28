@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.AutonomousTail
+import CollatzRemake.q00__HyperCollatz.f090t__AutonomousTail
 
 /-!
-# Замыкание и Обрыв Ленты: Стыковка Фазы I (Ключ) и Фазы II (Автономный Хвост) (`q00__HyperCollatz.TapeClosure`)
+# Замыкание и Обрыв Ленты: Стыковка Фазы I (Ключ) и Фазы II (Автономный Хвост) (`q00__HyperCollatz.f091t__TapeClosure`)
 
 Формально замыкает двухфазную модель «перфокарты» числа $N$:
 * `hyperIter_shift_split`: точное разбиение траектории длины $P + t$ на фазу считывания
@@ -14,14 +14,14 @@ import CollatzRemake.q00__HyperCollatz.AutonomousTail
 * `inspectTapeBurnoutProfile`: измеритель скорости сгорания допечатанного хвоста на $K = 8, 9, 10$.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.TapeClosure
+namespace CollatzRemake.q00__HyperCollatz.f091t__TapeClosure
 
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
-open CollatzRemake.q00__HyperCollatz.AutonomousTail
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f090t__AutonomousTail
 
 /-- **Теорема 1 (Разбиение ленты на Фазу I и Фазу II):**
     Для любых $P, t$ и стартового $N$ выполняется $H_K^{P + t}(N) = H_K^t(H_K^P(N))$. -/
@@ -175,4 +175,4 @@ def run : IO Unit := do
   inspectTapeBurnoutProfile 9 367 32
   inspectTapeBurnoutProfile 10 935 16
 
-end CollatzRemake.q00__HyperCollatz.TapeClosure
+end CollatzRemake.q00__HyperCollatz.f091t__TapeClosure

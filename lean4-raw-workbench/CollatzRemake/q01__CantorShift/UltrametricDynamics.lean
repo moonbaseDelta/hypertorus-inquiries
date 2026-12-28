@@ -1,5 +1,5 @@
 import CollatzRemake.q01__CantorShift.HardProbes
-import CollatzRemake.q00__HyperCollatz.CycleBurnout
+import CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
 
 /-!
 # Закон 2-адического (Ультраметрического) Растяжения (`q01__CantorShift.UltrametricDynamics`)
@@ -20,10 +20,10 @@ import CollatzRemake.q00__HyperCollatz.CycleBurnout
 
 namespace CollatzRemake.q01__CantorShift.UltrametricDynamics
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.CycleBurnout
-open CollatzRemake.q00__HyperCollatz.KeySpectrum
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
+open CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum
 
 /-- Суммарное число нечётных подъёмов вдоль первых $t$ гипершагов траектории из $x$ -/
 def pathOddSum (K : Nat) : Nat → Nat → Nat

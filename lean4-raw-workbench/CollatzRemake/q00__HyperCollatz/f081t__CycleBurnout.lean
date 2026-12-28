@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.MatrixSemigroup
+import CollatzRemake.q00__HyperCollatz.f080t__MatrixSemigroup
 
 /-!
-# Общая Теорема 2-адического Выгорания Произвольных Циклов (`q00__HyperCollatz.CycleBurnout`)
+# Общая Теорема 2-адического Выгорания Произвольных Циклов (`q00__HyperCollatz.f081t__CycleBurnout`)
 
 Обобщает теорему выгорания верхнего этажа (`TopLevelBurnout`) на **любую** матрицу цикла
 $M = (A, B, C)$ в полугруппе `ScaleAffMat` (аналог Малой теоремы Ферма о конечности порядка):
@@ -17,11 +17,11 @@ $M = (A, B, C)$ в полугруппе `ScaleAffMat` (аналог Малой �
   нетривиальных циклов таблицы Кэли $A_6 \times A_6 \to A_6$ на реальных `BigInt`-числах.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.CycleBurnout
+namespace CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MatrixSemigroup
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f080t__MatrixSemigroup
 
 /-- Модуль разности двух натуральных чисел $|x - y|$ -/
 def natDist (x y : Nat) : Nat :=
@@ -201,4 +201,4 @@ def run : IO Unit := do
   inspectArbitraryCycleBurnout "??" 5432 123
   inspectArbitraryCycleBurnout "???" 99999 999
 
-end CollatzRemake.q00__HyperCollatz.CycleBurnout
+end CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout

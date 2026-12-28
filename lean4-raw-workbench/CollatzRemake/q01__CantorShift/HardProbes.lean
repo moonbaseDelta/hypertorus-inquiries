@@ -15,11 +15,11 @@ import CollatzRemake.q01__CantorShift.RationalRays
 
 namespace CollatzRemake.q01__CantorShift.HardProbes
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.CycleBurnout
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 
 /-- Точное 2-адическое нормирование $v_2(n)$ для $n > 0$ -/
 private def exactV2 (n : Nat) : Nat :=

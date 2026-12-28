@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+import CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 
 /-!
-# Полугруппа Масштабных Матриц $2 \times 2$ с Поглощающим Нулём (`q00__HyperCollatz.MatrixSemigroup`)
+# Полугруппа Масштабных Матриц $2 \times 2$ с Поглощающим Нулём (`q00__HyperCollatz.f080t__MatrixSemigroup`)
 
 Формально задаёт алгебраический пресс Гиперколлатца:
 * `ScaleAffMat`: матрица $\begin{pmatrix} 3^b & c \\ 0 & 2^a \end{pmatrix}$, кодирующая точное аффинное
@@ -15,10 +15,10 @@ import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
   с датчиками выживания и дефекта резонанса цикла $\delta_{\text{cycle}}$.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.MatrixSemigroup
+namespace CollatzRemake.q00__HyperCollatz.f080t__MatrixSemigroup
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 
 /-- Масштабная верхнетреугольная матрица $2 \times 2$: $\begin{pmatrix} 3^b & c \\ 0 & 2^a \end{pmatrix}$ -/
 structure ScaleAffMat where
@@ -236,4 +236,4 @@ def run : IO Unit := do
   inspectFullAlgebraWithSink 6 4
   --inspectFullAlgebraWithSink 7 3
 
-end CollatzRemake.q00__HyperCollatz.MatrixSemigroup
+end CollatzRemake.q00__HyperCollatz.f080t__MatrixSemigroup

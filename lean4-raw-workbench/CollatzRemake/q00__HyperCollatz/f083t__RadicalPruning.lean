@@ -1,8 +1,8 @@
-import CollatzRemake.q00__HyperCollatz.MagmaIdeals
-import CollatzRemake.q00__HyperCollatz.CycleBurnout
+import CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+import CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
 
 /-!
-# Отсечение Нильпотентных Слоёв и Конечность Операций на Ядре (`q00__HyperCollatz.RadicalPruning`)
+# Отсечение Нильпотентных Слоёв и Конечность Операций на Ядре (`q00__HyperCollatz.f083t__RadicalPruning`)
 
 Формально обосновывает вычёркивание нильпотентного радикала $\mathcal{N}_r(\Sigma_K^0)$ из таблиц
 переходов и связывает конечность операций на оставшемся ненильпотентном ядре с `CycleBurnout`:
@@ -16,10 +16,10 @@ import CollatzRemake.q00__HyperCollatz.CycleBurnout
   (например, для $K=9$ с $93 \times 93$ до плотного ядра $44 \times 44$).
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.RadicalPruning
+namespace CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.CycleBurnout
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
 
 /-- Левоассоциативное вычисление слова `W = [w₁, w₂, ..., w_k]` от начального состояния `x` -/
 def evalWord (M : FiniteZeroMagma) (x : Nat) : List Nat → Nat
@@ -215,4 +215,4 @@ def run : IO Unit := do
   for k in [4, 5, 6, 7, 8, 9, 10] do
     inspectNilpotencyIndexing k
 
-end CollatzRemake.q00__HyperCollatz.RadicalPruning
+end CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning

@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.RadicalPruning
+import CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 
 /-!
-# Анатомия Предельного Ненильпотентного Скелета $\mathcal{C}_r$ (`q00__HyperCollatz.CoreAnatomy`)
+# Анатомия Предельного Ненильпотентного Скелета $\mathcal{C}_r$ (`q00__HyperCollatz.f085t__CoreAnatomy`)
 
 Исследует внутреннюю топологию выжившего скелета магмы после каскадного отсечения радикала:
 1. **Тест на ацикличность (DAG-свойство) непикового ядра $\mathcal{C}_r \setminus \{\bar{1}\}$:**
@@ -15,11 +15,11 @@ import CollatzRemake.q00__HyperCollatz.RadicalPruning
    показывает, из каких уровней $E_s$ состоят выжившие вершины предельного скелета.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.CoreAnatomy
+namespace CollatzRemake.q00__HyperCollatz.f085t__CoreAnatomy
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 
 /-- Проверяет, является ли матрица перехода скелета на индексах `1 .. dim - 1` (исключая пик `peakIdx`)
     ациклической (DAG), и возвращает `(isDAG, maxPathLen)` -/
@@ -153,4 +153,4 @@ def run : IO Unit := do
 for k in [4, 5, 6, 7, 8] do
    inspectSkeletonCycles k
 
-end CollatzRemake.q00__HyperCollatz.CoreAnatomy
+end CollatzRemake.q00__HyperCollatz.f085t__CoreAnatomy

@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.SupercriticalCycles
+import CollatzRemake.q00__HyperCollatz.f086t__SupercriticalCycles
 
 /-!
-# Наложение 3-адического Фильтра на Предельный Скелет $\mathcal{C}_2$ (`q00__HyperCollatz.ThreeAdicSkeleton`)
+# Наложение 3-адического Фильтра на Предельный Скелет $\mathcal{C}_2$ (`q00__HyperCollatz.f087t__ThreeAdicSkeleton`)
 
 Сращивает 3-адическую арифметику с ненильпотентным скелетом магмы:
 * `hyperStep_mod_three_invariant`: если $s(x) \ge 1$, то $H_K(x + 2^K \cdot y) \bmod 3 = c(x) \bmod 3$
@@ -11,12 +11,12 @@ import CollatzRemake.q00__HyperCollatz.SupercriticalCycles
   двухшаговое удержание внутри скелета.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.ThreeAdicSkeleton
+namespace CollatzRemake.q00__HyperCollatz.f087t__ThreeAdicSkeleton
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 
 /-- **Теорема 1 (3-адическая заморозка выхода гипершага):**
     Если плитка $x < 2^K$ делает хотя бы один нечётный подъём ($s(x) \ge 1$),
@@ -215,4 +215,4 @@ def run : IO Unit := do
 
   inspectK8ConjugacyOrbits
 
-end CollatzRemake.q00__HyperCollatz.ThreeAdicSkeleton
+end CollatzRemake.q00__HyperCollatz.f087t__ThreeAdicSkeleton

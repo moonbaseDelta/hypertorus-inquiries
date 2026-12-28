@@ -16,10 +16,10 @@ import CollatzRemake.q01__CantorShift.AdelicTubeVolume
 
 namespace CollatzRemake.q01__CantorShift.HeteroclinicCost
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.CycleBurnout
-open CollatzRemake.q00__HyperCollatz.KeySpectrum
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
+open CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum
 open CollatzRemake.q01__CantorShift.AdelicBalance
 
 /-- Элементарная лемма разности делителей на чистом `Init` -/

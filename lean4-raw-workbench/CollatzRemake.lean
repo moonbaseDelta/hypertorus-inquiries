@@ -66,9 +66,9 @@ import CollatzRemake.p17__Graph14_Crystallography.f069t__SyngonyClassification
 
 import CollatzRemake.p18__Graph15_SimplicialRenormalization.f071d__Defs
 
-import CollatzRemake.q00__HyperCollatz.EnergyGraph
-import CollatzRemake.q00__HyperCollatz.BinomialLaw
-import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+import CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+import CollatzRemake.q00__HyperCollatz.f074t__BinomialLaw
+import CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 
 
 import CollatzRemake.q01__CantorShift.SymbolicSpace

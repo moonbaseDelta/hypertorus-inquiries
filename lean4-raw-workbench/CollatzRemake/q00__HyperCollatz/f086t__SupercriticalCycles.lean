@@ -1,8 +1,8 @@
-import CollatzRemake.q00__HyperCollatz.CoreAnatomy
-import CollatzRemake.q00__HyperCollatz.CycleBurnout
+import CollatzRemake.q00__HyperCollatz.f085t__CoreAnatomy
+import CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
 
 /-!
-# Анализ и Теорема Выгорания Надкритических Циклов ($3^B > 2^A$) (`q00__HyperCollatz.SupercriticalCycles`)
+# Анализ и Теорема Выгорания Надкритических Циклов ($3^B > 2^A$) (`q00__HyperCollatz.f086t__SupercriticalCycles`)
 
 Исследует надкритические контуры в непиковом скелете $\mathcal{C}_2 \setminus \{\bar{1}\}$
 и доказывает их безусловное выгорание для любых окон $K$:
@@ -14,14 +14,14 @@ import CollatzRemake.q00__HyperCollatz.CycleBurnout
   (включая расширенный горизонт $p \le 12$ для $K = 7, 8$) и выводит их энергетические паспорта.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.SupercriticalCycles
+namespace CollatzRemake.q00__HyperCollatz.f086t__SupercriticalCycles
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MatrixSemigroup
-open CollatzRemake.q00__HyperCollatz.CycleBurnout
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f080t__MatrixSemigroup
+open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 
 /-- **Теорема 1 (Отсутствие неподвижных точек у надкритического цикла):**
     Если матрица цикла $M = (A, B, C)$ является надкритической ($3^B > 2^A$),
@@ -117,4 +117,4 @@ def inspectAllSupercriticalCycles : IO Unit := do
 def run : IO Unit := do
   inspectAllSupercriticalCycles
 
-end CollatzRemake.q00__HyperCollatz.SupercriticalCycles
+end CollatzRemake.q00__HyperCollatz.f086t__SupercriticalCycles

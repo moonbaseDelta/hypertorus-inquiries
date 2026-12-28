@@ -16,8 +16,8 @@ import CollatzRemake.q01__CantorShift.AutonomousExtinction
 namespace CollatzRemake.q01__CantorShift.AdelicFinale
 
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 open CollatzRemake.q01__CantorShift.TransferOperator
 open CollatzRemake.q01__CantorShift.AutonomousExtinction
 

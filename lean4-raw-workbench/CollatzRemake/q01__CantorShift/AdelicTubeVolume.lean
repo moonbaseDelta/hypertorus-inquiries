@@ -17,9 +17,9 @@ $$\mathcal{V}_t = \frac{|S|^t \cdot 3^{S_t}}{2^{2tK}}.$$
 
 namespace CollatzRemake.q01__CantorShift.AdelicTubeVolume
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 open CollatzRemake.q01__CantorShift.UltrametricDynamics
 
 /-- **Теорема 1 (Закон экспоненциального сжатия адельного объёма трубки `adelic_tube_contraction_law`):**

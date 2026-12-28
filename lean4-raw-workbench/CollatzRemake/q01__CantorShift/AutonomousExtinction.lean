@@ -18,10 +18,10 @@ import CollatzRemake.q01__CantorShift.CarryBoundaryDefect
 
 namespace CollatzRemake.q01__CantorShift.AutonomousExtinction
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 
 /-- **Лемма 1 (Строгое убывание на Стоке выше порога сдвига `sink_step_strict_decrease_ge_pow2`):**
     Если число $X \ge 2^K$ ($K \ge 1$) находится в Стоке ($2^K > 3^{s(X)}$) и превышает
@@ -54,7 +54,7 @@ theorem autonomous_extinction_by_descent (K : Nat)
         obtain ⟨t, _, hlt⟩ := hstep_drop n hge
         obtain ⟨T', hbase'⟩ := ih (hyperIter K t n) hlt
         refine ⟨t + T', ?_⟩
-        rw [CollatzRemake.q00__HyperCollatz.AutonomousTail.hyperIter_add K T' t n]
+        rw [CollatzRemake.q00__HyperCollatz.f090t__AutonomousTail.hyperIter_add K T' t n]
         exact hbase'
 
 /-- Восстанавливает непиковый скелет $\mathcal{C}_2 \setminus \{\bar{1}\}$ -/

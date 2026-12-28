@@ -16,11 +16,11 @@ import CollatzRemake.q01__CantorShift.SubwordComplexity
 
 namespace CollatzRemake.q01__CantorShift.PrePeakEscape
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
-open CollatzRemake.q00__HyperCollatz.AutonomousTail
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f090t__AutonomousTail
 
 /-- **Теорема (Многошаговое сжатие адельной трубки при сбросе с $E_{K-1}$):**
     Если на блоке из $L + 1$ макро-прыжков суммарный подъём ограничен величиной $S_{\text{blk}}$,

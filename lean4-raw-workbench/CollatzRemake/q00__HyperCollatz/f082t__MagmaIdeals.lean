@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.MatrixSemigroup
+import CollatzRemake.q00__HyperCollatz.f080t__MatrixSemigroup
 
 /-!
-# Алгебра Табличных Переходов: Наслоение Идеалов, Конгруэнции и Нуллификаторы (`q00__HyperCollatz.MagmaIdeals`)
+# Алгебра Табличных Переходов: Наслоение Идеалов, Конгруэнции и Нуллификаторы (`q00__HyperCollatz.f082t__MagmaIdeals`)
 
 Переводит динамику Гиперколлатца в чистую конечную магму с поглощающим нулём $(\Sigma_K^0, \circ)$,
 оторванную от конкретных числовых значений:
@@ -12,10 +12,10 @@ import CollatzRemake.q00__HyperCollatz.MatrixSemigroup
 * **Синтез нуллификаторов:** поиск минимальных слов-аннуляторов $W$, обнуляющих упрямые состояния в `0`.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.MagmaIdeals
+namespace CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.MatrixSemigroup
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f080t__MatrixSemigroup
 
 /-- Конечная магма с поглощающим нулём `0` на алфавите `{0, 1, ..., size - 1}` -/
 structure FiniteZeroMagma where
@@ -422,4 +422,4 @@ def run : IO Unit := do
   inspectIdealsAndNilpotency 8
   inspectIdealsAndNilpotency 9
 
-end CollatzRemake.q00__HyperCollatz.MagmaIdeals
+end CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals

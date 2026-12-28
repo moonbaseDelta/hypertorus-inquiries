@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.MagmaIdeals
+import CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
 
 /-!
-# Арифметический Критерий Левых Аннуляторов в Магме $\Sigma_K^0$ (`q00__HyperCollatz.LeftAnnihilators`)
+# Арифметический Критерий Левых Аннуляторов в Магме $\Sigma_K^0$ (`q00__HyperCollatz.f084t__LeftAnnihilators`)
 
 Формально связывает наличие нулевых строк в абстрактной таблице $(\Sigma_K^0, \circ)$
 с геометрией аффинных сдвигов $y \mapsto (c(x) + 3^{s(x)} \cdot y) \bmod 2^K$:
@@ -14,11 +14,11 @@ import CollatzRemake.q00__HyperCollatz.MagmaIdeals
   $E_{s_{\min}}$ выгорает в нулевые строки).
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.LeftAnnihilators
+namespace CollatzRemake.q00__HyperCollatz.f084t__LeftAnnihilators
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
 
 /-- **Теорема 1 (Точная арифметика составного $2K$-битного перехода):**
     Для любой плитки $x < 2^K$ и любого множителя $y$ выполняется
@@ -87,4 +87,4 @@ def run : IO Unit := do
   for k in [4, 5, 6, 7, 8, 9, 10] do
     inspectAnnihilatorSpectrumByEnergy k
 
-end CollatzRemake.q00__HyperCollatz.LeftAnnihilators
+end CollatzRemake.q00__HyperCollatz.f084t__LeftAnnihilators

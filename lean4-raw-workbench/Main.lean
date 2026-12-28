@@ -19,25 +19,25 @@ import CollatzRemake.p02__Bridges.f005e__Examples
 
 import CollatzRemake.f013e__AllExamples
 
-import CollatzRemake.q00__HyperCollatz.EnergyGraph
-import CollatzRemake.q00__HyperCollatz.Examples
-import CollatzRemake.q00__HyperCollatz.SimplexSieve
-import CollatzRemake.q00__HyperCollatz.RenormalizationTower
-import CollatzRemake.q00__HyperCollatz.TopLevelBurnout
-import CollatzRemake.q00__HyperCollatz.MatrixSemigroup
-import CollatzRemake.q00__HyperCollatz.CycleBurnout
-import CollatzRemake.q00__HyperCollatz.MagmaIdeals
-import CollatzRemake.q00__HyperCollatz.RadicalPruning
-import CollatzRemake.q00__HyperCollatz.LeftAnnihilators
-import CollatzRemake.q00__HyperCollatz.CoreAnatomy
-import CollatzRemake.q00__HyperCollatz.SupercriticalCycles
-import CollatzRemake.q00__HyperCollatz.ThreeAdicSkeleton
-import CollatzRemake.q00__HyperCollatz.ResonantAutomaton
-import CollatzRemake.q00__HyperCollatz.KeySpectrum
-import CollatzRemake.q00__HyperCollatz.AutonomousTail
-import CollatzRemake.q00__HyperCollatz.TapeClosure
-import CollatzRemake.q00__HyperCollatz.FractalCantorAttractor
-import CollatzRemake.q00__HyperCollatz.CantorSubshift
+import CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+import CollatzRemake.q00__HyperCollatz.f076e__Examples
+import CollatzRemake.q00__HyperCollatz.f077t__SimplexSieve
+import CollatzRemake.q00__HyperCollatz.f078t__RenormalizationTower
+import CollatzRemake.q00__HyperCollatz.f079t__TopLevelBurnout
+import CollatzRemake.q00__HyperCollatz.f080t__MatrixSemigroup
+import CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
+import CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+import CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
+import CollatzRemake.q00__HyperCollatz.f084t__LeftAnnihilators
+import CollatzRemake.q00__HyperCollatz.f085t__CoreAnatomy
+import CollatzRemake.q00__HyperCollatz.f086t__SupercriticalCycles
+import CollatzRemake.q00__HyperCollatz.f087t__ThreeAdicSkeleton
+import CollatzRemake.q00__HyperCollatz.f088t__ResonantAutomaton
+import CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum
+import CollatzRemake.q00__HyperCollatz.f090t__AutonomousTail
+import CollatzRemake.q00__HyperCollatz.f091t__TapeClosure
+import CollatzRemake.q00__HyperCollatz.f092t__FractalCantorAttractor
+import CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift
 
 import CollatzRemake.q01__CantorShift.RationalRays
 import CollatzRemake.q01__CantorShift.HardProbes
@@ -116,25 +116,25 @@ def main : IO Unit := do
   --CollatzRemake.p02__Bridges.f021t__LSystemToNat.run
   --CollatzRemake.Atlas.run
 
-  --CollatzRemake.q00__HyperCollatz.EnergyGraph.run
-  --CollatzRemake.q00__HyperCollatz.Examples.run
-  --CollatzRemake.q00__HyperCollatz.SimplexSieve.run
-  --CollatzRemake.q00__HyperCollatz.RenormalizationTower.run
-  --CollatzRemake.q00__HyperCollatz.TopLevelBurnout.run
-  --CollatzRemake.q00__HyperCollatz.MatrixSemigroup.run
-  --CollatzRemake.q00__HyperCollatz.CycleBurnout.run
-  --CollatzRemake.q00__HyperCollatz.MagmaIdeals.run
-  --CollatzRemake.q00__HyperCollatz.RadicalPruning.run
-  --CollatzRemake.q00__HyperCollatz.LeftAnnihilators.run
-  --CollatzRemake.q00__HyperCollatz.CoreAnatomy.run
-  --CollatzRemake.q00__HyperCollatz.SupercriticalCycles.run
-  --CollatzRemake.q00__HyperCollatz.ThreeAdicSkeleton.run
-  --CollatzRemake.q00__HyperCollatz.ResonantAutomaton.run
-  --CollatzRemake.q00__HyperCollatz.KeySpectrum.run
-  --CollatzRemake.q00__HyperCollatz.AutonomousTail.run
-  --CollatzRemake.q00__HyperCollatz.TapeClosure.run
-  --CollatzRemake.q00__HyperCollatz.FractalCantorAttractor.run
-  --CollatzRemake.q00__HyperCollatz.CantorSubshift.run
+  --CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph.run
+  --CollatzRemake.q00__HyperCollatz.f076e__Examples.run
+  --CollatzRemake.q00__HyperCollatz.f077t__SimplexSieve.run
+  --CollatzRemake.q00__HyperCollatz.f078t__RenormalizationTower.run
+  --CollatzRemake.q00__HyperCollatz.f079t__TopLevelBurnout.run
+  --CollatzRemake.q00__HyperCollatz.f080t__MatrixSemigroup.run
+  --CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout.run
+  --CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals.run
+  --CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning.run
+  --CollatzRemake.q00__HyperCollatz.f084t__LeftAnnihilators.run
+  --CollatzRemake.q00__HyperCollatz.f085t__CoreAnatomy.run
+  --CollatzRemake.q00__HyperCollatz.f086t__SupercriticalCycles.run
+  --CollatzRemake.q00__HyperCollatz.f087t__ThreeAdicSkeleton.run
+  --CollatzRemake.q00__HyperCollatz.f088t__ResonantAutomaton.run
+  --CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum.run
+  --CollatzRemake.q00__HyperCollatz.f090t__AutonomousTail.run
+  --CollatzRemake.q00__HyperCollatz.f091t__TapeClosure.run
+  --CollatzRemake.q00__HyperCollatz.f092t__FractalCantorAttractor.run
+  --CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift.run
 
   --CollatzRemake.q01__CantorShift.RationalRays.run
   --CollatzRemake.q01__CantorShift.HardProbes.run

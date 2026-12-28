@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.ResonantAutomaton
+import CollatzRemake.q00__HyperCollatz.f088t__ResonantAutomaton
 
 /-!
-# Фрактальный Спектр Побитовых Ключей и Фазовый Переход (`q00__HyperCollatz.KeySpectrum`)
+# Фрактальный Спектр Побитовых Ключей и Фазовый Переход (`q00__HyperCollatz.f089t__KeySpectrum`)
 
 Формально задаёт и исследует модель побитового «ключа» (конечной перфокарты числа $N$):
 * `key_exhaustion_autonomous_step`: если текущее число $X < 2^K$ (запас старших бит исчерпан),
@@ -13,12 +13,12 @@ import CollatzRemake.q00__HyperCollatz.ResonantAutomaton
   всех бит ключа до полного падения в корень `1` после обрыва ленты.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.KeySpectrum
+namespace CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 
 /-- **Теорема 1 (Автономный режим после исчерпания ключа `key_exhaustion_autonomous_step`):**
     Если текущее число $X < 2^K$ (то есть все старшие разряды ключа уже считаны и $X / 2^K = 0$),
@@ -414,4 +414,4 @@ def run : IO Unit := do
   inspectKeySelfReplication 9 267 [8, 16, 32]
   inspectKeySelfReplication 9 167 [8, 16, 32]
 
-end CollatzRemake.q00__HyperCollatz.KeySpectrum
+end CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum

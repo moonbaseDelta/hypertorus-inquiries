@@ -1,9 +1,9 @@
-import CollatzRemake.q00__HyperCollatz.BinomialLaw
+import CollatzRemake.q00__HyperCollatz.f074t__BinomialLaw
 import CollatzRemake.p13__Graph10_MergeUltrametric.f049t__AdelicTransduction
 
 /-!
 # Мост Эквивалентности Гиперколлатца $\mathcal{H}_K$ и Базовой Задачи Коллатца
-(`CollatzRemake.q00__HyperCollatz.EquivalenceBridge`)
+(`CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge`)
 
 Замыкает автономный модуль Гиперколлатца $\mathcal{H}_K$, доказывая три фундаментальных факта:
 1. `hyperStep_eq_terrasIter`: **Тождественность $K$-шаговой динамике** —
@@ -18,9 +18,9 @@ import CollatzRemake.p13__Graph10_MergeUltrametric.f049t__AdelicTransduction
    то гипотеза Коллатца справедлива для всех $N \ge 1$.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+namespace CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
 open CollatzRemake.p13__Graph10_MergeUltrametric
 
@@ -192,4 +192,4 @@ theorem q00__HyperCollatz_reaches_base_implies_collatz (K B0 N : Nat)
   refine ⟨t + r * K, ?_⟩
   rw [terrasIter_add t (r * K) N, ht]
 
-end CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+end CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge

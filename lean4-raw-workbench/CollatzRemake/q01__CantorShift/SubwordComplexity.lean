@@ -17,10 +17,10 @@ import CollatzRemake.q01__CantorShift.AdelicSlipBarrier
 
 namespace CollatzRemake.q01__CantorShift.SubwordComplexity
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 open CollatzRemake.q01__CantorShift.SymbolicSpace
 
 /-- Извлекает конечное подслово длины $L$ из символической орбиты числа $x$ в окне $K$ -/
@@ -40,7 +40,7 @@ theorem extractWord_drop_one (K L x : Nat) :
     Для любого индекса $i < L$ символ на позиции $i$ в `extractWord K L x` равен
     $i$-му символу бесконечного слова `orbitCode K x i`. -/
 theorem extractWord_nth_eq_orbitCode (K : Nat) : ∀ (L i x : Nat),
-    i < L → (extractWord K L x).getD i 0 = CollatzRemake.q00__HyperCollatz.CantorSubshift.orbitCode K x i
+    i < L → (extractWord K L x).getD i 0 = CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift.orbitCode K x i
   | 0, _, _, hi => by omega
   | L + 1, 0, x, _ => rfl
   | L + 1, i + 1, x, hi => by

@@ -1,6 +1,6 @@
 /-!
 # Автономное Ядро Гиперколлатца $\mathcal{H}_K$ и Энергетический Фактор-Граф $\mathcal{E}_K$
-(`CollatzRemake.q00__HyperCollatz.EnergyGraph`)
+(`CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph`)
 
 Полностью самодостаточная динамическая система «в медленном времени» (шаг = $K$ тактов Терраса):
 * `hyperStep K N`: оператор редуктора $N \mapsto T^K(N \bmod 2^K) + 3^{S_{\text{odd}}(K, N \bmod 2^K)} \cdot \lfloor N / 2^K \rfloor$.
@@ -13,7 +13,7 @@
     ($2^{2K} > 3^{s + s'}$) и немедленно уходят в Сток второго порядка!
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.EnergyGraph
+namespace CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 
 /-- Базовый тактовый оператор окна `K`: возвращает `(T^K(y), S_odd(K, y))` -/
 def evalWindow (K y : Nat) : Nat × Nat :=
@@ -153,4 +153,4 @@ def run : IO Unit := do
   printEnergyGraph 8
   printEnergyGraph 10
 
-end CollatzRemake.q00__HyperCollatz.EnergyGraph
+end CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph

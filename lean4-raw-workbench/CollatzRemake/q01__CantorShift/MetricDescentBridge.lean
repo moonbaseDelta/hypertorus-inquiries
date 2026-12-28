@@ -22,9 +22,9 @@ import CollatzRemake.q01__CantorShift.AdelicFinale
 
 namespace CollatzRemake.q01__CantorShift.MetricDescentBridge
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 open CollatzRemake.q01__CantorShift.TransferOperator
 
 /-- Полная сумма всех элементов матрицы переноса $M$ -/

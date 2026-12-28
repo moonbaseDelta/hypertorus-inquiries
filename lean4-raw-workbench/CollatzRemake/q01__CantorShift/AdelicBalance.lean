@@ -18,9 +18,9 @@ import CollatzRemake.q01__CantorShift.UltrametricDynamics
 
 namespace CollatzRemake.q01__CantorShift.AdelicBalance
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.CycleBurnout
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f081t__CycleBurnout
 open CollatzRemake.q01__CantorShift.UltrametricDynamics
 
 /-- Разлагает натуральное число $n$ на `(v, u)` с ограничением по топливу `fuel`:

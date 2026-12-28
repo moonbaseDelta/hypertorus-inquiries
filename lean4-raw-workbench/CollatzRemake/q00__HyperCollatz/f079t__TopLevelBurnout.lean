@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+import CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 
 /-!
-# Теорема 2-адического Выгорания Верхнего Этажа и `BigInt`-лаборатория (`q00__HyperCollatz.TopLevelBurnout`)
+# Теорема 2-адического Выгорания Верхнего Этажа и `BigInt`-лаборатория (`q00__HyperCollatz.f079t__TopLevelBurnout`)
 
 Формально доказывает конечность порядка пикового резонанса $\bar{1} \to \bar{1}$ ($y = 2^K - 1$)
 в Гиперколлатце $\mathcal{H}_K$ (аналог Малой теоремы Ферма о конечном ресурсе цикла):
@@ -14,10 +14,10 @@ import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
   в Гиперколлатце $\mathcal{H}_{64}$ (1 прыжок = 64 такта Терраса).
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.TopLevelBurnout
+namespace CollatzRemake.q00__HyperCollatz.f079t__TopLevelBurnout
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
 
 /-- Шаг Терраса для нечётного числа вида $2 \cdot m - 1$ ($m \ge 1$) равен $3 \cdot m - 1$ -/
@@ -170,4 +170,4 @@ def runBigIntBurnoutLab : IO Unit := do
 def run : IO Unit := do
   runBigIntBurnoutLab
 
-end CollatzRemake.q00__HyperCollatz.TopLevelBurnout
+end CollatzRemake.q00__HyperCollatz.f079t__TopLevelBurnout

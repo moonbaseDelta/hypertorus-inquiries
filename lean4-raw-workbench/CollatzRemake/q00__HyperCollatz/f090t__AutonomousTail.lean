@@ -1,8 +1,8 @@
-import CollatzRemake.q00__HyperCollatz.KeySpectrum
-import CollatzRemake.q00__HyperCollatz.SupercriticalCycles
+import CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum
+import CollatzRemake.q00__HyperCollatz.f086t__SupercriticalCycles
 
 /-!
-# Теорема Конечного Хвоста Автономной Фазы (`q00__HyperCollatz.AutonomousTail`)
+# Теорема Конечного Хвоста Автономной Фазы (`q00__HyperCollatz.f090t__AutonomousTail`)
 
 Формально доказывает, что после полного считывания побитового ключа (когда $X < 2^K$ и старший
 множитель обнуляется: $m = 0$) траектория не способна удерживаться внутри непикового скелета
@@ -18,13 +18,13 @@ $S = \mathcal{C}_2 \setminus \{\bar{1}\}$ дольше $|S|$ макро-прыж
   максимального времени побега.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.AutonomousTail
+namespace CollatzRemake.q00__HyperCollatz.f090t__AutonomousTail
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
-open CollatzRemake.q00__HyperCollatz.KeySpectrum
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum
 
 /-- **Лемма 1 (Принцип Дирихле на списках `pigeonhole_not_nodup`):**
     Если каждый элемент списка `xs` содержится в списке `S` и `xs.length > S.length`,
@@ -194,4 +194,4 @@ def inspectAutonomousTailEscape : IO Unit := do
 def run : IO Unit := do
   inspectAutonomousTailEscape
 
-end CollatzRemake.q00__HyperCollatz.AutonomousTail
+end CollatzRemake.q00__HyperCollatz.f090t__AutonomousTail

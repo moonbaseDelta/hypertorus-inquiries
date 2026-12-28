@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.EnergyGraph
+import CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 
 /-!
-# Биномиальный закон энергетических уровней Гиперколлатца (`q00__HyperCollatz.BinomialLaw`)
+# Биномиальный закон энергетических уровней Гиперколлатца (`q00__HyperCollatz.f074t__BinomialLaw`)
 
 Формально доказывает структуру треугольника Паскаля для Энергетического Фактор-Графа $\mathcal{E}_K$:
 * `popcount`: вес Хэмминга (число единичных битов) натурального числа.
@@ -14,9 +14,9 @@ import CollatzRemake.q00__HyperCollatz.EnergyGraph
   число нечётных плиток $y \in \{1, 3, \dots, 2^K - 1\}$ с $S_{\text{odd}}(K, y) = s$ равно $\binom{K - 1}{s - 1}$.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.BinomialLaw
+namespace CollatzRemake.q00__HyperCollatz.f074t__BinomialLaw
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
 
 /-- Вес Хэмминга (количество единичных битов) числа $q$ на первых $n$ битах -/
 def bitWeight : Nat → Nat → Nat
@@ -273,4 +273,4 @@ theorem energyLevel_tileCount_eq_binom (K s : Nat) (hK : K ≥ 1) (hs : s ≥ 1)
   exact (affine_shift_filter_length k 2 (fun x => (evalWindow k x).2 == w)).trans
     (window_spectrum_eq_binom k w)
 
-end CollatzRemake.q00__HyperCollatz.BinomialLaw
+end CollatzRemake.q00__HyperCollatz.f074t__BinomialLaw

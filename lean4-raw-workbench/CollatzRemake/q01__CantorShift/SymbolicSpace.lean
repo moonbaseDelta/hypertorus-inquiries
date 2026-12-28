@@ -1,4 +1,4 @@
-import CollatzRemake.q00__HyperCollatz.CantorSubshift
+import CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift
 
 /-!
 # Фундамент 2-адического Софического Подшифта (`q01__CantorShift.SymbolicSpace`)
@@ -17,10 +17,10 @@ import CollatzRemake.q00__HyperCollatz.CantorSubshift
 namespace CollatzRemake.q01__CantorShift.SymbolicSpace
 
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.FractalCantorAttractor
-open CollatzRemake.q00__HyperCollatz.CantorSubshift
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f092t__FractalCantorAttractor
+open CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift
 
 /-- Формальный элемент кольца 2-адических целых чисел $\omega \in \mathbb{Z}_2$,
     представленный проективной башней приближений по модулям $2^{r \cdot K}$ -/

@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.FractalCantorAttractor
+import CollatzRemake.q00__HyperCollatz.f092t__FractalCantorAttractor
 
 /-!
-# Мост Тождественности: 2-адический Софический Подшифт $(\mathcal{K}_\infty, \sigma_K)$ (`q00__HyperCollatz.CantorSubshift`)
+# Мост Тождественности: 2-адический Софический Подшифт $(\mathcal{K}_\infty, \sigma_K)$ (`q00__HyperCollatz.f093t__CantorSubshift`)
 
 Обосновывает переход от гиперграфов $\mathcal{H}_K$ к символической динамике на канторовом
 компакте без потери тождественности с первичной гипотезой Коллатца:
@@ -17,15 +17,15 @@ import CollatzRemake.q00__HyperCollatz.FractalCantorAttractor
   (без автономных циклов и без $0$) существует ярус $r$, на котором $N$ выпадает из канторовой башни.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.CantorSubshift
+namespace CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift
 
 open CollatzRemake.p12__Graph9_twoAdicConjugacy
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
-open CollatzRemake.q00__HyperCollatz.AutonomousTail
-open CollatzRemake.q00__HyperCollatz.FractalCantorAttractor
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f090t__AutonomousTail
+open CollatzRemake.q00__HyperCollatz.f092t__FractalCantorAttractor
 
 /-- Бесконечное символическое слово над алфавитом плиток $\mathbb{Z}/2^K\mathbb{Z}$ -/
 abbrev SymbolicWord := Nat → Nat
@@ -134,4 +134,4 @@ def inspectSymbolicShiftTrajectories : IO Unit := do
 def run : IO Unit := do
   inspectSymbolicShiftTrajectories
 
-end CollatzRemake.q00__HyperCollatz.CantorSubshift
+end CollatzRemake.q00__HyperCollatz.f093t__CantorSubshift

@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.TapeClosure
+import CollatzRemake.q00__HyperCollatz.f091t__TapeClosure
 
 /-!
-# Обратная Индукция и Фрактальный Канторов Аттрактор в $\mathbb{Z}_2$ (`q00__HyperCollatz.FractalCantorAttractor`)
+# Обратная Индукция и Фрактальный Канторов Аттрактор в $\mathbb{Z}_2$ (`q00__HyperCollatz.f092t__FractalCantorAttractor`)
 
 Завершает линию побитовых ключей через построение проективного дерева префиксов снизу вверх:
 * `backwardPreimageStep`: оператор обратной индукции, поднимающий множество выживших
@@ -16,14 +16,14 @@ import CollatzRemake.q00__HyperCollatz.TapeClosure
   структуру канонического луча проективного предела $\omega \in \mathcal{K}_\infty \subset \mathbb{Z}_2$.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.FractalCantorAttractor
+namespace CollatzRemake.q00__HyperCollatz.f092t__FractalCantorAttractor
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
-open CollatzRemake.q00__HyperCollatz.KeySpectrum
-open CollatzRemake.q00__HyperCollatz.TapeClosure
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum
+open CollatzRemake.q00__HyperCollatz.f091t__TapeClosure
 
 /-- Оператор обратной индукции (подъём дерева ключей на один $K$-битный ярус вверх):
     для каждого выжившего префикса `pref` глубины `r * K` находит все `m < 2^K`,
@@ -151,4 +151,4 @@ def run : IO Unit := do
   inspectCantorAttractorSpectrum 6 4
   inspectCantorAttractorSpectrum 8 4
 
-end CollatzRemake.q00__HyperCollatz.FractalCantorAttractor
+end CollatzRemake.q00__HyperCollatz.f092t__FractalCantorAttractor

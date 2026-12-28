@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+import CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 
 /-!
-# Визуализация и структурные зонды Гиперколлатца $\mathcal{H}_K$ (`q00__HyperCollatz.Examples`)
+# Визуализация и структурные зонды Гиперколлатца $\mathcal{H}_K$ (`q00__HyperCollatz.f076e__Examples`)
 
 Делает геометрию Гиперколлатца прозрачной в консоли:
 1. `renderAsciiEnergyGraph`: ASCII-диаграмма конечного фактор-графа $\mathcal{E}_K$ (уровни $E_s$, петли и Сток).
@@ -10,11 +10,11 @@ import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
 4. `inspectHyperReverseTree`: развёртка первых слоёв обратного дерева гиперпрыжков от базового окна $[1, 2^K]$.
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.Examples
+namespace CollatzRemake.q00__HyperCollatz.f076e__Examples
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.BinomialLaw
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f074t__BinomialLaw
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
 
 /-- 1. Визуальная ASCII-схема конечного фактор-графа состояний $\mathcal{E}_K$ -/
 def renderAsciiEnergyGraph (K : Nat) : IO Unit := do
@@ -142,4 +142,4 @@ def run : IO Unit := do
   inspectStubbornLadder
   inspectHyperReverseTree
 
-end CollatzRemake.q00__HyperCollatz.Examples
+end CollatzRemake.q00__HyperCollatz.f076e__Examples

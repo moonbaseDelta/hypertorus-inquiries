@@ -1,7 +1,7 @@
-import CollatzRemake.q00__HyperCollatz.ThreeAdicSkeleton
+import CollatzRemake.q00__HyperCollatz.f087t__ThreeAdicSkeleton
 
 /-!
-# Резонансный Фактор-Автомат Зоны Обитания $\mathfrak{R}_K$ (`q00__HyperCollatz.ResonantAutomaton`)
+# Резонансный Фактор-Автомат Зоны Обитания $\mathfrak{R}_K$ (`q00__HyperCollatz.f088t__ResonantAutomaton`)
 
 Гиперструктура высшего уровня, построенная на пересечении:
 1. Ненильпотентного скелета $\mathcal{C}_2 \setminus \{\bar{1}\}$;
@@ -14,12 +14,12 @@ import CollatzRemake.q00__HyperCollatz.ThreeAdicSkeleton
 краевые случаи (числа с максимальным временем удержания в зоне обитания).
 -/
 
-namespace CollatzRemake.q00__HyperCollatz.ResonantAutomaton
+namespace CollatzRemake.q00__HyperCollatz.f088t__ResonantAutomaton
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
 
 /-- Полный паспорт резонансного узла в зоне обитания -/
 structure ResonantNode where
@@ -185,4 +185,4 @@ def run : IO Unit := do
   synthesizeEdgeCase 9 367 8
   synthesizeEdgeCase 10 367 8
 
-end CollatzRemake.q00__HyperCollatz.ResonantAutomaton
+end CollatzRemake.q00__HyperCollatz.f088t__ResonantAutomaton

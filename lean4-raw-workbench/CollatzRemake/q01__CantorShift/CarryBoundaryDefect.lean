@@ -20,11 +20,11 @@ import CollatzRemake.q01__CantorShift.TransferOperator
 
 namespace CollatzRemake.q01__CantorShift.CarryBoundaryDefect
 
-open CollatzRemake.q00__HyperCollatz.EnergyGraph
-open CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-open CollatzRemake.q00__HyperCollatz.MagmaIdeals
-open CollatzRemake.q00__HyperCollatz.RadicalPruning
-open CollatzRemake.q00__HyperCollatz.KeySpectrum
+open CollatzRemake.q00__HyperCollatz.f073t__EnergyGraph
+open CollatzRemake.q00__HyperCollatz.f075t__EquivalenceBridge
+open CollatzRemake.q00__HyperCollatz.f082t__MagmaIdeals
+open CollatzRemake.q00__HyperCollatz.f083t__RadicalPruning
+open CollatzRemake.q00__HyperCollatz.f089t__KeySpectrum
 
 /-- **Теорема 1 (Точная формула состояния на границе ленты `boundary_tape_decomposition`):**
     Если число $N$ состоит из $P$-пакетного префикса $M_P < 2^{PK}$ и старшего пакета $m_{\text{top}}$
