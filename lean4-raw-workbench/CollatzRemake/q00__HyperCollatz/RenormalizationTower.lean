@@ -1,5 +1,5 @@
 import CollatzRemake.q00__HyperCollatz.EquivalenceBridge
-import CollatzRemake.p12__Graph9_twoAdicConjugacy.WordConjugacy
+import CollatzRemake.p12__Graph9_twoAdicConjugacy.f043t__WordConjugacy
 
 /-!
 # Башня Возгонки Гиперграфов и Нижние Оценки Размера Чисел (`q00__HyperCollatz.RenormalizationTower`)

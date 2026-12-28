@@ -1,5 +1,5 @@
 import CollatzRemake.q00__HyperCollatz.BinomialLaw
-import CollatzRemake.p13__Graph10_MergeUltrametric.AdelicTransduction
+import CollatzRemake.p13__Graph10_MergeUltrametric.f049t__AdelicTransduction
 
 /-!
 # Мост Эквивалентности Гиперколлатца $\mathcal{H}_K$ и Базовой Задачи Коллатца

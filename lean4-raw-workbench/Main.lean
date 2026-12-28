@@ -10,11 +10,11 @@ import CollatzRemake.p07__Graph5_FactorSurface.f023e__Examples
 import CollatzRemake.p09__Graph6_Permutohedron.f029e__Examples
 import CollatzRemake.p10__Graph7_ResonanceGroup.f032e__Examples
 import CollatzRemake.p11__Graph8_MacroTree.f036e__Examples
-import CollatzRemake.p12__Graph9_twoAdicConjugacy.Examples
-import CollatzRemake.p13__Graph10_MergeUltrametric.Examples
-import CollatzRemake.p15__Graph12_PermutohedronOrder.Examples
-import CollatzRemake.p17__Graph14_Crystallography.Examples
-import CollatzRemake.p18__Graph15_SimplicialRenormalization.Examples
+import CollatzRemake.p12__Graph9_twoAdicConjugacy.f045e__Examples
+import CollatzRemake.p13__Graph10_MergeUltrametric.f054e__Examples
+import CollatzRemake.p15__Graph12_PermutohedronOrder.f064e__Examples
+import CollatzRemake.p17__Graph14_Crystallography.f070e__Examples
+import CollatzRemake.p18__Graph15_SimplicialRenormalization.f072e__Examples
 import CollatzRemake.p02__Bridges.f005e__Examples
 
 import CollatzRemake.f013e__AllExamples
@@ -104,12 +104,12 @@ def main : IO Unit := do
   --CollatzRemake.p09__Graph6_Permutohedron.f029e__Examples.run
   --CollatzRemake.p10__Graph7_ResonanceGroup.f032e__Examples.run
   --CollatzRemake.p11__Graph8_MacroTree.f036e__Examples.run
-  --CollatzRemake.p12__Graph9_twoAdicConjugacy.Examples.run
-  --CollatzRemake.p13__Graph10_MergeUltrametric.Examples.run
-  --CollatzRemake.p15__Graph12_PermutohedronOrder.Examples.run
-  --CollatzRemake.p18__Graph15_SimplicialRenormalization.Examples.run
+  --CollatzRemake.p12__Graph9_twoAdicConjugacy.f045e__Examples.run
+  --CollatzRemake.p13__Graph10_MergeUltrametric.f054e__Examples.run
+  --CollatzRemake.p15__Graph12_PermutohedronOrder.f064e__Examples.run
+  --CollatzRemake.p18__Graph15_SimplicialRenormalization.f072e__Examples.run
 
-  --CollatzRemake.p17__Graph14_Crystallography.Examples.run
+  --CollatzRemake.p17__Graph14_Crystallography.f070e__Examples.run
 
   --CollatzRemake.f013e__AllExamples.runAll
   --CollatzRemake.p02__Bridges.f014d__MosaicResolver.run
