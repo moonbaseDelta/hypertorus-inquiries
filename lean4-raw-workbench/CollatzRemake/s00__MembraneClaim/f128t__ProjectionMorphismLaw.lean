@@ -1,9 +1,9 @@
-import CollatzRemake.s00__MembraneClaim.TorusNeighborhoodDecoder
+import CollatzRemake.s00__MembraneClaim.f127t__TorusNeighborhoodDecoder
 
 /-!
-# Закон Морфизма Проекций и Сохранения Сложности в Гиперторе (`s00__MembraneClaim.ProjectionMorphismLaw`)
+# Закон Морфизма Проекций и Сохранения Сложности в Гиперторе (`s00__MembraneClaim.f128t__ProjectionMorphismLaw`)
 
-16-й, философски и математически завершающий модуль раздела `s00__MembraneClaim`
+16-й модуль раздела `s00__MembraneClaim`
 (**52-й модуль проекта**).
 Формально закрепляет **Закон сопряжения редукторов и проекций гипертора $\widehat{\mathbb{Z}}$**:
 * Любой редуктор, гиперграф или переменный тор является обратимым морфизмом координатной сетки
@@ -19,15 +19,15 @@ import CollatzRemake.s00__MembraneClaim.TorusNeighborhoodDecoder
   и **ветвистостью/размерностью порождающего оператора $T_k(n)$**.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.ProjectionMorphismLaw
+namespace CollatzRemake.s00__MembraneClaim.f128t__ProjectionMorphismLaw
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.MultiAdicEngine
-open CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
-open CollatzRemake.s00__MembraneClaim.VariableMultiTorus
-open CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion
-open CollatzRemake.s00__MembraneClaim.TorusNeighborhoodDecoder
-open CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
+open CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus
+open CollatzRemake.s00__MembraneClaim.f125t__VariableMultiTorus
+open CollatzRemake.s00__MembraneClaim.f126t__CanonicalBasisCriterion
+open CollatzRemake.s00__MembraneClaim.f127t__TorusNeighborhoodDecoder
+open CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
 
 /-- Полный бюджет сложности представления динамической системы на горизонте $K$:
     * `coordLength`: число разрядов/слоёв в координатной записи числа;
@@ -123,4 +123,4 @@ def run : IO Unit := do
   IO.println "    оставляя сам объект в универсальном гиперторе Ẑ строго инвариантным!"
   IO.println "  • Теоремы single_axis_glue_id и morphism_preserves_information: ВЕРИФИЦИРОВАНЫ "
 
-end CollatzRemake.s00__MembraneClaim.ProjectionMorphismLaw
+end CollatzRemake.s00__MembraneClaim.f128t__ProjectionMorphismLaw

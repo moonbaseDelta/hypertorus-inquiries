@@ -1,7 +1,7 @@
-import CollatzRemake.s00__MembraneClaim.Core
+import CollatzRemake.s00__MembraneClaim.f112t__Core
 
 /-!
-# Формулы Построения и Обратная Задача (`s00__MembraneClaim.InverseFormulas`)
+# Формулы Построения и Обратная Задача (`s00__MembraneClaim.f113t__InverseFormulas`)
 
 Исследует внутреннюю алгебру перевёрнутой цепной дроби и решает **обратную задачу**
 восстановления порождающего оператора $\alpha n + \beta$ и вектора подъёмов $A = [a_1, \dots, a_k]$
@@ -16,9 +16,9 @@ import CollatzRemake.s00__MembraneClaim.Core
   последовательным узлам луча $(n_0, n_1, n_2)$ и их 2-адическим сдвигам $(a_1, a_2)$.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.InverseFormulas
+namespace CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas
 
-open CollatzRemake.s00__MembraneClaim.Core
+open CollatzRemake.s00__MembraneClaim.f112t__Core
 
 /-- Замкнутая сумма числителя перевёрнутой цепной дроби по списку показателей $A$:
     $S(A) = \sum_{i=0}^{|A|-1} \beta \cdot \alpha^{|A| - 1 - i} \cdot 2^{\text{prefSum}_i}$ -/
@@ -124,7 +124,7 @@ def decodeGeneratorFromRay (n0 n1 n2 a1 a2 : Nat) : Option (Nat × Nat) :=
           let beta := rhs - alpha * n1
           some (alpha, beta)
 
-/-- Контрольный прогон модуля `s00__MembraneClaim.InverseFormulas` -/
+/-- Контрольный прогон модуля `s00__MembraneClaim.f113t__InverseFormulas` -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
   IO.println " MEMBRANE CLAIM INVERSE FORMULAS: ОБРАТНАЯ ЗАДАЧА И КАНОНИЧЕСКАЯ ДРОБЬ"
@@ -139,4 +139,4 @@ def run : IO Unit := do
   IO.println s!"  • Усечённая перевёрнутая дробь A=[4, 3, 4]: -({numP} / {3 ^ 3})"
   IO.println "  • Теоремы decode_exponent_unique и recover_generator_params_exact: ВЕРИФИЦИРОВАНЫ "
 
-end CollatzRemake.s00__MembraneClaim.InverseFormulas
+end CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas

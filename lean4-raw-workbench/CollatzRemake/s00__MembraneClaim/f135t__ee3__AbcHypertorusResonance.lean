@@ -1,4 +1,4 @@
-import CollatzRemake.s00__MembraneClaim.DiscretePadicResplice
+import CollatzRemake.s00__MembraneClaim.f134t__ee2__DiscretePadicResplice
 /-
   CollatzRemake / s00__MembraneClaim / AbcHypertorusResonance.lean
   Бисистемная оптика гипертора ℤ̂ для abc-троек (a + b = c, gcd(a, b) = 1):
@@ -8,8 +8,8 @@ import CollatzRemake.s00__MembraneClaim.DiscretePadicResplice
 
 namespace AbcHypertorusResonance
 
-open CollatzRemake.s00__MembraneClaim.DiscretePadicResplice
-open CollatzRemake.s00__MembraneClaim.DiscretePadicResplice.GoldbachTriangleLayer
+open CollatzRemake.s00__MembraneClaim.f134t__ee2__DiscretePadicResplice
+open CollatzRemake.s00__MembraneClaim.f134t__ee2__DiscretePadicResplice.GoldbachTriangleLayer
 
 
 /-- Вспомогательный рекурсивный детектор простоты на чистом ядре Lean 4. -/

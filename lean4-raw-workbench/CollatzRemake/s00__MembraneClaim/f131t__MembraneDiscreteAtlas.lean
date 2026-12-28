@@ -1,7 +1,7 @@
-import CollatzRemake.s00__MembraneClaim.RayAlgebra
+import CollatzRemake.s00__MembraneClaim.f130t__RayAlgebra
 
 /-!
-# Дискретный Атлас Точек на Мембране Гипертора (`s00__MembraneClaim.MembraneDiscreteAtlas`)
+# Дискретный Атлас Точек на Мембране Гипертора (`s00__MembraneClaim.f131t__MembraneDiscreteAtlas`)
 
 19-й, итоговый модуль раздела `s00__MembraneClaim` (**55-й верифицированный модуль проекта**).
 Сводит воедино весь конструктивный результат работы:
@@ -20,16 +20,16 @@ import CollatzRemake.s00__MembraneClaim.RayAlgebra
   расстоянием ($\ge 1$ ячейка), образуя конструктивную решётку без размазанности.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.MembraneDiscreteAtlas
+namespace CollatzRemake.s00__MembraneClaim.f131t__MembraneDiscreteAtlas
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.PhaseCriterion
-open CollatzRemake.s00__MembraneClaim.MultiAdicEngine
-open CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
-open CollatzRemake.s00__MembraneClaim.VariableMultiTorus
-open CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion
-open CollatzRemake.s00__MembraneClaim.TorusNeighborhoodDecoder
-open CollatzRemake.s00__MembraneClaim.RayAlgebra
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f117t__PhaseCriterion
+open CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
+open CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus
+open CollatzRemake.s00__MembraneClaim.f125t__VariableMultiTorus
+open CollatzRemake.s00__MembraneClaim.f126t__CanonicalBasisCriterion
+open CollatzRemake.s00__MembraneClaim.f127t__TorusNeighborhoodDecoder
+open CollatzRemake.s00__MembraneClaim.f130t__RayAlgebra
 
 /-- Полный конструктивный сертификат дискретной точки на мембране гипертора $\widehat{\mathbb{Z}}$ -/
 structure MembranePointCert where
@@ -132,4 +132,4 @@ where
     regime := PhaseRegime.phantomHorizon
   }
 
-end CollatzRemake.s00__MembraneClaim.MembraneDiscreteAtlas
+end CollatzRemake.s00__MembraneClaim.f131t__MembraneDiscreteAtlas

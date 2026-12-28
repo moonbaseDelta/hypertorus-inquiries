@@ -1,9 +1,9 @@
-import CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
+import CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus
 
 /-!
-# Переменные Многомерные Торы и Динамические Функции Шага (`s00__MembraneClaim.VariableMultiTorus`)
+# Переменные Многомерные Торы и Динамические Функции Шага (`s00__MembraneClaim.f125t__VariableMultiTorus`)
 
-14-й, завершающий модуль раздела `s00__MembraneClaim`.
+14-й модуль раздела `s00__MembraneClaim`.
 Обобщает переменную торовую ось на **переменные многомерные торы**, где на каждом уровне
 башни $k = 0, 1, 2, \dots$ меняется сам кортеж сцепленных $p$-адических осей
 $\mathcal{M}_k = [m_{k,1}, \dots, m_{k, N_k}]$ и вид первичной функции $T_k(n)$:
@@ -18,12 +18,12 @@ $\mathcal{M}_k = [m_{k,1}, \dots, m_{k, N_k}]$ и вид первичной фу
   и сжимающую базу $p_1(k)$ на каждом шаге.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.VariableMultiTorus
+namespace CollatzRemake.s00__MembraneClaim.f125t__VariableMultiTorus
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.MultiAdicEngine
-open CollatzRemake.s00__MembraneClaim.CrossTorusProjection
-open CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
+open CollatzRemake.s00__MembraneClaim.f121t__CrossTorusProjection
+open CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus
 
 /-- Описание $k$-го слоя переменного многомерного тора -/
 structure TorusLayerSpec where
@@ -363,4 +363,4 @@ def run : IO Unit := do
   IO.println "  └────────────────────────────────────────────────────────────────────────────"
 
 
-end CollatzRemake.s00__MembraneClaim.VariableMultiTorus
+end CollatzRemake.s00__MembraneClaim.f125t__VariableMultiTorus

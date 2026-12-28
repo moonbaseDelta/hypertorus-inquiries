@@ -1,4 +1,4 @@
-namespace CollatzRemake.s00__MembraneClaim.DiscretePadicResplice
+namespace CollatzRemake.s00__MembraneClaim.f134t__ee2__DiscretePadicResplice
 
 
 /-!
@@ -7667,4 +7667,4 @@ def run : IO Unit := do
   --GoldbachTriangleLayer.DynamicCutoffGeneralization.runDynamicCutoffDemo
 
   GoldbachTriangleLayer.UniversalPermeabilityFramework.runUniversalPermeabilityDemo
-end CollatzRemake.s00__MembraneClaim.DiscretePadicResplice
+end CollatzRemake.s00__MembraneClaim.f134t__ee2__DiscretePadicResplice

@@ -1,8 +1,8 @@
-import CollatzRemake.s00__MembraneClaim.AdelicMembrane
---import CollatzRemake.s00__MembraneClaim.StructuralIsomorphism
+import CollatzRemake.s00__MembraneClaim.f114t__AdelicMembrane
+--import CollatzRemake.s00__MembraneClaim.f116t__StructuralIsomorphism
 
 /-!
-# Константы-Противоходы и Двухадическая Аннигиляция (`s00__MembraneClaim.AnnihilatingConstants`)
+# Константы-Противоходы и Двухадическая Аннигиляция (`s00__MembraneClaim.f115t__AnnihilatingConstants`)
 
 Исследует симметричные противоходы левосторонних мембранных констант и их вырождение
 при сложении по обеим ветвям числовой прямой и в $b$-адических разрядах:
@@ -17,12 +17,12 @@ import CollatzRemake.s00__MembraneClaim.AdelicMembrane
   противоходов $(2^D - r_2,\; 3^M - r_3)$ и доказательство их одновременного обнуления.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
+namespace CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.InverseFormulas
-open CollatzRemake.s00__MembraneClaim.AdelicMembrane
---open CollatzRemake.s00__MembraneClaim.StructuralIsomorphism
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas
+open CollatzRemake.s00__MembraneClaim.f114t__AdelicMembrane
+--open CollatzRemake.s00__MembraneClaim.f116t__StructuralIsomorphism
 
 /-- Поразрядный противоход в базе `base ≥ 2`: каждая цифра $d < \text{base}$ заменяется на $(\text{base} - 1) - d$ -/
 def digitComplementStream (base : Nat) (digits : List Nat) : List Nat :=
@@ -361,7 +361,7 @@ def printBiAdicAnatomy (label : String) (x D M : Nat) : IO Unit := do
   IO.println s!"  └────────────────────────────────────────────────────────────────────────────"
 
 
-/-- Контрольный прогон модуля `s00__MembraneClaim.AnnihilatingConstants` -/
+/-- Контрольный прогон модуля `s00__MembraneClaim.f115t__AnnihilatingConstants` -/
 def run : IO Unit := do
   -- IO.println "════════════════════════════════════════════════════════════════════════════"
   -- IO.println " MEMBRANE CLAIM ANNIHILATION: КОНСТАНТЫ-ПРОТИВОХОДЫ И ВЫРОЖДЕНИЕ "
@@ -415,4 +415,4 @@ def run : IO Unit := do
   printBiAdicAnatomy "5. Родственная константа системы [3n + 5]" (leftInfinitePartialSum 10 ray_b3) 16 10
 
 
-end CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
+end CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants

@@ -1,8 +1,8 @@
-import CollatzRemake.s00__MembraneClaim.BiDirectionalInfinite
-import CollatzRemake.s00__MembraneClaim.CrossTorusProjection
+import CollatzRemake.s00__MembraneClaim.f122t__BiDirectionalInfinite
+import CollatzRemake.s00__MembraneClaim.f121t__CrossTorusProjection
 
 /-!
-# Подъём Бесконечно-Больших Объектов в Гипертор и Генераторы Ухода Вправо (`s00__MembraneClaim.HypertorusLift`)
+# Подъём Бесконечно-Больших Объектов в Гипертор и Генераторы Ухода Вправо (`s00__MembraneClaim.f123t__HypertorusLift`)
 
 Завершает теорию двусторонних бесконечностей:
 * `leftPartialSumStream`: частичная сумма левостороннего потока $\sum_{k=0}^{N} d_L(k) \cdot b^k$.
@@ -15,13 +15,13 @@ import CollatzRemake.s00__MembraneClaim.CrossTorusProjection
   $\Psi(x, k) = b \cdot x + d_R(k)$ и теорема о её динамике внутри гипертора $\widehat{\mathbb{Z}}$.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.HypertorusLift
+namespace CollatzRemake.s00__MembraneClaim.f123t__HypertorusLift
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.UniversalHypertorus
-open CollatzRemake.s00__MembraneClaim.MultiAdicEngine
-open CollatzRemake.s00__MembraneClaim.BiDirectionalInfinite
-open CollatzRemake.s00__MembraneClaim.CrossTorusProjection
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f119t__UniversalHypertorus
+open CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
+open CollatzRemake.s00__MembraneClaim.f122t__BiDirectionalInfinite
+open CollatzRemake.s00__MembraneClaim.f121t__CrossTorusProjection
 
 /-- Частичная сумма левостороннего потока на глубине $N$: $\sum_{k=0}^{N} d_L(k) \cdot b^k$ -/
 def leftPartialSumStream {b : Nat} (s : LeftInfiniteStream b) : Nat → Nat
@@ -220,4 +220,4 @@ def run : IO Unit := do
   IO.println s!"  │   • Координаты в Ẑ^2: Left (2^8, 3^5, 5^4) = ({dbl8.leftCoord.res (2^8) (by decide)}, {dbl8.leftCoord.res (3^5) (by decide)}, {dbl8.leftCoord.res (5^4) (by decide)}) × Right = ({dbl8.rightCoord.res (2^8) (by decide)}, {dbl8.rightCoord.res (3^5) (by decide)}, {dbl8.rightCoord.res (5^4) (by decide)})"
   IO.println "  └────────────────────────────────────────────────────────────────────────────"
 
-end CollatzRemake.s00__MembraneClaim.HypertorusLift
+end CollatzRemake.s00__MembraneClaim.f123t__HypertorusLift

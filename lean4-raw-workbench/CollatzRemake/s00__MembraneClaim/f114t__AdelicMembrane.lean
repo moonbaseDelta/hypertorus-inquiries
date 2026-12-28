@@ -1,10 +1,10 @@
-import CollatzRemake.s00__MembraneClaim.InverseFormulas
+import CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas
 import CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
 
 /-!
-# Адельная Структура Мембраны и Мост к W-Оценкам (`s00__MembraneClaim.AdelicMembrane`)
+# Адельная Структура Мембраны и Мост к W-Оценкам (`s00__MembraneClaim.f114t__AdelicMembrane`)
 
-Связывает перевёрнутую цепную дробь (`s00__MembraneClaim.Core` / `InverseFormulas`) с адельной
+Связывает перевёрнутую цепную дробь (`s00__MembraneClaim.f112t__Core` / `InverseFormulas`) с адельной
 теорией оператора переноса $W_K^2$ (`TransferOperator` / `MetricDescentBridge`) и задаёт
 верифицированные 2D/3D координаты `(r, θ, φ)` для визуализации в Python:
 * `AdelicMembraneRay`: структура, объединяющая 2-адический числитель $P(A)$,
@@ -16,10 +16,10 @@ import CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
   для прямого экспорта эталонных лучей на сферу в Python.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.AdelicMembrane
+namespace CollatzRemake.s00__MembraneClaim.f114t__AdelicMembrane
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.InverseFormulas
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas
 open CollatzRemake.q01__CantorShift.f106t__TransferOperator
 open CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
 
@@ -117,7 +117,7 @@ def traceSphereCoords (steps branchIdx prec : Nat) : List SpherePointSpec :=
         loop (idx + 1) newCumA newPrefix xs (pt :: acc)
   loop 0 0 [] ray []
 
-/-- Контрольный прогон модуля `s00__MembraneClaim.AdelicMembrane` -/
+/-- Контрольный прогон модуля `s00__MembraneClaim.f114t__AdelicMembrane` -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
   IO.println " MEMBRANE CLAIM ADELIC MEMBRANE: АДЕЛЬНЫЙ МОСТ И 2D/3D КООРДИНАТЫ "
@@ -132,4 +132,4 @@ def run : IO Unit := do
   for p in pts1.take 5 do
     IO.println s!"      шаг {p.step}: узел={p.nodeVal}, R={formatDecimalScaled 18 p.radiusScaled}, Σa_i={p.cumExp2}, фаза(mod 3)={p.mod3Phase}"
 
-end CollatzRemake.s00__MembraneClaim.AdelicMembrane
+end CollatzRemake.s00__MembraneClaim.f114t__AdelicMembrane

@@ -1,7 +1,7 @@
-import CollatzRemake.s00__MembraneClaim.ProjectionMorphismLaw
+import CollatzRemake.s00__MembraneClaim.f128t__ProjectionMorphismLaw
 
 /-!
-# Вырожденное Спаривание и Отсутствие Арифметики на Мембране (`s00__MembraneClaim.DegeneratePairing`)
+# Вырожденное Спаривание и Отсутствие Арифметики на Мембране (`s00__MembraneClaim.f129t__DegeneratePairing`)
 
 17-й модуль раздела `s00__MembraneClaim` (**53-й модуль проекта**).
 Строго обосновывает алгебраическую природу спаривания последовательностей в гиперторе $\widehat{\mathbb{Z}}$:
@@ -17,11 +17,11 @@ import CollatzRemake.s00__MembraneClaim.ProjectionMorphismLaw
   аннигиляции спаривание вырождается (оставляет ненулевой дефект).
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.DegeneratePairing
+namespace CollatzRemake.s00__MembraneClaim.f129t__DegeneratePairing
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
-open CollatzRemake.s00__MembraneClaim.MultiAdicEngine
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
+open CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
 
 /-- Предикат принадлежности числа к живому нечётному 3-копримному носителю Коллатца -/
 def IsLiveCollatzCarrier (n : Nat) : Prop :=
@@ -131,4 +131,4 @@ def run : IO Unit := do
   IO.println s!"       - Проверка независимости проекций: Z mod (2^8·3^5) = {coupled % (2^8 * 3^5)} (= κ_0 mod M_1),  Z mod (5^4·7^3) = {coupled % (5^4 * 7^3)} (= κ_1 mod M_2)"
   IO.println "  • Теоремы live_carrier_not_closed_add и annihilator_unique: ВЕРИФИЦИРОВАНЫ "
 
-end CollatzRemake.s00__MembraneClaim.DegeneratePairing
+end CollatzRemake.s00__MembraneClaim.f129t__DegeneratePairing

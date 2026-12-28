@@ -1,7 +1,7 @@
-import CollatzRemake.s00__MembraneClaim.UniversalHypertorus
+import CollatzRemake.s00__MembraneClaim.f119t__UniversalHypertorus
 
 /-!
-# Универсальный Многоадический Движок Гипертора (`s00__MembraneClaim.MultiAdicEngine`)
+# Универсальный Многоадический Движок Гипертора (`s00__MembraneClaim.f120t__MultiAdicEngine`)
 
 Обобщает теорию $(2, 3)$-мембраны на **произвольное число $N$ сцепленных $p$-адических координат**
 (3, 4, 12 и более осей) внутри универсального гипертора $\widehat{\mathbb{Z}}$:
@@ -17,11 +17,11 @@ import CollatzRemake.s00__MembraneClaim.UniversalHypertorus
   ортогональной аннигиляции** для произвольного списка попарно взаимно простых модулей.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.MultiAdicEngine
+namespace CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
-open CollatzRemake.s00__MembraneClaim.UniversalHypertorus
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
+open CollatzRemake.s00__MembraneClaim.f119t__UniversalHypertorus
 
 /-- Произведение списка натуральных чисел -/
 def listProd : List Nat → Nat
@@ -264,4 +264,4 @@ def run : IO Unit := do
   IO.println "\n  • Теорема multiAdic_phantom_criterion_sound: ВЕРИФИЦИРОВАНА "
 
 
-end CollatzRemake.s00__MembraneClaim.MultiAdicEngine
+end CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine

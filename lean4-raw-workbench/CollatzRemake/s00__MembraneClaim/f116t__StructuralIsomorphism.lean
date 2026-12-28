@@ -1,9 +1,8 @@
-import CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
+import CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
 
 /-!
-# Структурный Изоморфизм и Параметрические Генераторы (`s00__MembraneClaim.StructuralIsomorphism`)
+# Структурный Изоморфизм и Параметрические Генераторы (`s00__MembraneClaim.f116t__StructuralIsomorphism`)
 
-Завершающий модуль плацдарма `s00__MembraneClaim`.
 Усиливает клейм о структурной универсальности левосторонних мембранных констант:
 * `mirror_carry_shift_invariance`: **Теорема изоморфизма при сдвиге переносов** —
   замена пары соседних узлов $(u + b,\; v)$ на $(u,\; v + 1)$ на шагах $(k,\; k+1)$
@@ -17,12 +16,12 @@ import CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
   параметров генератора под заданный 2-адический ключ.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.StructuralIsomorphism
+namespace CollatzRemake.s00__MembraneClaim.f116t__StructuralIsomorphism
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.InverseFormulas
-open CollatzRemake.s00__MembraneClaim.AdelicMembrane
-open CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas
+open CollatzRemake.s00__MembraneClaim.f114t__AdelicMembrane
+open CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
 
 /-- Конструктивно строит целочисленную траекторию узлов от корня `root` по фиксированному
     вектору 2-адических сдвигов $A = [a_1, \dots, a_k]$ для заданного генератора $(\alpha, \beta)$:
@@ -156,7 +155,7 @@ theorem recalibrate_generator_to_2adic_key (alpha' a r : Nat) (hr : r < 2 ^ a) :
   simp only [Nat.pow_zero, Nat.mul_one, Nat.mul_zero, Nat.add_zero]
   exact Nat.mod_eq_of_lt hr
 
-/-- Контрольный прогон модуля `s00__MembraneClaim.StructuralIsomorphism` -/
+/-- Контрольный прогон модуля `s00__MembraneClaim.f116t__StructuralIsomorphism` -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
   IO.println " MEMBRANE CLAIM STRUCTURAL ISOMORPHISM: СЕМЕЙСТВО ГЕНЕРАТОРОВ И ИЗОМОРФИЗМ"
@@ -188,4 +187,4 @@ def run : IO Unit := do
   IO.println s!"  • Итоговая левосторонняя константа №2   : {renderLeftward dDeformed}"
   IO.println s!"  • Совпадение всех 37 знаков при разных узлах: {d3_1 == dDeformed}"
 
-end CollatzRemake.s00__MembraneClaim.StructuralIsomorphism
+end CollatzRemake.s00__MembraneClaim.f116t__StructuralIsomorphism

@@ -1,5 +1,5 @@
 /-!
-# Ядро Мембранной Теории (`s00__MembraneClaim.Core`)
+# Ядро Мембранной Теории (`s00__MembraneClaim.f112t__Core`)
 
 Базовый, полностью самодостаточный модуль,
 определяющий:
@@ -15,7 +15,7 @@
    константы больше не меняются ни на одном последующем шаге.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.Core
+namespace CollatzRemake.s00__MembraneClaim.f112t__Core
 
 /-- Сумма показателей подъёма $\sum_{i} a_i$ в векторе $A$ -/
 def sumExponents : List Nat → Nat
@@ -214,7 +214,7 @@ theorem canonical_digits_duality_involutive (digits : List Nat) :
 
 
 
-/-- Контрольный запуск базового ядра `s00__MembraneClaim.Core` -/
+/-- Контрольный запуск базового ядра `s00__MembraneClaim.f112t__Core` -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
   IO.println " MEMBRANE CLAIM CORE: ЭТАЛОННЫЕ ГЕНЕРАТОРЫ И СТАБИЛИЗАЦИЯ КОНСТАНТ "
@@ -247,6 +247,6 @@ def run : IO Unit := do
   IO.println s!"  • π   (вправо): {renderRightward piDigs}"
 
 
-end CollatzRemake.s00__MembraneClaim.Core
+end CollatzRemake.s00__MembraneClaim.f112t__Core
 
 -- \(\mathfrak{L}\)

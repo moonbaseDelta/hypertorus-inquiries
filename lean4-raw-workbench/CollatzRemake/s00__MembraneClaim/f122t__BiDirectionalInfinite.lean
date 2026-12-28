@@ -1,7 +1,7 @@
-import CollatzRemake.s00__MembraneClaim.CrossTorusProjection
+import CollatzRemake.s00__MembraneClaim.f121t__CrossTorusProjection
 
 /-!
-# Бесконечно-Большие-Влево, Вправо и Обоюдно-Бесконечные Объекты (`s00__MembraneClaim.BiDirectionalInfinite`)
+# Бесконечно-Большие-Влево, Вправо и Обоюдно-Бесконечные Объекты (`s00__MembraneClaim.f122t__BiDirectionalInfinite`)
 
 Формально объединяет три класса бесконечно-разрядных объектов (строго через рост разрядов,
 без бесконечно-малых):
@@ -16,9 +16,9 @@ import CollatzRemake.s00__MembraneClaim.CrossTorusProjection
   и правосторонней бесконечностями, а сдвиги влево и вправо на двусторонней ленте взаимно обратны.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.BiDirectionalInfinite
+namespace CollatzRemake.s00__MembraneClaim.f122t__BiDirectionalInfinite
 
-open CollatzRemake.s00__MembraneClaim.Core
+open CollatzRemake.s00__MembraneClaim.f112t__Core
 
 /-- Бесконечно-большой-влево поток цифр в базе $b \ge 2$ ($\dots d_2 d_1 d_0$) -/
 structure LeftInfiniteStream (base : Nat) where
@@ -157,4 +157,4 @@ def run : IO Unit := do
   IO.println s!"  • 3) Обоюдно-бесконечный объект (κ_0 | κ_1): ...{leftStr} | {rightStr}..."
   IO.println "  • Теоремы rightHorner_append_step и biInfinite_shift_and_reflect_laws: ВЕРИФИЦИРОВАНЫ"
 
-end CollatzRemake.s00__MembraneClaim.BiDirectionalInfinite
+end CollatzRemake.s00__MembraneClaim.f122t__BiDirectionalInfinite

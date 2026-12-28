@@ -1,8 +1,8 @@
-import CollatzRemake.s00__MembraneClaim.StructuralIsomorphism
+import CollatzRemake.s00__MembraneClaim.f116t__StructuralIsomorphism
 import CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
 
 /-!
-# W-Критерий Трёх Фазовых Режимов (`s00__MembraneClaim.PhaseCriterion`)
+# W-Критерий Трёх Фазовых Режимов (`s00__MembraneClaim.f117t__PhaseCriterion`)
 
 Формально классифицирует аффинные динамические системы $\alpha n + \beta$ на три фазовых режима
 по спектральной норме квадрата оператора переноса $\|W_2\|_\infty$ и положению рациональных
@@ -16,10 +16,10 @@ import CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
   обеспечивающим экспоненциальное вымирание неубывающих цилиндров $2^{-mc}$.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.PhaseCriterion
+namespace CollatzRemake.s00__MembraneClaim.f117t__PhaseCriterion
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.InverseFormulas
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas
 open CollatzRemake.q01__CantorShift.f106t__TransferOperator
 open CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
 
@@ -100,4 +100,4 @@ def run : IO Unit := do
   IO.println s!"  • [5n + 1] (дрейф ~{driftRatioPercent 5 8}%/такт): режим = {repr rFive}"
   IO.println "  • Теорема phase_criterion_phantom_characterization: ВЕРИФИЦИРОВАНА"
 
-end CollatzRemake.s00__MembraneClaim.PhaseCriterion
+end CollatzRemake.s00__MembraneClaim.f117t__PhaseCriterion

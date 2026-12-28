@@ -1,7 +1,7 @@
-import CollatzRemake.s00__MembraneClaim.BiSystemVerdict
+import CollatzRemake.s00__MembraneClaim.f132t__BiSystemVerdict
 
 /-!
-# Шлюз Трансмембранного Перехода (`s00__MembraneClaim.TransmembraneBridgeGate`)
+# Шлюз Трансмембранного Перехода (`s00__MembraneClaim.f133t__ee1__TransmembraneBridgeGate`)
 
 21-й, эпилог-модуль раздела `s00__MembraneClaim` (**57-й верифицированный модуль проекта**).
 Оставляет формальную, строго типизированную «дверцу» для тех, кто захочет исследовать
@@ -20,14 +20,14 @@ import CollatzRemake.s00__MembraneClaim.BiSystemVerdict
   (`minCollapseLength bs2.axis (bridge.map X) W_max < W_max`).
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.TransmembraneBridgeGate
+namespace CollatzRemake.s00__MembraneClaim.f133t__ee1__TransmembraneBridgeGate
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.MultiAdicEngine
-open CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
-open CollatzRemake.s00__MembraneClaim.VariableMultiTorus
-open CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion
-open CollatzRemake.s00__MembraneClaim.BiSystemVerdict
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
+open CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus
+open CollatzRemake.s00__MembraneClaim.f125t__VariableMultiTorus
+open CollatzRemake.s00__MembraneClaim.f126t__CanonicalBasisCriterion
+open CollatzRemake.s00__MembraneClaim.f132t__BiSystemVerdict
 
 /-- **Формальный интерфейс «Трансмембранного Моста»** между исходной бисистемой `bs1`
     и целевой бисистемой `bs2` на горизонте окна `W_max` (с центром притяжения `X`):
@@ -158,4 +158,4 @@ def run : IO Unit := do
 
   IO.println "\n  • Все 57 модулей Lean 4 верифицированы. Дверь открыта — дальше ход за тобой."
 
-end CollatzRemake.s00__MembraneClaim.TransmembraneBridgeGate
+end CollatzRemake.s00__MembraneClaim.f133t__ee1__TransmembraneBridgeGate

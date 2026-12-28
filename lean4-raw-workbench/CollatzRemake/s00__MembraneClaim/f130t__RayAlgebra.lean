@@ -1,7 +1,7 @@
-import CollatzRemake.s00__MembraneClaim.DegeneratePairing
+import CollatzRemake.s00__MembraneClaim.f129t__DegeneratePairing
 
 /-!
-# Ячеистая Лучевая Алгебра и Частичное Вырождение (`s00__MembraneClaim.RayAlgebra`)
+# Ячеистая Лучевая Алгебра и Частичное Вырождение (`s00__MembraneClaim.f130t__RayAlgebra`)
 
 18-й модуль раздела `s00__MembraneClaim` (**54-й модуль проекта**).
 Формально определяет **ячеистую лучевую алгебру** над проекциями гипертора $\widehat{\mathbb{Z}}$
@@ -19,11 +19,11 @@ import CollatzRemake.s00__MembraneClaim.DegeneratePairing
   сводит координату в $0^\circ$ на ровном месте, не затрагивая остальные оси.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.RayAlgebra
+namespace CollatzRemake.s00__MembraneClaim.f130t__RayAlgebra
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.MultiAdicEngine
-open CollatzRemake.s00__MembraneClaim.DegeneratePairing
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
+open CollatzRemake.s00__MembraneClaim.f129t__DegeneratePairing
 
 /-- Одна ячейка проекции луча $\langle r \rangle_m$, где $0 \equiv m$ ($360^\circ$) — нулевой элемент -/
 structure RayCell where
@@ -147,7 +147,7 @@ def focusCellularRay (r : CellularRay) : Nat :=
   else
     let raw := (mods.zip coords).foldl (fun acc (mi, ri) =>
       let mOther := modAll / mi
-      let (_, u, _) := CollatzRemake.s00__MembraneClaim.AnnihilatingConstants.extGcdInt mOther mi
+      let (_, u, _) := CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants.extGcdInt mOther mi
       let uMod := Int.toNat ((u % Int.ofNat mi + Int.ofNat mi) % Int.ofNat mi)
       acc + (ri * mOther * uMod) % modAll
     ) 0
@@ -206,4 +206,4 @@ def run : IO Unit := do
   IO.println s!"      • Угловой дрейф (‰ оборота) : {curvaturePerMille rVar}  (изгиб прямого луча в спираль!)"
   IO.println "\n  • Теоремы cellAdd_annihilator_eq_zero, cellExtract_from_annihilation и cellMul_zero_divisor_collapse: ВЕРИФИЦИРОВАНЫ"
 
-end CollatzRemake.s00__MembraneClaim.RayAlgebra
+end CollatzRemake.s00__MembraneClaim.f130t__RayAlgebra

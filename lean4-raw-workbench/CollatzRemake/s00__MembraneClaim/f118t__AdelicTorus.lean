@@ -1,7 +1,7 @@
-import CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
+import CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
 
 /-!
-# Адельная Структура Как Тор-Соленоид (`s00__MembraneClaim.AdelicTorus`)
+# Адельная Структура Как Тор-Соленоид (`s00__MembraneClaim.f118t__AdelicTorus`)
 
 Формально описывает полную $(2, 3, \infty)$-адельную архитектуру над числовой прямой
 как **вложенный тороидальный соленоид** и подготавливает её точные координаты для 3D-визуализации:
@@ -18,11 +18,11 @@ import CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
   $Z_{M+1} \bmod 3^M = Z_M$), формируя 3D-соленоид вокруг критического уклона $\ln 3 / \ln 2$.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.AdelicTorus
+namespace CollatzRemake.s00__MembraneClaim.f118t__AdelicTorus
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.AdelicMembrane
-open CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f114t__AdelicMembrane
+open CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
 
 /-- Вычисляет 3-адическое нормирование $v_3(m)$ для положительного $m > 0$ -/
 def v3Nat : Nat → Nat
@@ -134,7 +134,7 @@ theorem adelic_solenoid_tower_refinement (step D M prec : Nat) (prefixNodes : Li
   have hdvd3 : (3 ^ M) ∣ (3 ^ (M + 1)) := ⟨3, by rw [Nat.pow_succ]⟩
   exact ⟨Nat.mod_mod_of_dvd x hdvd2, Nat.mod_mod_of_dvd x hdvd3⟩
 
-/-- Контрольный прогон модуля `s00__MembraneClaim.AdelicTorus` -/
+/-- Контрольный прогон модуля `s00__MembraneClaim.f118t__AdelicTorus` -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
   IO.println " MEMBRANE CLAIM ADELIC TORUS: АДЕЛЬНЫЙ ТОР-СОЛЕНОИД И ЗАКОН БАЛАНСА "
@@ -150,4 +150,4 @@ def run : IO Unit := do
     IO.println s!"      шаг {idx}: узел={x}, тор=({pt.torusMajorNum}/256, {pt.torusMinorNum}/243), R={formatDecimalScaled 16 pt.archimedeanRadius}, (v2,v3)=({tr.val2},{tr.val3})"
   IO.println "  • Теоремы adelic_product_bound и adelic_solenoid_tower_refinement: ВЕРИФИЦИРОВАНЫ"
 
-end CollatzRemake.s00__MembraneClaim.AdelicTorus
+end CollatzRemake.s00__MembraneClaim.f118t__AdelicTorus

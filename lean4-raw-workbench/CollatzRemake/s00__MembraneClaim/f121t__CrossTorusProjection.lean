@@ -1,9 +1,9 @@
-import CollatzRemake.s00__MembraneClaim.MultiAdicEngine
+import CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
 
 /-!
-# Каноническая Запись Функций и Кросс-Проекция Константы $\kappa_0$ (`s00__MembraneClaim.CrossTorusProjection`)
+# Каноническая Запись Функций и Кросс-Проекция Константы $\kappa_0$ (`s00__MembraneClaim.f121t__CrossTorusProjection`)
 
-Завершающий 10-й модуль раздела `s00__MembraneClaim`:
+0-й модуль раздела `s00__MembraneClaim`:
 * `formatCanonicalFunctionRules`: выводит в явном виде кусочно-заданную формулу
   коллатц-подобной функции $T(n)$ со всеми ветками сжатия по $p_1$ и ветками подъёма
   $\alpha n + \beta_r$, маскирующими спуск в тор.
@@ -16,11 +16,11 @@ import CollatzRemake.s00__MembraneClaim.MultiAdicEngine
   сохраняет точное обнуление по всем $N$ осям.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.CrossTorusProjection
+namespace CollatzRemake.s00__MembraneClaim.f121t__CrossTorusProjection
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
-open CollatzRemake.s00__MembraneClaim.MultiAdicEngine
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
+open CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
 
 /-- Форматирует каноническую кусочно-заданную формулу коллатц-подобной функции $T(n)$
     для сжимающей базы $p_1$, расширяющих простых `tailPrimes` и базового сдвига $\beta$ -/
@@ -114,4 +114,4 @@ def run : IO Unit := do
 
   IO.println "\n  • Теорема cross_projection_annihilation_invariant: ВЕРИФИЦИРОВАНА "
 
-end CollatzRemake.s00__MembraneClaim.CrossTorusProjection
+end CollatzRemake.s00__MembraneClaim.f121t__CrossTorusProjection

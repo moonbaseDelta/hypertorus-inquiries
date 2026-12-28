@@ -1,7 +1,7 @@
-import CollatzRemake.s00__MembraneClaim.VariableMultiTorus
+import CollatzRemake.s00__MembraneClaim.f125t__VariableMultiTorus
 
 /-!
-# Критерий Эталонной Разрядной Системы для Переменных Торов (`s00__MembraneClaim.CanonicalBasisCriterion`)
+# Критерий Эталонной Разрядной Системы для Переменных Торов (`s00__MembraneClaim.f126t__CanonicalBasisCriterion`)
 
 Формально устанавливает однозначное соответствие между **переменными многомерными торами**
 и **эталонно-удобными переменными разрядными системами**:
@@ -16,11 +16,11 @@ import CollatzRemake.s00__MembraneClaim.VariableMultiTorus
   (бесконечный объект сворачивается в конечную запись).
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion
+namespace CollatzRemake.s00__MembraneClaim.f126t__CanonicalBasisCriterion
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
-open CollatzRemake.s00__MembraneClaim.VariableMultiTorus
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus
+open CollatzRemake.s00__MembraneClaim.f125t__VariableMultiTorus
 
 /-- Критерий синхронности: переменная разрядная ось `ax` является эталонной для переменного тора `vt`,
     если на каждом шаге $k$ её супер-основание $M_k$ совпадает с супер-основанием объёмов слоёв тора -/
@@ -184,4 +184,4 @@ def run : IO Unit := do
   printConstantBasisComparison "Эталонная константа κ_0 (ветка минимальных сдвигов branch=0)" ray10
   printConstantBasisComparison "Эталонная константа κ_1 (вторая ветка подъёмов branch=1)" ray11
 
-end CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion
+end CollatzRemake.s00__MembraneClaim.f126t__CanonicalBasisCriterion

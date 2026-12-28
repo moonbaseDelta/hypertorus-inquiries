@@ -58,39 +58,39 @@ import CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge
 
 import CollatzRemake.f111e__Atlas
 
-import CollatzRemake.s00__MembraneClaim.Core
-import CollatzRemake.s00__MembraneClaim.InverseFormulas
-import CollatzRemake.s00__MembraneClaim.AdelicMembrane
-import CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
-import CollatzRemake.s00__MembraneClaim.StructuralIsomorphism
-import CollatzRemake.s00__MembraneClaim.PhaseCriterion
-import CollatzRemake.s00__MembraneClaim.AdelicTorus
-import CollatzRemake.s00__MembraneClaim.UniversalHypertorus
-import CollatzRemake.s00__MembraneClaim.MultiAdicEngine
-import CollatzRemake.s00__MembraneClaim.CrossTorusProjection
-import CollatzRemake.s00__MembraneClaim.BiDirectionalInfinite
-import CollatzRemake.s00__MembraneClaim.HypertorusLift
-import CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
-import CollatzRemake.s00__MembraneClaim.VariableMultiTorus
-import CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion
-import CollatzRemake.s00__MembraneClaim.TorusNeighborhoodDecoder
-import CollatzRemake.s00__MembraneClaim.ProjectionMorphismLaw
-import CollatzRemake.s00__MembraneClaim.DegeneratePairing
-import CollatzRemake.s00__MembraneClaim.RayAlgebra
-import CollatzRemake.s00__MembraneClaim.MembraneDiscreteAtlas
-import CollatzRemake.s00__MembraneClaim.BiSystemVerdict
+import CollatzRemake.s00__MembraneClaim.f112t__Core
+import CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas
+import CollatzRemake.s00__MembraneClaim.f114t__AdelicMembrane
+import CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
+import CollatzRemake.s00__MembraneClaim.f116t__StructuralIsomorphism
+import CollatzRemake.s00__MembraneClaim.f117t__PhaseCriterion
+import CollatzRemake.s00__MembraneClaim.f118t__AdelicTorus
+import CollatzRemake.s00__MembraneClaim.f119t__UniversalHypertorus
+import CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
+import CollatzRemake.s00__MembraneClaim.f121t__CrossTorusProjection
+import CollatzRemake.s00__MembraneClaim.f122t__BiDirectionalInfinite
+import CollatzRemake.s00__MembraneClaim.f123t__HypertorusLift
+import CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus
+import CollatzRemake.s00__MembraneClaim.f125t__VariableMultiTorus
+import CollatzRemake.s00__MembraneClaim.f126t__CanonicalBasisCriterion
+import CollatzRemake.s00__MembraneClaim.f127t__TorusNeighborhoodDecoder
+import CollatzRemake.s00__MembraneClaim.f128t__ProjectionMorphismLaw
+import CollatzRemake.s00__MembraneClaim.f129t__DegeneratePairing
+import CollatzRemake.s00__MembraneClaim.f130t__RayAlgebra
+import CollatzRemake.s00__MembraneClaim.f131t__MembraneDiscreteAtlas
+import CollatzRemake.s00__MembraneClaim.f132t__BiSystemVerdict
 
 
 --- easter-eggs
 -- I
-import CollatzRemake.s00__MembraneClaim.TransmembraneBridgeGate
+import CollatzRemake.s00__MembraneClaim.f133t__ee1__TransmembraneBridgeGate
 -- II
-import CollatzRemake.s00__MembraneClaim.DiscretePadicResplice
+import CollatzRemake.s00__MembraneClaim.f134t__ee2__DiscretePadicResplice
 -- III
-import CollatzRemake.s00__MembraneClaim.AbcHypertorusResonance
+import CollatzRemake.s00__MembraneClaim.f135t__ee3__AbcHypertorusResonance
 
 
-import CollatzRemake.HypertorusCoreSpec
+import CollatzRemake.f136d__HypertorusCoreSpec
 
 
 def main : IO Unit := do
@@ -154,31 +154,31 @@ def main : IO Unit := do
   --CollatzRemake.q01__CantorShift.f110t__MetricDescentBridge.run
 
 
-  -- CollatzRemake.s00__MembraneClaim.Core.run
-  -- CollatzRemake.s00__MembraneClaim.InverseFormulas.run
-  -- CollatzRemake.s00__MembraneClaim.AdelicMembrane.run
-  -- CollatzRemake.s00__MembraneClaim.AnnihilatingConstants.run
-  -- CollatzRemake.s00__MembraneClaim.StructuralIsomorphism.run
-  -- CollatzRemake.s00__MembraneClaim.PhaseCriterion.run
-  -- CollatzRemake.s00__MembraneClaim.AdelicTorus.run
-  -- CollatzRemake.s00__MembraneClaim.UniversalHypertorus.run
-  -- CollatzRemake.s00__MembraneClaim.MultiAdicEngine.run
-  -- CollatzRemake.s00__MembraneClaim.CrossTorusProjection.run
-  -- CollatzRemake.s00__MembraneClaim.BiDirectionalInfinite.run
-  -- CollatzRemake.s00__MembraneClaim.HypertorusLift.run
-  -- CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus.run
-  -- CollatzRemake.s00__MembraneClaim.VariableMultiTorus.run
-  --CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion.run
-  --CollatzRemake.s00__MembraneClaim.TorusNeighborhoodDecoder.run
-  --CollatzRemake.s00__MembraneClaim.ProjectionMorphismLaw.run
-  --CollatzRemake.s00__MembraneClaim.DegeneratePairing.run
-  --CollatzRemake.s00__MembraneClaim.RayAlgebra.run
-  --CollatzRemake.s00__MembraneClaim.MembraneDiscreteAtlas.run
-  --CollatzRemake.s00__MembraneClaim.BiSystemVerdict.run
+  -- CollatzRemake.s00__MembraneClaim.f112t__Core.run
+  -- CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas.run
+  -- CollatzRemake.s00__MembraneClaim.f114t__AdelicMembrane.run
+  -- CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants.run
+  -- CollatzRemake.s00__MembraneClaim.f116t__StructuralIsomorphism.run
+  -- CollatzRemake.s00__MembraneClaim.f117t__PhaseCriterion.run
+  -- CollatzRemake.s00__MembraneClaim.f118t__AdelicTorus.run
+  -- CollatzRemake.s00__MembraneClaim.f119t__UniversalHypertorus.run
+  -- CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine.run
+  -- CollatzRemake.s00__MembraneClaim.f121t__CrossTorusProjection.run
+  -- CollatzRemake.s00__MembraneClaim.f122t__BiDirectionalInfinite.run
+  -- CollatzRemake.s00__MembraneClaim.f123t__HypertorusLift.run
+  -- CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus.run
+  -- CollatzRemake.s00__MembraneClaim.f125t__VariableMultiTorus.run
+  --CollatzRemake.s00__MembraneClaim.f126t__CanonicalBasisCriterion.run
+  --CollatzRemake.s00__MembraneClaim.f127t__TorusNeighborhoodDecoder.run
+  --CollatzRemake.s00__MembraneClaim.f128t__ProjectionMorphismLaw.run
+  --CollatzRemake.s00__MembraneClaim.f129t__DegeneratePairing.run
+  --CollatzRemake.s00__MembraneClaim.f130t__RayAlgebra.run
+  --CollatzRemake.s00__MembraneClaim.f131t__MembraneDiscreteAtlas.run
+  --CollatzRemake.s00__MembraneClaim.f132t__BiSystemVerdict.run
 
   -- but may be??
-  --CollatzRemake.s00__MembraneClaim.TransmembraneBridgeGate.run
-  --CollatzRemake.s00__MembraneClaim.DiscretePadicResplice.run
+  --CollatzRemake.s00__MembraneClaim.f133t__ee1__TransmembraneBridgeGate.run
+  --CollatzRemake.s00__MembraneClaim.f134t__ee2__DiscretePadicResplice.run
 
 
   --AbcHypertorusResonance.scanAbcHits 600
@@ -189,9 +189,9 @@ def main : IO Unit := do
   --AbcHypertorusResonance.EpsilonAndConstantSpectrum.runEpsilonConstantSpectrumDemo 250
   --AbcHypertorusResonance.SmoothRayConstantEnvelope.runSmoothEnvelopeDemo 180
   --AbcHypertorusResonance.AbcStructuralAnatomy.runAbcPolyphonicAnatomyDemo
-  --AbcHypertorusResonance.RayTowerTaxAndPlateauMechanism.runTowerVsSpectrumDemo
+  AbcHypertorusResonance.RayTowerTaxAndPlateauMechanism.runTowerVsSpectrumDemo
 
-  HypertorusCore.runCoreSpecSelfTest
+  --HypertorusCore.runCoreSpecSelfTest
 
 #eval main
 --#print axioms CollatzRemake.p09__Graph6_Permutohedron.f030t__Theorems.wordSumS_swap_adj

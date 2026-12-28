@@ -1,10 +1,9 @@
-import CollatzRemake.s00__MembraneClaim.AdelicTorus
+import CollatzRemake.s00__MembraneClaim.f118t__AdelicTorus
 
 /-!
-# Универсальный Адельный Гипертор Как Конечное Место Обитания Семейств (`s00__MembraneClaim.UniversalHypertorus`)
+# Универсальный Адельный Гипертор Как Конечное Место Обитания Семейств (`s00__MembraneClaim.f119t__UniversalHypertorus`)
 
-Завершающий 8-й модуль раздела `s00__MembraneClaim`.
-Формально определяет **универсальный проконечный гипертор**
+Модуль формально определяет **универсальный проконечный гипертор**
 $$\widehat{\mathbb{Z}} = \varprojlim_{m \ge 1} (\mathbb{Z}/m\mathbb{Z})$$
 как единое, каноническое и предельно замкнутое пространство обитания для *всех*
 коллатц-подобных семейств $\alpha n + \beta$ и их левосторонних мембранных констант:
@@ -21,10 +20,10 @@ $$\widehat{\mathbb{Z}} = \varprojlim_{m \ge 1} (\mathbb{Z}/m\mathbb{Z})$$
   на активный $(2, \alpha)$-адельный тор-соленоид $\mathcal{T}_{2, \alpha}$ для заданного генератора $\alpha n + \beta$.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.UniversalHypertorus
+namespace CollatzRemake.s00__MembraneClaim.f119t__UniversalHypertorus
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.AdelicTorus
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f118t__AdelicTorus
 
 /-- Элемент универсального проконечного гипертора $\widehat{\mathbb{Z}} = \varprojlim_{m \ge 1} (\mathbb{Z}/m\mathbb{Z})$:
     для каждого модуля $m \ge 1$ хранит канонический вычет `res m < m`, согласованный по всем делителям -/
@@ -128,7 +127,7 @@ def isPassiveInvertibleMod (alpha p : Nat) : Bool :=
   if p ≤ 1 then false
   else Nat.gcd alpha p == 1
 
-/-- Контрольный прогон модуля `s00__MembraneClaim.UniversalHypertorus` -/
+/-- Контрольный прогон модуля `s00__MembraneClaim.f119t__UniversalHypertorus` -/
 def run : IO Unit := do
   IO.println "════════════════════════════════════════════════════════════════════════════"
   IO.println " MEMBRANE CLAIM UNIVERSAL HYPERTORUS: УНИВЕРСАЛЬНЫЙ ГИПЕРТОР Ẑ "
@@ -146,4 +145,4 @@ def run : IO Unit := do
   IO.println s!"  • Проверка пассивных осей для [3n+1] (p=5, 7, 11, 13 обратимы): {[5, 7, 11, 13].map (isPassiveInvertibleMod 3)}"
   IO.println "  • Теоремы embedNatToHypertorus_injective и hypertorus_unique_from_factorials: ВЕРИФИЦИРОВАНЫ"
 
-end CollatzRemake.s00__MembraneClaim.UniversalHypertorus
+end CollatzRemake.s00__MembraneClaim.f119t__UniversalHypertorus

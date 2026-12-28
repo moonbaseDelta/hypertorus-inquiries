@@ -1,9 +1,9 @@
-import CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion
-import CollatzRemake.s00__MembraneClaim.InverseFormulas
-import CollatzRemake.s00__MembraneClaim.PhaseCriterion
+import CollatzRemake.s00__MembraneClaim.f126t__CanonicalBasisCriterion
+import CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas
+import CollatzRemake.s00__MembraneClaim.f117t__PhaseCriterion
 
 /-!
-# Декодер Соседних Объектов в Расширяющемся Торе (`s00__MembraneClaim.TorusNeighborhoodDecoder`)
+# Декодер Соседних Объектов в Расширяющемся Торе (`s00__MembraneClaim.f127t__TorusNeighborhoodDecoder`)
 
 15-й модуль раздела `s00__MembraneClaim` (**51-й модуль проекта**):
 * `decodeVariableTorusToNat`: обратный декодер из миниатюрного списка многоосевых кортежей
@@ -18,16 +18,16 @@ import CollatzRemake.s00__MembraneClaim.PhaseCriterion
   4. его спектральный режим по W-критерию (`phantomHorizon`, `pointAttractor`, `supercriticalMembrane`).
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.TorusNeighborhoodDecoder
+namespace CollatzRemake.s00__MembraneClaim.f127t__TorusNeighborhoodDecoder
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.InverseFormulas
-open CollatzRemake.s00__MembraneClaim.AnnihilatingConstants
-open CollatzRemake.s00__MembraneClaim.MultiAdicEngine
-open CollatzRemake.s00__MembraneClaim.PhaseCriterion
-open CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
-open CollatzRemake.s00__MembraneClaim.VariableMultiTorus
-open CollatzRemake.s00__MembraneClaim.CanonicalBasisCriterion
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f113t__InverseFormulas
+open CollatzRemake.s00__MembraneClaim.f115t__AnnihilatingConstants
+open CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
+open CollatzRemake.s00__MembraneClaim.f117t__PhaseCriterion
+open CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus
+open CollatzRemake.s00__MembraneClaim.f125t__VariableMultiTorus
+open CollatzRemake.s00__MembraneClaim.f126t__CanonicalBasisCriterion
 
 /-- Склеивает кортеж локальных вычетов `[r_1, ..., r_N]` по модулям `[m_1, ..., m_N]`
     в единый коэффициент слоя `q_k < V_k` через сумму ортогональных компонент -/
@@ -104,7 +104,7 @@ def inspectNeighbor (tag : String) (vt : VariableMultiTorus) (encoded : List (Na
   let mut lifts : List Nat := []
   for _ in List.range 6 do
     let val := effAlpha * cur + effBeta
-    let a :=  CollatzRemake.s00__MembraneClaim.AdelicMembrane.v2Nat val
+    let a :=  CollatzRemake.s00__MembraneClaim.f114t__AdelicMembrane.v2Nat val
     let aSafe := max 1 a
     lifts := lifts ++ [aSafe]
     cur := val / (2 ^ aSafe)
@@ -159,4 +159,4 @@ def run : IO Unit := do
 
   IO.println "\n  • Теорема layer_term_lt_next_weight и обратный декодер decodeVariableTorus: ВЕРИФИЦИРОВАНЫ "
 
-end CollatzRemake.s00__MembraneClaim.TorusNeighborhoodDecoder
+end CollatzRemake.s00__MembraneClaim.f127t__TorusNeighborhoodDecoder

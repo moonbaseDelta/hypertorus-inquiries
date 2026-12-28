@@ -1,7 +1,7 @@
-import CollatzRemake.s00__MembraneClaim.HypertorusLift
+import CollatzRemake.s00__MembraneClaim.f123t__HypertorusLift
 
 /-!
-# Переменная Торовая Ось Кантора и Смешанные Радикса (`s00__MembraneClaim.VariableAxisHypertorus`)
+# Переменная Торовая Ось Кантора и Смешанные Радикса (`s00__MembraneClaim.f124t__VariableAxisHypertorus`)
 
 13-й модуль раздела `s00__MembraneClaim`.
 Формально определяет **переменную торовую ось (Cantor Mixed-Radix Axis)** с производящей
@@ -18,11 +18,11 @@ import CollatzRemake.s00__MembraneClaim.HypertorusLift
   торовой оси в универсальный гипертор $\widehat{\mathbb{Z}}$.
 -/
 
-namespace CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
+namespace CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus
 
-open CollatzRemake.s00__MembraneClaim.Core
-open CollatzRemake.s00__MembraneClaim.UniversalHypertorus
-open CollatzRemake.s00__MembraneClaim.MultiAdicEngine
+open CollatzRemake.s00__MembraneClaim.f112t__Core
+open CollatzRemake.s00__MembraneClaim.f119t__UniversalHypertorus
+open CollatzRemake.s00__MembraneClaim.f120t__MultiAdicEngine
 
 /-- Переменная торовая ось Кантора: каждый разряд $k$ имеет собственное основание `baseAt k ≥ 2`,
     задаваемое производящей функцией -/
@@ -219,4 +219,4 @@ def run : IO Unit := do
   IO.println "  │  • Смысл: чередование 2- и 3-адических разрядов превращает κ_0 в прямой 6-адический поток"
   IO.println "  └────────────────────────────────────────────────────────────────────────────"
 
-end CollatzRemake.s00__MembraneClaim.VariableAxisHypertorus
+end CollatzRemake.s00__MembraneClaim.f124t__VariableAxisHypertorus
